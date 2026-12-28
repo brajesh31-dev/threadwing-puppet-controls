@@ -1,8 +1,8 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; seventy implemented objects carry seventy different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; seventy-eight implemented objects carry seventy-eight different local state contracts.
 
-**Roadmap target: 219. Implemented: 78. Verified live: 70. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original verified live controls. Folio G adds eight original verified live controls. Folio H adds eight verified live mechanisms. Folio I adds eight reconstructed original native controls, verified live. The target is not yet built.
+**Roadmap target: 219. Implemented: 78. Verified live: 78. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original verified live controls. Folio G adds eight original verified live controls. Folio H adds eight verified live mechanisms. Folio I adds eight reconstructed original native controls, verified live. Folio J adds eight further verified live mechanisms. The target is not yet built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -125,7 +125,7 @@ Serve authorized local candidate loopback:
 
     python3 -m http.server 8080 --bind 127.0.0.1
 
-Open localhost:8080. Thirty independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
+Open localhost:8080. Seventy-eight independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
 
 ## Integration
 
@@ -180,7 +180,7 @@ New generated artwork is separately recorded and not reused from reference repos
 Folio I uses a newly generated transparent original atlas. All sixteen crops reproduce exact atlas RGBA pixels and each standalone module embeds its own two layers. The previous lost candidate was not recoverable; this is a new independent reconstruction. Local static/model and hosted paint/hit, form, touch and keyboard checks passed. At exact reconstructed source commit `1e2fc0d6eac1c9b4a0ac5e6cde22112e79cd8a1e`, [Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52251550746) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52251550734) succeeded. Actual [browser job](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52251550746/job/161583791191) logged 36 + 8 × 48 = 420 native scenarios across 930/390/320 and both motion settings, zero external requests/page errors. Direct public checks matched 83 exact resources (71 canonical routes, robots, sitemap, two catalogs and eight standalone I runtimes). Live Lap Spool advanced from zero to 16.29 seconds, recorded a 16.01-second cumulative lap, visibly rotated the separate brass needle and left the companion paused at zero. Angle Stage changed 45→180 degrees with the actual brass hand rotating; companion stayed 45. All four security alert lists showed zero open findings. The 70 controls are verified live; no license, package/release or independent TypeScript compiler pass asserted. See [Folio I design](docs/folio-i/DESIGN.md), [contracts](docs/folio-i/CONTRACTS.md), and [testing](docs/folio-i/TESTING.md). Registry releases remain zero.
 
 
-### Folio J: eight newly implemented mechanisms, hosted verification pending
+### Folio J: eight verified live mechanisms
 
 | Control | Actual local state | Demo |
 |---|---|---|
@@ -194,3 +194,5 @@ Folio I uses a newly generated transparent original atlas. All sixteen crops rep
 | Gear Coupler | Set both tooth counts and handwheel position; a separate pair of brass gear images rotates in opposing directions and the actual ideal gear ratio and driven phase update. | [Demo](controls/gear-coupler/demo.html) |
 
 [Folio J native contracts](docs/folio-j/CONTRACTS.md) · [Artwork provenance](art/provenance-j.json) · [Testing](docs/folio-j/TESTING.md). No package or release claim.
+
+At the exact corrected source commit `577663f2cf1aaf195f34414ac0ac3c7baf603eb9`, [hosted Pages verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52267919722) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52267919786) passed. The [actual native Chrome job](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52267919722/job/161637401292) logged 36 + 9 × 48 = 468 scenarios across three viewport widths and both motion preferences, zero unexpected external requests/page errors, including independent paint and endpoint checks. The corrected Cord Network cord endpoints now visibly enter the original brass holes; toggling A–C changed the first instance from two connected groups to one while the companion remained at two. Gear Coupler visibly rotated the paired gears from driver 90° to 359° and driven 300.0° to 120.7°, leaving the companion at its initial angles. All 91 checked public resources matched exact generated bytes (79 canonical routes, robots, sitemap, two catalogs and eight J modules); four actual security lists were empty. All prior artwork and other 77 runtime/demo controls were unchanged by the alignment repair. No new public package, licence or release claim.
