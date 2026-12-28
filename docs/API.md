@@ -50,5 +50,5 @@ Folio L introduces decimal carries, reflection symmetry, directed dependency ord
 Folio M introduces weighted shortest route, finite cellular evolution, prime sieve inspection, explicit two-source sequence interleave, maximum contiguous score, monotonic grid path count, paired-point descriptive correlation and circular elimination order. See [contracts](folio-m/CONTRACTS.md).
 
 
-## Folio N candidate
+## Folio N verified live
 Folio N introduces ordered alpha compositing, local dictionary segmentation, category aggregation, minimum lane allocation, fictional ranked scene selection, basic six-dot letter patterns, exact 3×3 determinant and complex product geometry. See [contracts](folio-n/CONTRACTS.md).
