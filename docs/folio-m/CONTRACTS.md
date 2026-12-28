@@ -1,6 +1,6 @@
 # Folio M · native runtime contracts
 
-Eight newly implemented independent form-associated controls, all local and dependency-free. The previously verified count is 94 until the hosted checks pass. Every visual effect is computed from canonical state; programmatic writes are silent.
+Eight newly implemented independent form-associated controls, all local and dependency-free. All eight Folio M controls are verified live, bringing the total to 102 after the hosted browser and Pages gates. Every visual effect is computed from canonical state; programmatic writes are silent.
 
 ## Route Stage
 
