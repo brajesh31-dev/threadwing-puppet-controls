@@ -18,6 +18,10 @@ Eight additional components pass a separate static suite: 16 new alpha WebP laye
 
 Eight additional native modules passed syntax, strict source and embedded artwork checks; 16 independently hashed alpha WebPs and 18 matching inline asset references. 48 new native browser scenarios at 930,390,320 CSS pixels with both motion preferences passed in [Pages run 52212931034](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931034), alongside 84 preserved A and B scenarios (132 total). All 23 canonical production URLs were directly verified HTTP 200 with exact generated page bytes; [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931110) passed and all four actual security alert lists were clear.
 
+## Folio D local candidate evidence
+
+Eight additional native standalone modules passed syntax, original art and embedded bytes checks, with 16 independent alpha WebPs and 27 matching inline assets. The 48 new native hosted scenarios plus 132 prior cases make 180 planned actual interactions, retaining 930/390/320 and both motion preferences. New live count awaits hosted and direct verification.
+
 ## What this does not prove
 
 The 219-control target is not yet fulfilled. No public package, release or independent type compilation is claimed. No licensing permission is granted by publication of the preview. Each future control needs its own contract checks, original artwork provenance and actual hosted browser verification before expanding the live count.
