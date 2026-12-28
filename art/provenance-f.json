@@ -1,0 +1,315 @@
+{
+  "original": "art/original-atlas-f.png",
+  "sha256": "6410ef1af3b2fdc45ca9b336497e22bf9440efffefccdbf8e9d6e87adbd56bce",
+  "size": [
+    1536,
+    1024
+  ],
+  "method": "Original built-in generated atlas; exact cropping and alpha WebP conversion; no reused assets. Original alpha retained.",
+  "layers": [
+    {
+      "name": "frame",
+      "region": [
+        7,
+        0,
+        484,
+        285
+      ],
+      "dimensions": [
+        463,
+        272
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/frame.webp",
+      "sha256": "6b67cd237ad614b89772166c6b07a0390163de3af0ab75d9cd1deec976196337"
+    },
+    {
+      "name": "arm",
+      "region": [
+        527,
+        2,
+        749,
+        271
+      ],
+      "dimensions": [
+        208,
+        256
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/arm.webp",
+      "sha256": "18de0d3f8e12a72578617f3d5df8ad3a171cd789848fbfaa347bc3d384de3f45"
+    },
+    {
+      "name": "dial",
+      "region": [
+        829,
+        0,
+        1127,
+        288
+      ],
+      "dimensions": [
+        273,
+        275
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/dial.webp",
+      "sha256": "661e7eb0a8b9fd7c4557d2fe968cf2ae117706549342107120d1544fd2a77dec"
+    },
+    {
+      "name": "wedge",
+      "region": [
+        1272,
+        86,
+        1435,
+        239
+      ],
+      "dimensions": [
+        139,
+        136
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/wedge.webp",
+      "sha256": "1ae7bb4ab39b0906ddd46f54fc7a7036c47bd8b3e71a93afe096dd1873909231"
+    },
+    {
+      "name": "tray",
+      "region": [
+        5,
+        309,
+        485,
+        495
+      ],
+      "dimensions": [
+        462,
+        173
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/tray.webp",
+      "sha256": "51d9bd886572eb6795cca403fb4925f962a9f6b411f6cc782f5db2a4c5aae4fe"
+    },
+    {
+      "name": "token",
+      "region": [
+        533,
+        327,
+        685,
+        490
+      ],
+      "dimensions": [
+        136,
+        144
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/token.webp",
+      "sha256": "00c80a348372c03280a1628fe7b6ed6e4e798cbd9106d77f2fdbbdd67577e46f"
+    },
+    {
+      "name": "rail",
+      "region": [
+        725,
+        332,
+        1285,
+        481
+      ],
+      "dimensions": [
+        551,
+        129
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/rail.webp",
+      "sha256": "b37a399d0a8a7f3ceca747ba4f448a63c05669f62fbfebe68074c6655e9f0776"
+    },
+    {
+      "name": "shoe",
+      "region": [
+        1358,
+        345,
+        1474,
+        453
+      ],
+      "dimensions": [
+        101,
+        87
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/shoe.webp",
+      "sha256": "4c9658b49448c6f845cf94ac738930b4c61c2fd0f6ee3d2636133c4a4c9c1070"
+    },
+    {
+      "name": "dispenser",
+      "region": [
+        35,
+        506,
+        396,
+        760
+      ],
+      "dimensions": [
+        343,
+        244
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/dispenser.webp",
+      "sha256": "655abb4da7fae2cd9ca7533de2985476c85310ebeedcf4d8f7f2e1a117145a7a"
+    },
+    {
+      "name": "cards",
+      "region": [
+        451,
+        551,
+        703,
+        725
+      ],
+      "dimensions": [
+        239,
+        156
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/cards.webp",
+      "sha256": "3c3b495e31a1da67d95b400a26aeb1d94349bad17b02c7c5db644eda9e1e4424"
+    },
+    {
+      "name": "adder",
+      "region": [
+        767,
+        503,
+        1228,
+        760
+      ],
+      "dimensions": [
+        443,
+        242
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/adder.webp",
+      "sha256": "47a4f979f0e2c21a26384feb1308139879e5d2c9b91000a74d164bc0b6256cf6"
+    },
+    {
+      "name": "receipt",
+      "region": [
+        1280,
+        535,
+        1488,
+        733
+      ],
+      "dimensions": [
+        195,
+        181
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/receipt.webp",
+      "sha256": "6f27fbce881225d59b1d3865c924a6a560f81cb336e5865a859a859b2e6447a3"
+    },
+    {
+      "name": "viewer",
+      "region": [
+        27,
+        762,
+        442,
+        1019
+      ],
+      "dimensions": [
+        396,
+        248
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/viewer.webp",
+      "sha256": "494ab32d50a74c5d920679a0e9d6177bd8bd118e28aa8d92af78541d14340293"
+    },
+    {
+      "name": "loupe",
+      "region": [
+        499,
+        785,
+        666,
+        1009
+      ],
+      "dimensions": [
+        151,
+        206
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/loupe.webp",
+      "sha256": "cd825b6f8d6a713e2b097cafbd79c85c84af7a444b49c8bcdfd15a3db1a6cb8c"
+    },
+    {
+      "name": "dualframe",
+      "region": [
+        741,
+        766,
+        1226,
+        1024
+      ],
+      "dimensions": [
+        469,
+        242
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-f/dualframe.webp",
+      "sha256": "2b667c0a8e99d0837a73bc668da1358b5214ba0233d610d9b89bbe5a56af525a"
+    },
+    {
+      "name": "pencil",
+      "region": [
+        1362,
+        774,
+        1409,
+        1011
+      ],
+      "dimensions": [
+        33,
+        222
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-f/pencil.webp",
+      "sha256": "9cf344404ffd7d90b0cd957817898f675795d1adc1c628c5e35f99fdc75199f4"
+    }
+  ]
+}
