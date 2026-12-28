@@ -87,6 +87,8 @@ const scenarios={
  await press(page,a.getByRole('button',{name:'Clear dots'}));assert.equal(await state(a),0);assert.equal(await state(a,'letter'),null);await geometry(a,[83,83]);
 },
 'determinant-slate':async(page,a,b)=>{
+ // Explicit regression: nine determinant labels must not collide with the gallery's public .entry selector.
+ assert.equal(await a.locator('.matrix-value').count(),9);assert.equal(await a.locator('.entry').count(),0);assert.deepEqual(await a.locator('.matrix-value').allTextContents(),['1','2','0','0','1','3','2','0','1']);
  assert.deepEqual(await state(a,'cofactors'),[1,6,-2]);assert.equal(await state(a,'determinant'),13);await geometry(a,[73,83]);
  await move(a,'.mechanism','transform',()=>a.getByLabel('Cell 1,2').fill('-2'));assert.deepEqual(await state(a,'terms'),[1,-12,0]);assert.equal(await state(a,'determinant'),-11);await geometry(a,[27,83]);assert.equal(await state(b,'determinant'),13);assert.equal((await form(a))[1],-2);
  await a.getByLabel('Cell 1,2').fill('0');await a.getByLabel('Cell 1,1').fill('0');assert.equal(await state(a,'determinant'),0);assert.deepEqual(await state(a,'terms'),[0,0,0]);await geometry(a,[50,83]);
