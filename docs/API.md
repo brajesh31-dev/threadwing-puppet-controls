@@ -46,5 +46,5 @@ Folio K introduces nested-symbol validation, triangle construction, flood fill, 
 Folio L introduces decimal carries, reflection symmetry, directed dependency order, optimal prefix coding, affine transformation, quartile summary, Latin pattern conflicts and circular retention. Each host provides native JSON form value and cloned state events. See [contracts](folio-l/CONTRACTS.md).
 
 
-## Folio M candidate
+## Folio M verified live
 Folio M introduces weighted shortest route, finite cellular evolution, prime sieve inspection, explicit two-source sequence interleave, maximum contiguous score, monotonic grid path count, paired-point descriptive correlation and circular elimination order. See [contracts](folio-m/CONTRACTS.md).
