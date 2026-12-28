@@ -1,6 +1,6 @@
 # Next distinct controls
 
-Target219 once selected. Six implemented locally; zero verified live. First review actual six native interactions, material textures, alignment, mobile and reduced-motion paths. Next proposed distinct controls, not implemented:
+Target 219 selected once. Six implemented and verified live in the first workshop batch. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. Next proposed distinct controls, not implemented:
 
 1. Bobbin Stepper — actual winding count, separate thread turns enter/remove.
 2. Joint Pair Range — two noncrossing endpoints represented by independent lever arms.
