@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 86,
+  "implemented": 94,
   "live": 86,
   "components": [
     {
@@ -1151,6 +1151,118 @@
       "example": "<tw-kernel-press name=\"choice\"></tw-kernel-press>",
       "api": "Nine integers −3 through 3 in row-major order; kernel identity(center), cross (center plus four neighbors), horizontal edge (left−1/right+1), or sharpen (center5, orthogonal −1). Output is the exact dot product of nine values with weights, no external image processing.",
       "versionKey": "b185d6df5bbd"
+    },
+    {
+      "slug": "carry-rack",
+      "tag": "tw-carry-rack",
+      "title": "Carry Rack",
+      "serial": "NO.87 • DECIMAL COLUMN CARRY",
+      "description": "Edit two whole local counts. The paper rack shows the real decimal addition columns and outgoing carries, with a brass pointer moving to the highest carried column.",
+      "keys": [
+        "carry-rack-frame",
+        "carry-rack-mechanism"
+      ],
+      "example": "<tw-carry-rack name=\"choice\"></tw-carry-rack>",
+      "api": "Two whole integers 0–999; addition is exact. The columns are units, tens, hundreds and result-overflow thousands. Each column returns both input digits, incoming carry, result digit and outgoing carry. Educational integer arithmetic, not currency.",
+      "versionKey": "f779be6ff5ca"
+    },
+    {
+      "slug": "mirror-stencil",
+      "tag": "tw-mirror-stencil",
+      "title": "Mirror Stencil",
+      "serial": "NO.88 • REFLECTION SYMMETRY",
+      "description": "Edit a sixteen-cell pattern and choose its reflection axis. Actual mismatched pairs glow on the slate; mirror repair copies the canonical half of the board to its reflected counterpart.",
+      "keys": [
+        "mirror-stencil-frame",
+        "mirror-stencil-mechanism"
+      ],
+      "example": "<tw-mirror-stencil name=\"choice\"></tw-mirror-stencil>",
+      "api": "Mask 0–65535, row-first four-by-four; axis vertical left/right, horizontal top/bottom or main diagonal. Each unordered reflected pair is counted once; cells on the diagonal are invariant. Repair copies the lower-index cell to its partner, then symmetry is exact.",
+      "versionKey": "082070e8a546"
+    },
+    {
+      "slug": "precedence-loom",
+      "tag": "tw-precedence-loom",
+      "title": "Precedence Loom",
+      "serial": "NO.89 • DIRECTED DEPENDENCY ORDER",
+      "description": "Toggle actual before/after dependencies between four workshop labels. The directed threads produce a real deterministic topological ordering; unresolved nodes are identified if dependencies cycle.",
+      "keys": [
+        "precedence-loom-frame",
+        "precedence-loom-mechanism"
+      ],
+      "example": "<tw-precedence-loom name=\"choice\"></tw-precedence-loom>",
+      "api": "Twelve directed edges A→B, A→C, A→D, B→A…D→C in row-first order excluding self. Value mask 0–4095. Kahn removes the lowest available label first; the unresolved remainder includes cycle members and downstream blocked labels. Never claim unresolved nodes are all cycle members.",
+      "versionKey": "187269e96c9b"
+    },
+    {
+      "slug": "huffman-tree",
+      "tag": "tw-huffman-tree",
+      "title": "Huffman Tree",
+      "serial": "NO.90 • OPTIMAL PREFIX CODE",
+      "description": "Set four local symbolic frequencies. The thread tree shows a deterministic minimum-weight merge; each actual prefix-free binary code and weighted code length updates.",
+      "keys": [
+        "huffman-tree-frame",
+        "huffman-tree-mechanism"
+      ],
+      "example": "<tw-huffman-tree name=\"choice\"></tw-huffman-tree>",
+      "api": "Frequencies A–D from 0–9; zero excludes a symbol. Repeatedly merge lowest weights, ties by sorted lexical leaf keys; left edge 0 and right 1. Single symbol uses code 0; zero symbols yield empty codes and zero cost. Local educational prefix coding; no remote data.",
+      "versionKey": "e2af83a69ffb"
+    },
+    {
+      "slug": "affine-jig",
+      "tag": "tw-affine-jig",
+      "title": "Affine Jig",
+      "serial": "NO.91 • AFFINE COORDINATE TRANSFORM",
+      "description": "Adjust two signed scales, shear and translation of an abstract unit square. The real transformed parallelogram and signed area are plotted, including collapsed and reflected shapes.",
+      "keys": [
+        "affine-jig-frame",
+        "affine-jig-mechanism"
+      ],
+      "example": "<tw-affine-jig name=\"choice\"></tw-affine-jig>",
+      "api": "Scale X/Y, shear and translation X/Y each integer −2 to 2. For the fixed unit square vertices (0,0),(1,0),(1,1),(0,1), map (x,y) to (sx*x+shear*y+tx,sy*y+ty). Signed area equals sx*sy; zero is valid collapsed state, negative is reflection.",
+      "versionKey": "915ee4532dc9"
+    },
+    {
+      "slug": "quartile-press",
+      "tag": "tw-quartile-press",
+      "title": "Quartile Press",
+      "serial": "NO.92 • SEVEN-POINT BOX PROOF",
+      "description": "Edit seven actual values. A real box-and-whisker plot gives minimum, lower quartile, median, upper quartile and maximum; the brass slider follows the median.",
+      "keys": [
+        "quartile-press-frame",
+        "quartile-press-mechanism"
+      ],
+      "example": "<tw-quartile-press name=\"choice\"></tw-quartile-press>",
+      "api": "Seven integers 0–20. Sort ascending. For seven samples, min is index0, lower quartile index1, median index3, upper quartile index5, max index6 (median excluded from each half). Ties retained; quartile method defined explicitly.",
+      "versionKey": "5b235da864fb"
+    },
+    {
+      "slug": "latin-folio",
+      "tag": "tw-latin-folio",
+      "title": "Latin Folio",
+      "serial": "NO.93 • ROW AND COLUMN CONFLICTS",
+      "description": "Fill a local four-by-four Latin pattern. The proof stamp follows the first conflicting row; duplicate symbols in any row or column are identified, and a complete conflict-free square is recognized.",
+      "keys": [
+        "latin-folio-frame",
+        "latin-folio-mechanism"
+      ],
+      "example": "<tw-latin-folio name=\"choice\"></tw-latin-folio>",
+      "api": "Sixteen row-first values 0–4, with zero empty. Conflicts are all nonzero cells sharing the same symbol in a row or column. Complete means no zeros and no conflicts. Duplicate conflicts set native custom validity; a partial conflict-free square is a valid draft.",
+      "versionKey": "9db59633537a"
+    },
+    {
+      "slug": "cycle-spool",
+      "tag": "tw-cycle-spool",
+      "title": "Cycle Spool",
+      "serial": "NO.94 • FOUR-SLOT CIRCULAR RETENTION",
+      "description": "Write a numeric workshop tag into the rotating four-slot spool. Real bounded circular retention overwrites the oldest tag when full, and the winding arm points to the exact next slot.",
+      "keys": [
+        "cycle-spool-frame",
+        "cycle-spool-mechanism"
+      ],
+      "example": "<tw-cycle-spool name=\"choice\"></tw-cycle-spool>",
+      "api": "Items are the oldest-to-newest last four integers 0–99, cursor is the next physical slot 0–3. Non-full normalization chooses cursor equal to size; full allows any cursor. Write appends the number, evicts oldest if necessary and advances cursor modulo four; clear resets empty state.",
+      "versionKey": "4ef657c002de"
     }
   ]
 }
