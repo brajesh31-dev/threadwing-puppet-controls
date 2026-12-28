@@ -21,4 +21,4 @@ Folio H adds an eighth original generated atlas art/original-atlas-h.png, sixtee
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
 
 ## Folio I reconstruction
-A new original 1536 × 1024 transparent ImageGen atlas was independently authored after a workspace reset. Sixteen disjoint inspected regions are reproduced with lossless exact WebP RGBA byte equality; see [lineage](../art/provenance-i.json) and [design](folio-i/DESIGN.md). No claim of restoring the lost I art.
+A new original 1536 × 1024 transparent ImageGen atlas was independently authored after a workspace reset. Sixteen disjoint inspected regions are reproduced with lossless exact WebP RGBA byte equality; see [lineage](../art/provenance-i.json) and [design](folio-i/DESIGN.md). No claim of restoring the lost I art. Hosted decode, actual geometry and direct visual motion checks passed.
