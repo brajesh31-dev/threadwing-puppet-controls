@@ -1,0 +1,120 @@
+{
+  "target": 219,
+  "priorLive": 94,
+  "expansionImplemented": 8,
+  "expansionLive": 0,
+  "components": [
+    {
+      "slug": "route-stage",
+      "tag": "tw-route-stage",
+      "title": "Route Stage",
+      "serial": "NO.95 • WEIGHTED SHORTEST PATH",
+      "description": "Set local connection costs between five prop labels and select endpoints. The brass carriage moves along the route-length rail as the actual cheapest route is highlighted; separate cords register to the real graph nodes.",
+      "keys": [
+        "route-stage-frame",
+        "route-stage-mechanism"
+      ],
+      "example": "<tw-route-stage name=\"choice\"></tw-route-stage>",
+      "api": "Five labels A–E; seven undirected links AB, AC, BD, CD, BC, CE, DE; cost 0 disables edge, 1–9 enables weight. Dijkstra chooses minimum cost and lexical path on equal totals. Source=destination costs zero, disconnected returns null. Not real navigation.",
+      "versionKey": "ec6db06edd11"
+    },
+    {
+      "slug": "life-stencil",
+      "tag": "tw-life-stencil",
+      "title": "Life Stencil",
+      "serial": "NO.96 • LOCAL CELL EVOLUTION",
+      "description": "Edit a sixteen-cell stencil and advance one actual cellular generation. The separately painted dibber follows the first predicted birth (or first removal if no birth); each living cell is derived from the rule, not a visual preset.",
+      "keys": [
+        "life-stencil-frame",
+        "life-stencil-mechanism"
+      ],
+      "example": "<tw-life-stencil name=\"choice\"></tw-life-stencil>",
+      "api": "Four-by-four finite nonwrapping board, row-first mask 0–65535, generation 0–999. Moore neighborhood (eight neighbors): birth exactly three, survive two or three, otherwise empty. Step computes next mask and increments generation; editing or clearing resets generation.",
+      "versionKey": "eb5493bbb134"
+    },
+    {
+      "slug": "prime-plate",
+      "tag": "tw-prime-plate",
+      "title": "Prime Plate",
+      "serial": "NO.97 • PRIME SIEVE AND INSPECTION",
+      "description": "Set a bounded local integer limit and inspect one number. The plate marks actual primes and composites; the separate brass punch moves along a lower numeric inspection rail and reports the selected number’s smallest prime divisor.",
+      "keys": [
+        "prime-plate-frame",
+        "prime-plate-mechanism"
+      ],
+      "example": "<tw-prime-plate name=\"choice\"></tw-prime-plate>",
+      "api": "Limit 2–30, inspection 2–limit. Eratosthenes sieve marks primes; the least prime divisor of each inspected number is returned, equal to the number itself for prime. Educational number analysis only.",
+      "versionKey": "07cd91c21656"
+    },
+    {
+      "slug": "interleave-rail",
+      "tag": "tw-interleave-rail",
+      "title": "Interleave Rail",
+      "serial": "NO.98 • EXPLICIT TWO-SOURCE WEAVE",
+      "description": "Edit two bounded symbolic strings and an A/B pull pattern. Each pull consumes the next actual source character; the shuttle moves across the produced output and identifies an overrun.",
+      "keys": [
+        "interleave-rail-frame",
+        "interleave-rail-mechanism"
+      ],
+      "example": "<tw-interleave-rail name=\"choice\"></tw-interleave-rail>",
+      "api": "Two source strings at most 10 Unicode code points each; pattern at most 20 uppercase A/B characters. Each pull consumes the next source code point, in order. Stop at first exhausted-source overrun with zero-based index; show remaining source suffixes. Incomplete pattern is a valid draft, overrun sets native custom validity.",
+      "versionKey": "1e0a06bb0f1b"
+    },
+    {
+      "slug": "best-span",
+      "tag": "tw-best-span",
+      "title": "Best Span",
+      "serial": "NO.99 • MAXIMUM CONTIGUOUS SCORE",
+      "description": "Edit six signed local rehearsal scores. The actual highest-sum contiguous nonempty span is highlighted on the dark tray; a brass slider moves to that span’s midpoint.",
+      "keys": [
+        "best-span-frame",
+        "best-span-mechanism"
+      ],
+      "example": "<tw-best-span name=\"choice\"></tw-best-span>",
+      "api": "Six integers −9 through 9; choose a nonempty contiguous interval with maximum sum. Ties choose earliest start, then earliest end. All-negative inputs still select one cell. This is abstract local scores, not money.",
+      "versionKey": "5ed6b290f995"
+    },
+    {
+      "slug": "path-count-loom",
+      "tag": "tw-path-count-loom",
+      "title": "Path Count Loom",
+      "serial": "NO.100 • MONOTONIC GRID ROUTE COUNT",
+      "description": "Toggle obstacles in a four-by-four local board. Every cell displays the actually computed count of routes from the first square using only right and down moves; the brass tag follows the destination count.",
+      "keys": [
+        "path-count-loom-frame",
+        "path-count-loom-mechanism"
+      ],
+      "example": "<tw-path-count-loom name=\"choice\"></tw-path-count-loom>",
+      "api": "Sixteen row-first obstacle bits, mask 0–65535. Paths start at cell0 and end cell15; only right or down, blocked tile contributes zero. Each open tile receives sum of routes from left and above, with open origin initialized to one. The maximum unobstructed destination count is twenty.",
+      "versionKey": "3c3b83e70372"
+    },
+    {
+      "slug": "scatter-frame",
+      "tag": "tw-scatter-frame",
+      "title": "Scatter Frame",
+      "serial": "NO.101 • PAIRED-POINT CORRELATION",
+      "description": "Edit four actual paired coordinates. The original frame plots each point at its true coordinate and the separate brass dot follows their computed centroid; the Pearson correlation is shown when defined.",
+      "keys": [
+        "scatter-frame-frame",
+        "scatter-frame-mechanism"
+      ],
+      "example": "<tw-scatter-frame name=\"choice\"></tw-scatter-frame>",
+      "api": "Four [x,y] pairs, each integer 0–10. Mean centroid is arithmetic average of each axis. Pearson r is signed centered-product sum divided by the square root of both centered-square sums; null if either axis has zero variation. Local descriptive mathematics, not prediction.",
+      "versionKey": "bcabe46507d4"
+    },
+    {
+      "slug": "elimination-carousel",
+      "tag": "tw-elimination-carousel",
+      "title": "Elimination Carousel",
+      "serial": "NO.102 • DETERMINISTIC CIRCULAR ORDER",
+      "description": "Select a ring size and count step, then advance the circular rehearsal sequence. Actual counted-out labels disappear from the ring; the brass pointer identifies the next label and final remaining label.",
+      "keys": [
+        "elimination-carousel-frame",
+        "elimination-carousel-mechanism"
+      ],
+      "example": "<tw-elimination-carousel name=\"choice\"></tw-elimination-carousel>",
+      "api": "Ring size 3–8, step 1–8, turn 0–size−1. Josephus-style counting from index0; remove each step-th label, resume from following index. The order includes final remaining label as last entry. Next/previous traverse the deterministic prefix; changing size/step resets turn. Fictional labels only.",
+      "versionKey": "b6b4f3a9eeb1"
+    }
+  ]
+}
