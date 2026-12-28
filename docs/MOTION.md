@@ -22,3 +22,7 @@ Carry pointer follows highest carried column; mirror lens follows mismatch; hook
 
 ## Folio M verified live
 Route wheel tracks real path length; dibber follows next birth or removal; prime punch moves on true inspection rail; shuttle follows actual consumed output; best-span slider follows span midpoint; path tag follows count; centroid pin follows the real mean; carousel pointer follows next label.
+
+
+## Folio N candidate
+Glaze clip follows top layer; cutter follows actual word break; marker follows most populated category; carriage follows lane count; stamp follows winning fictional scene; embossing punch follows raised dot; clamp follows determinant sign; pointer follows complex product direction.
