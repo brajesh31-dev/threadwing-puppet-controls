@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 14,
+  "implemented": 22,
   "live": 14,
   "components": [
     {
@@ -200,6 +200,109 @@
         "pin"
       ],
       "contract": "Bounded string value and limit integer 1\u2013200. Raw host input limited to 2048 UTF-16 units before segmentation; Intl.Segmenter grapheme fallback Array.from code points, not guaranteed graphemes. Native textarea input emits threadwing-input; commit or Clear emits threadwing-change {value,previous,count,limit}. Programmatic writes silent, form value local text; no files/network messages. Reset initial normalized value."
+    },
+    {
+      "slug": "cue-timeline",
+      "tag": "tw-cue-timeline",
+      "title": "Cue Timeline",
+      "serial": "NO.15 \u2022 CUE RAIL",
+      "description": "Scrub through five actual rehearsal checkpoints. The independent brass carriage travels along the marked theatre rail and the active cue label updates.",
+      "example": "<tw-cue-timeline name=\"choice\"></tw-cue-timeline>",
+      "assets": [
+        "timeline",
+        "carriage"
+      ],
+      "contract": "Integer 0\u20134, clamps and rounds, invalid defaults 0. Native range input and previous/next buttons emit real checkpoint changes with action scrub/previous/next. Selection only, not playback; disabled boundaries, form value decimal string, first-connection reset."
+    },
+    {
+      "slug": "prop-cabinet",
+      "tag": "tw-prop-cabinet",
+      "title": "Prop Cabinet",
+      "serial": "NO.16 \u2022 DRAWER TABS",
+      "description": "Choose one of three actual host content chambers; the selected physical drawer moves out and the matching slotted panel becomes visible.",
+      "example": "<tw-prop-cabinet name=\"choice\"><p slot=\"tools\">Local peg notes.</p><p slot=\"cloth\">Local cloth notes.</p><p slot=\"papers\">Local paper notes.</p></tw-prop-cabinet>",
+      "assets": [
+        "cabinet",
+        "drawer"
+      ],
+      "contract": "Single string compartment with actual slotted tabpanels. Automatic tabs selection on arrows/Home/End, roving tab focus; host content is local and hidden panels are not presented. Form value key; no access control."
+    },
+    {
+      "slug": "proof-checklist",
+      "tag": "tw-proof-checklist",
+      "title": "Proof Checklist",
+      "serial": "NO.17 \u2022 PUNCH PRESS",
+      "description": "A three-stage dependency checklist. Completing earlier proofs unlocks later stages; undoing a prerequisite clears downstream checks. Paper holes and press handle follow actual progress.",
+      "example": "<tw-proof-checklist name=\"choice\"></tw-proof-checklist>",
+      "assets": [
+        "press",
+        "sheet"
+      ],
+      "contract": "Integer prefix length 0\u20133, each stage checkbox genuinely dependent. Unchecking stage n clears n and all successors. Event complete/reopen, decimal form value, silent programmatic clamp. No external approval or actual certification."
+    },
+    {
+      "slug": "counterweight-balance",
+      "tag": "tw-counterweight-balance",
+      "title": "Counterweight Balance",
+      "serial": "NO.18 \u2022 MASS BENCH",
+      "description": "Configure independent decorative weights on two arms. The beam tilts by the signed moment difference; unlike cord transfer, no conserved total constrains the two independent inputs.",
+      "example": "<tw-counterweight-balance name=\"choice\"></tw-counterweight-balance>",
+      "assets": [
+        "beam",
+        "weight"
+      ],
+      "contract": "Independent integer tuple [left,right] each0\u20136. Toy moment difference 2\u00d7left\u22123\u00d7right; visual signed rotation capped16 degrees. Match sets equal units, not equal moments. Native number change commits; programmatic silent, JSON form tuple. Not physical engineering."
+    },
+    {
+      "slug": "folio-index",
+      "tag": "tw-folio-index",
+      "title": "Folio Index",
+      "serial": "NO.19 \u2022 FOLDING INDEX",
+      "description": "Navigate an actual local seven-page booklet. The fold changes angle while the visible page and current page links change; direct selection and jumps share the current page.",
+      "example": "<tw-folio-index name=\"choice\"></tw-folio-index>",
+      "assets": [
+        "booklet",
+        "pointer"
+      ],
+      "contract": "Integer page index1\u20137 with true fixed local content, current page indicator, direct numbered buttons and bounded navigation. Form decimal string, no fetching or printing. Distinct from cue timeline: page content itself switches, direct page address and first/last."
+    },
+    {
+      "slug": "enamel-palette",
+      "tag": "tw-enamel-palette",
+      "title": "Enamel Palette",
+      "serial": "NO.20 \u2022 COLOR SELECTOR",
+      "description": "Rotate a physically rendered enamel color wheel by choosing a native radio swatch. A real selected hexadecimal color applies to host-owned CSS-variable preview.",
+      "example": "<tw-enamel-palette name=\"choice\"></tw-enamel-palette>",
+      "assets": [
+        "palette"
+      ],
+      "contract": "Four allowed hex colors, unknown values default Rust. Native radio labels and arrows choose color, stage wheel and actual sample change, host --threadwing-selected-color updated. Form hex; no arbitrary CSS injection. Contrast of host content is host responsibility."
+    },
+    {
+      "slug": "cloth-comparator",
+      "tag": "tw-cloth-comparator",
+      "title": "Cloth Comparator",
+      "serial": "NO.21 \u2022 SAMPLE WIPE",
+      "description": "Compare two original painted cloth samples by physically sliding a reveal boundary. The selected proportion is real and can be adjusted by native slider or direct endpoints.",
+      "example": "<tw-cloth-comparator name=\"choice\"></tw-cloth-comparator>",
+      "assets": [
+        "red-cloth",
+        "sage-cloth"
+      ],
+      "contract": "Integer reveal 0\u2013100, native slider input and endpoint buttons, visual clipping and divider are based on actual value. Events per distinct input, decimal form. Decorative comparison only, no image editing."
+    },
+    {
+      "slug": "revision-tile",
+      "tag": "tw-revision-tile",
+      "title": "Revision Tile",
+      "serial": "NO.22 \u2022 REVISION PRESS",
+      "description": "Record reversible changes to an ornamental surface motif. The actual undo/redo cursor traverses a bounded history; a fresh edit after undo discards the future.",
+      "example": "<tw-revision-tile name=\"choice\"></tw-revision-tile>",
+      "assets": [
+        "tile",
+        "projector"
+      ],
+      "contract": "Three allowed motifs; bounded independent history of20. Commit distinct value, undo/redo move cursor, later commit truncates forward revisions. Silent programmatic value/reset reinitializes revision history. Form current motif; local decoration only."
     }
   ]
 }
