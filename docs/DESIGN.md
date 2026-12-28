@@ -44,3 +44,7 @@ Separate original physical alpha objects use shared frame-pixel registration; th
 
 ## Folio P verified live
 New independent physical raster layers share the exact art-coordinate plane. Stationary frames contain no prepainted state; computed marks and independently movable points/lens use actual raster coordinates. See [design](folio-p/DESIGN.md).
+
+
+## Folio Q candidate
+Folio Q extends the workshop with original wood, brass, cream paper and dark slate mechanisms; exact coordinate planes register independently moving tools to computed state. See [design](folio-q/DESIGN.md).
