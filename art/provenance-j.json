@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-j.png",
+  "sha256": "125e206e391b56d0a9aa13a12e7fcd893ad81c803620c76e00eb74c28a80e9a0",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio J. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. Newly authored Folio J source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-j.py",
+  "layers": [
+    {
+      "file": "art/layers-j/cord-network-frame.webp",
+      "slug": "cord-network",
+      "role": "frame",
+      "sha256": "750285978dbb40dfe6c0573b1a8dcc5754c9cc8b7232251dc5a057aae2014c49",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 354,
+      "height": 243,
+      "atlasBox": [
+        35,
+        14,
+        389,
+        257
+      ]
+    },
+    {
+      "file": "art/layers-j/cord-network-mechanism.webp",
+      "slug": "cord-network",
+      "role": "mechanism",
+      "sha256": "6c08de1a741bba6b485387ea672432715da8e1fdee4b071d943313b5c6ef8ae6",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 336,
+      "height": 128,
+      "atlasBox": [
+        411,
+        76,
+        747,
+        204
+      ]
+    },
+    {
+      "file": "art/layers-j/coin-counter-frame.webp",
+      "slug": "coin-counter",
+      "role": "frame",
+      "sha256": "c85e03ecbd10576431059b426a19f2a0a9fc5672ba15141f0f53f02afeec3b4a",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 455,
+      "height": 220,
+      "atlasBox": [
+        765,
+        29,
+        1220,
+        249
+      ]
+    },
+    {
+      "file": "art/layers-j/coin-counter-mechanism.webp",
+      "slug": "coin-counter",
+      "role": "mechanism",
+      "sha256": "e621e8af73fd7d5ce8d30b95714d20c7decb000c7ee6fa4dceb3e2ec7b3b753c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 218,
+      "height": 232,
+      "atlasBox": [
+        1262,
+        21,
+        1480,
+        253
+      ]
+    },
+    {
+      "file": "art/layers-j/weekly-leaf-frame.webp",
+      "slug": "weekly-leaf",
+      "role": "frame",
+      "sha256": "3407f36500032a55c670c3c3362da73715bc6630d4e20ed0ff3de0121deaa8dd",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 420,
+      "height": 245,
+      "atlasBox": [
+        13,
+        264,
+        433,
+        509
+      ]
+    },
+    {
+      "file": "art/layers-j/weekly-leaf-mechanism.webp",
+      "slug": "weekly-leaf",
+      "role": "mechanism",
+      "sha256": "cdfbb830baa5a996ee87dd54b3972ac7fbce33f78702541ab117fcc3ad636406",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 111,
+      "height": 236,
+      "atlasBox": [
+        530,
+        270,
+        641,
+        506
+      ]
+    },
+    {
+      "file": "art/layers-j/permutation-rack-frame.webp",
+      "slug": "permutation-rack",
+      "role": "frame",
+      "sha256": "469ab19b1ae6996990b3ea42ad10608fcdcc3d841a5fe807aff517696eeb7808",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 470,
+      "height": 241,
+      "atlasBox": [
+        740,
+        263,
+        1210,
+        504
+      ]
+    },
+    {
+      "file": "art/layers-j/permutation-rack-mechanism.webp",
+      "slug": "permutation-rack",
+      "role": "mechanism",
+      "sha256": "60250ee84e75c55df72d68b20fce1b4ec277c015d81cd477f6bc3465e33aa9bb",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 245,
+      "height": 217,
+      "atlasBox": [
+        1252,
+        283,
+        1497,
+        500
+      ]
+    },
+    {
+      "file": "art/layers-j/domino-jig-frame.webp",
+      "slug": "domino-jig",
+      "role": "frame",
+      "sha256": "63ed3a540657b8211dfea64da154a05088578348e7d3da0d96e0c04f3283ede2",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 290,
+      "height": 273,
+      "atlasBox": [
+        70,
+        520,
+        360,
+        793
+      ]
+    },
+    {
+      "file": "art/layers-j/domino-jig-mechanism.webp",
+      "slug": "domino-jig",
+      "role": "mechanism",
+      "sha256": "b0c3d668979c1818ca6383137d83773c360e4409157eb05b4fb68bbc2999a00c",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 142,
+      "height": 265,
+      "atlasBox": [
+        485,
+        528,
+        627,
+        793
+      ]
+    },
+    {
+      "file": "art/layers-j/automaton-gate-frame.webp",
+      "slug": "automaton-gate",
+      "role": "frame",
+      "sha256": "38a7eb76ae41f4dfd6b464c196b7985c711b845594ee03ff30017f45b350a28a",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 488,
+      "height": 260,
+      "atlasBox": [
+        722,
+        520,
+        1210,
+        780
+      ]
+    },
+    {
+      "file": "art/layers-j/automaton-gate-mechanism.webp",
+      "slug": "automaton-gate",
+      "role": "mechanism",
+      "sha256": "6baeeda7de6e48dcf59d6bd0b06e971b9da90df295068ed3ea27e0162d79538b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 240,
+      "height": 290,
+      "atlasBox": [
+        1255,
+        503,
+        1495,
+        793
+      ]
+    },
+    {
+      "file": "art/layers-j/parcel-nest-frame.webp",
+      "slug": "parcel-nest",
+      "role": "frame",
+      "sha256": "6cb49840878e59520e9b1dd008922bd332888bc9e40607f4e3858a66610ea289",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 397,
+      "height": 205,
+      "atlasBox": [
+        20,
+        810,
+        417,
+        1015
+      ]
+    },
+    {
+      "file": "art/layers-j/parcel-nest-mechanism.webp",
+      "slug": "parcel-nest",
+      "role": "mechanism",
+      "sha256": "ad126f222fe40c40f534c40a8c8584f65da561c321f4c9c5bbd2b2ae1dd27903",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 273,
+      "height": 188,
+      "atlasBox": [
+        449,
+        824,
+        722,
+        1012
+      ]
+    },
+    {
+      "file": "art/layers-j/gear-coupler-frame.webp",
+      "slug": "gear-coupler",
+      "role": "frame",
+      "sha256": "08e723198323c06aa39f4359e3a5ed0fc82883ca708e3ab5e1a1bd44eb9662ac",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 447,
+      "height": 207,
+      "atlasBox": [
+        765,
+        809,
+        1212,
+        1016
+      ]
+    },
+    {
+      "file": "art/layers-j/gear-coupler-mechanism.webp",
+      "slug": "gear-coupler",
+      "role": "mechanism",
+      "sha256": "085a3e362a3f2c12d103be9283581d864746b10a86256c0bcfe3005ad4da64d3",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 217,
+      "height": 207,
+      "atlasBox": [
+        1260,
+        809,
+        1477,
+        1016
+      ]
+    }
+  ]
+}
