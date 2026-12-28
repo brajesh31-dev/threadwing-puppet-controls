@@ -1,0 +1,5 @@
+# Motion choreography
+
+Carriage position follows an integer checkpoint. Cabinet selected drawer transforms relative to the tablist. Proof punch marks follow the prefix and the press tilts. Balance beam rotates within sixteen degrees of the decorative signed difference; each mass scales independently and is invisible at zero. The folio pointer chooses a direct page while the paper folds skew with page position. Palette rotation accompanies native radio selection and the actual preview fill. Cloth reveal animates the clipping boundary, while the divider is translated with the same integer proportion. Revision tile rotates with the current history cursor, not with click count.
+
+No animation gates the actual state: input commits immediately, status and form update in the same draw, and reversed input renders from the new value. Reduced motion eliminates nonessential transitions; no sound, media playback or generated audio. Reconnection installs a new abort-scoped listener set so a stale instance does not accumulate input handlers.
