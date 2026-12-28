@@ -1,6 +1,6 @@
 # Folio N · native runtime contracts
 
-Eight newly implemented native form-associated controls, independent and dependency-free. The previously verified count remains 102 until hosted checks pass. Every visual effect is computed from actual state.
+Eight newly implemented native form-associated controls, independent and dependency-free. The eight Folio N controls are verified by actual hosted browser and Pages deployment, bringing the verified live total to 110; independent manual visual review remains pending. Every visual effect is computed from actual state.
 
 ## Layer Laminate
 
