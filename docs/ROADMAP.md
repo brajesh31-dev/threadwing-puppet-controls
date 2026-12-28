@@ -55,5 +55,5 @@ The fixed 219 target remains; 110 implemented and verified live. Folio N adds ei
 The fixed 219 target remains; 118 implemented and verified live. Folio O adds eight controls verified by native Chrome, Pages, CodeQL, direct exact public responses and independent live Hanoi Stand and Byte Rail review. 101 controls remain on the roadmap.
 
 
-## Folio P candidate
-The fixed 219 target remains; 126 implemented, 118 verified live. Folio P adds eight candidates; verified count changes only after hosted browser and Pages gates.
+## Folio P verified live
+The fixed 219 target remains; 126 implemented and verified live. Folio P adds eight independently verified native mechanisms. Hosted Pages/native browser/CodeQL, direct resource and representative manual checks passed.
