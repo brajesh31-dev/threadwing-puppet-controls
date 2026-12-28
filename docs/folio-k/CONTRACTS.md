@@ -1,6 +1,6 @@
 # Folio K · native runtime contracts
 
-Eight new independent, form-associated controls, all local and dependency-free. The verified count remains 78 until hosting is verified. Every effect is derived from canonical state and programmatic writes are silent.
+Eight new independent, form-associated controls, all local and dependency-free. The eight Folio K controls are verified live, making 86 verified in total after the corrected hosted browser and Pages gates. Every effect is derived from canonical state and programmatic writes are silent.
 
 ## Bracket Nest
 
