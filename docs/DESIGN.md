@@ -36,3 +36,7 @@ Original separate physical alpha layers and blank frames use shared frame-pixel 
 
 ## Folio N verified live
 New independent original physical raster layers are registered to actual frame pixels through the shared SVG plane. Blank interiors prevent duplicate hardware or floating markers. See [design](folio-n/DESIGN.md).
+
+
+## Folio O candidate
+Separate original physical alpha objects use shared frame-pixel registration; the Hanoi disc crop is reused only as four independently moving size-scaled physical images. No data geometry is prepainted on blank frames. See [design](folio-o/DESIGN.md).
