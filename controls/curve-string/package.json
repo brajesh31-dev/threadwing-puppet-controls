@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-curve-string",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Adjust two cubic control ordinates and a local progress value. An actual plotted cubic curve changes shape, and the brass marker tracks the evaluated point on that curve."
+}
