@@ -1,0 +1,120 @@
+{
+  "target": 219,
+  "priorLive": 70,
+  "expansionImplemented": 8,
+  "expansionLive": 0,
+  "components": [
+    {
+      "slug": "cord-network",
+      "tag": "tw-cord-network",
+      "title": "Cord Network",
+      "serial": "NO.71 • GRAPH CONNECTIVITY",
+      "description": "Toggle the six possible cords among four rehearsal pegs; real connected groups appear on the board and the brass shuttle follows the number of connected groups.",
+      "keys": [
+        "cord-network-frame",
+        "cord-network-mechanism"
+      ],
+      "example": "<tw-cord-network name=\"choice\"></tw-cord-network>",
+      "api": "Four fixed nodes A–D, six undirected edges in AB, AC, AD, BC, BD, CD order. Value is a six-bit mask (0–63), ordered connected components are computed by graph traversal. Buttons toggle individual edges by keyboard/touch; no network access.",
+      "versionKey": "cd366f8fe72d"
+    },
+    {
+      "slug": "coin-counter",
+      "tag": "tw-coin-counter",
+      "title": "Coin Counter",
+      "serial": "NO.72 • EXACT MINIMUM CHANGE",
+      "description": "Set a fictional token amount and choose available denominations. The brass stack and numbered coin wells show the actual fewest-token exact solution, or no exact change.",
+      "keys": [
+        "coin-counter-frame",
+        "coin-counter-mechanism"
+      ],
+      "example": "<tw-coin-counter name=\"choice\"></tw-coin-counter>",
+      "api": "Amount 0–40, enabled denominations 1, 3, 7, 10; dynamic programming chooses minimum count and prefers larger denominations on ties. This is local educational arithmetic, not currency or a payment. Empty denominations allow only zero.",
+      "versionKey": "a2cc94a3b070"
+    },
+    {
+      "slug": "weekly-leaf",
+      "tag": "tw-weekly-leaf",
+      "title": "Weekly Leaf",
+      "serial": "NO.73 • RECURRING REHEARSAL DAYS",
+      "description": "Select a local start weekday and recurring weekdays. Six actual next rehearsal offsets appear on the seven-slot calendar and the enamel marker moves to the first selected offset.",
+      "keys": [
+        "weekly-leaf-frame",
+        "weekly-leaf-mechanism"
+      ],
+      "example": "<tw-weekly-leaf name=\"choice\"></tw-weekly-leaf>",
+      "api": "Start Monday=0 through Sunday=6, weekday bitmask Monday bit0. The next six occurrences include offset zero if selected; offsets from the fictional start, no external calendars or timezone. Empty selection yields no occurrences.",
+      "versionKey": "0996c22edf4c"
+    },
+    {
+      "slug": "permutation-rack",
+      "tag": "tw-permutation-rack",
+      "title": "Permutation Rack",
+      "serial": "NO.74 • LEXICOGRAPHIC PERMUTATION",
+      "description": "Choose an exact rank from 0–23 or increment it; the four physical ticket positions show the corresponding permutation, reconstructed without storing all possible orders.",
+      "keys": [
+        "permutation-rack-frame",
+        "permutation-rack-mechanism"
+      ],
+      "example": "<tw-permutation-rack name=\"choice\"></tw-permutation-rack>",
+      "api": "Four unique labels A–D; 0–23 lexicographic factorial-number-system rank. Native number and next/previous buttons share canonical rank. The read-only order is independently generated from rank.",
+      "versionKey": "d6618274756c"
+    },
+    {
+      "slug": "domino-jig",
+      "tag": "tw-domino-jig",
+      "title": "Domino Jig",
+      "serial": "NO.75 • DOMINO PLACEMENT",
+      "description": "Seat actual two-cell pieces on a four-by-four board. Overlap and outside placements are rejected; the ivory tile slides to the current candidate and valid placed tiles keep their exact two cells.",
+      "keys": [
+        "domino-jig-frame",
+        "domino-jig-mechanism"
+      ],
+      "example": "<tw-domino-jig name=\"choice\"></tw-domino-jig>",
+      "api": "Board 4×4, value placements {cell:0–15,vertical:boolean} ordered; normalize drops colliding or out-of-bounds pieces. Set candidate by cell select and orientation. Place/remove last; complete means all 16 cells occupied. Candidate is local view state, not form value.",
+      "versionKey": "43404ef813ad"
+    },
+    {
+      "slug": "automaton-gate",
+      "tag": "tw-automaton-gate",
+      "title": "Automaton Gate",
+      "serial": "NO.76 • FINITE-STATE REHEARSAL",
+      "description": "Enter a real sequence of A/B rehearsal cues. The puppet traverses the three-stage carved gate based on the deterministic automaton that recognizes the suffix ABA.",
+      "keys": [
+        "automaton-gate-frame",
+        "automaton-gate-mechanism"
+      ],
+      "example": "<tw-automaton-gate name=\"choice\"></tw-automaton-gate>",
+      "api": "Uppercase A/B only, maximum 24 accepted characters. Four states 0,1,2,3 track longest suffix matching prefix of ABA; state3 is accepting. Native textarea, buttons append, clear. Invalid characters are normalized away; no code evaluation.",
+      "versionKey": "3eee346e9517"
+    },
+    {
+      "slug": "parcel-nest",
+      "tag": "tw-parcel-nest",
+      "title": "Parcel Nest",
+      "serial": "NO.77 • FIRST-FIT PACKING",
+      "description": "Choose actual wooden parcel sizes and pack them into fixed ten-unit crates. Each parcel appears in its real first-fit crate, opening a new crate only when necessary.",
+      "keys": [
+        "parcel-nest-frame",
+        "parcel-nest-mechanism"
+      ],
+      "example": "<tw-parcel-nest name=\"choice\"></tw-parcel-nest>",
+      "api": "At most eight integer parcel sizes 1–10, in insertion order. First-fit (not optimal) scans existing crates in order for sufficient remaining capacity. Add, remove last, clear; derived bins preserve insertion order.",
+      "versionKey": "6432a4cf72ba"
+    },
+    {
+      "slug": "gear-coupler",
+      "tag": "tw-gear-coupler",
+      "title": "Gear Coupler",
+      "serial": "NO.78 • GEAR RATIO AND PHASE",
+      "description": "Set both tooth counts and handwheel position; a separate pair of brass gear images rotates in opposing directions and the actual ideal gear ratio and driven phase update.",
+      "keys": [
+        "gear-coupler-frame",
+        "gear-coupler-mechanism"
+      ],
+      "example": "<tw-gear-coupler name=\"choice\"></tw-gear-coupler>",
+      "api": "Driver and driven tooth counts 12–60; driver angle 0–359 degrees. Ideal external gear ratio driver/driven; driven angle is negative driver angle times ratio modulo 360. Educational phase model, not mechanical clearance or physical gear design.",
+      "versionKey": "8bb2533a7bb4"
+    }
+  ]
+}
