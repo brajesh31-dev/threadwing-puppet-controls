@@ -35,10 +35,10 @@ try{
   page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(!r.url().startsWith(origin)&&!r.url().startsWith('data:'))external.push(r.url())});
   await page.goto(origin+'/index.html');
   await page.evaluate(tags=>Promise.all(tags.map(x=>customElements.whenDefined(x))),catalog.components.map(c=>c.tag));
-  assert.equal(await page.locator('main .entry').count(),30);
-  await page.locator('#gallery-search').fill('bobbin stepper');assert.equal(await page.locator('#gallery-count').textContent(),'1 of 30 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),1);
-  await page.locator('#gallery-search').fill('no such mechanism');assert.equal(await page.locator('#gallery-count').textContent(),'0 of 30 controls');assert.equal(await page.locator('#gallery-empty').isVisible(),true);
-  await page.locator('#gallery-clear').click();assert.equal(await page.locator('#gallery-count').textContent(),'30 of 30 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),30);
+  assert.equal(await page.locator('main .entry').count(),38);
+  await page.locator('#gallery-search').fill('bobbin stepper');assert.equal(await page.locator('#gallery-count').textContent(),'1 of 38 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),1);
+  await page.locator('#gallery-search').fill('no such mechanism');assert.equal(await page.locator('#gallery-count').textContent(),'0 of 38 controls');assert.equal(await page.locator('#gallery-empty').isVisible(),true);
+  await page.locator('#gallery-clear').click();assert.equal(await page.locator('#gallery-count').textContent(),'30 of 38 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),38);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'gallery overflow');
   assert.equal(await page.evaluate(()=>[...document.querySelectorAll('img')].every(i=>i.complete&&i.naturalWidth>0)),true);
   // Verify each independent demo has two genuine isolated control instances.
