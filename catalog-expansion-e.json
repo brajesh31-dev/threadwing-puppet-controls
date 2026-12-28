@@ -1,0 +1,112 @@
+{
+  "target": 219,
+  "priorLive": 30,
+  "expansionImplemented": 8,
+  "expansionLive": 0,
+  "components": [
+    {
+      "slug": "calendar-leaf",
+      "tag": "tw-calendar-leaf",
+      "title": "Calendar Leaf",
+      "serial": "NO.31 \u2022 DATE EASEL",
+      "description": "Select an actual local Gregorian date from a fictional rehearsal calendar. The selected calendar cell is illuminated by the moving brass marker and the calendar changes across month boundaries.",
+      "keys": [
+        "calendar",
+        "marker"
+      ],
+      "example": "<tw-calendar-leaf name=\"choice\"></tw-calendar-leaf>",
+      "api": "ISO date within fictional 2028 calendar; invalid or impossible date defaults Feb28. UTC date arithmetic avoids timezone/DST drift. Native date change and previous/next day, Gregorian leap day, year boundary disables. Form ISO string. No actual schedule."
+    },
+    {
+      "slug": "call-clock",
+      "tag": "tw-call-clock",
+      "title": "Call Clock",
+      "serial": "NO.32 \u2022 LOCAL TIME DIAL",
+      "description": "Set a local time-of-day label (not a timer). Two brass hands point at actual hour and minute values and carry correctly through a day boundary.",
+      "keys": [
+        "clock",
+        "hand"
+      ],
+      "example": "<tw-call-clock name=\"choice\"></tw-call-clock>",
+      "api": "24-hour HH:mm, invalid defaults09:30. Native time input or five-minute wraps across midnight, no real clock, scheduling or timer. Clock hand angles derived from hour+minute, form HH:mm string."
+    },
+    {
+      "slug": "stage-coordinate",
+      "tag": "tw-stage-coordinate",
+      "title": "Stage Coordinate",
+      "serial": "NO.33 \u2022 BLOCKING BOARD",
+      "description": "Set a genuine two-dimensional point on a local theatrical blocking board. Drag the wooden puppet marker or independently set labeled native sliders; both coordinates control its physical position.",
+      "keys": [
+        "board",
+        "puppet"
+      ],
+      "example": "<tw-stage-coordinate name=\"choice\"></tw-stage-coordinate>",
+      "api": "Independent integer x/y0\u2013100, actual pointer-captured movement within local board, native slider alternatives, center action, JSON form tuple. Pointer cancellation stops updates without rolling back committed point. No real location or targeting."
+    },
+    {
+      "slug": "bundle-check",
+      "tag": "tw-bundle-check",
+      "title": "Bundle Check",
+      "serial": "NO.34 \u2022 TRI-STATE DRAWERS",
+      "description": "Select single materials or whole independent bundles. Parent checkboxes show a genuine mixed selection state while drawer latches reflect none, partial or full completion.",
+      "keys": [
+        "drawers",
+        "latch"
+      ],
+      "example": "<tw-bundle-check name=\"choice\"></tw-bundle-check>",
+      "api": "Fixed six members in two groups; no cap, group toggle all/none, parent checkbox indeterminate on partial. Canonically ordered unique list, JSON form. Distinct hierarchical grouped selection, no stock or transactions."
+    },
+    {
+      "slug": "pigment-blend",
+      "tag": "tw-pigment-blend",
+      "title": "Pigment Blend",
+      "serial": "NO.35 \u2022 PAINT BENCH",
+      "description": "Combine two independent fictional pigment amounts with a fixed cream base. The actual computed RGB color fills a stage swatch while both original pigment jars respond to their respective amounts.",
+      "keys": [
+        "redjar",
+        "bluejar"
+      ],
+      "example": "<tw-pigment-blend name=\"choice\"></tw-pigment-blend>",
+      "api": "Two independent integer pigment amounts0\u201310 with fixed cream base2. RGB channel arithmetic (cream [239,224,189], red [158,67,47], blue [43,82,120]); readonly computed hex. Model interpolation only, not chemistry. JSON form amounts."
+    },
+    {
+      "slug": "line-compositor",
+      "tag": "tw-line-compositor",
+      "title": "Line Compositor",
+      "serial": "NO.36 \u2022 TYPESETTING FRAME",
+      "description": "Compose a bounded local string into actual lines at a chosen column width. Brass spacers move as the line measure changes and paper preview renders the exact wrapped line output.",
+      "keys": [
+        "frame",
+        "spacer"
+      ],
+      "example": "<tw-line-compositor name=\"choice\"></tw-line-compositor>",
+      "api": "Bounded text180 UTF-16 units and integer width8\u201332. Explicit newline segments preserved; spaces normalized between words; long words split by Unicode code point, not full graphemes. Readonly fresh lines array. JSON form object, actual literal text preview, no exports."
+    },
+    {
+      "slug": "literal-proof",
+      "tag": "tw-literal-proof",
+      "title": "Literal Proof",
+      "serial": "NO.37 \u2022 PROOFREADING LOUPE",
+      "description": "Find and replace literal text in a bounded local paper proof. The loupe moves as matches are found; preview shows the exact proposed result and Commit updates the actual source text.",
+      "keys": [
+        "loupe",
+        "proofcard"
+      ],
+      "example": "<tw-literal-proof name=\"choice\"></tw-literal-proof>",
+      "api": "Local text capped180 UTF-16 units, find/replace24 each. Exact case-sensitive literal nonoverlapping match count, preview capped180. Commit changes source to preview, no-op disabled. Empty find returns source, no regex evaluation. Text rendered literally; no files, storage or communications."
+    },
+    {
+      "slug": "outline-rack",
+      "tag": "tw-outline-rack",
+      "title": "Outline Rack",
+      "serial": "NO.38 \u2022 BRANCHING LABELS",
+      "description": "Explore a real local expandable hierarchy of workshop labels. Opening and collapsing a branch changes its actual visible children, and selecting a leaf stores its complete path without changing independent branch expansion.",
+      "keys": [
+        "tree",
+        "tag"
+      ],
+      "example": "<tw-outline-rack name=\"choice\"></tw-outline-rack>",
+      "api": "Independent expanded groups and selected complete path. Whitelist groups wood/paper/cloth and six paths; selected path remains even if its parent collapses. Actual hidden child lists and native buttons, programmatic collapse restores focus when inside; JSON form object. Not authorization."
+    }
+  ]
+}
