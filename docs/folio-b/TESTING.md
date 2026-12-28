@@ -1,0 +1,9 @@
+# Verification checkpoint — source preview expansion B
+
+Static local evidence: python tests/static-b.py verifies eight unique additional native tags (none duplicates first six), every self-contained runtime parses, actual embedded WebP hashes equal original source layers, all 16 distinct alpha WebPs verified, each private manifest/type/demo path/export coherent, no imports/runtime network/audio calls. Browser harness parses. Static checks not DOM interaction or type compiler verification.
+
+Actual browser harness: node tests/browser-b.mjs uses an already authorized installed Playwright Chromium, no installer. CHROMIUM_PATH optional path to existing compatible executable. Loopback local source and 930,390,320 CSS-pixel widths, both motion modes (48 native cases, six gallery profiles). Per control: real DOM/native user actions, keyboard and pointer/touch in narrow contexts, form values/exclusion/reset, companion independence, event detail and blocked states, reconnected stepper handler count, actual gallery/demo widths and image decode; checks zero unexpected external requests and page errors.
+
+This environment previously failed to launch the source Chromium wrapper because /usr/lib/chromium/chromium absent and cache executable missing. No installer retry or workaround; expansion actual browser run pending authorized hosted environment/reviewer. No browser pass, screenshot or live count asserted. Type definitions are candidate contracts, not independently compiled.
+
+Before integration: review visual crop/orientation/overlap on actual device, responsive screenshots, keyboard/focus through collapsed disclosure and capped selections, range endpoints crossing and actual commit, filter selection persistence, conserved drawer totals, literal scroll text and form exclusion on disabled. No actual files/messages, external services or sound permitted.
