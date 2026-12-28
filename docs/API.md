@@ -1,6 +1,6 @@
 # Public local control contracts
 
-Six dependency-free ES modules, distinct custom-element tags, inline templates/styles/art, independent instances and form-associated native state. Modern ElementInternals-capable browsers expected; host owns actual external application action.
+The initial six dependency-free ES modules, distinct custom-element tags, inline templates/styles/art, independent instances and form-associated native state. Modern ElementInternals-capable browsers expected; host owns actual external application action.
 
 | Tag | State and API | Composed change detail |
 |---|---|---|
@@ -19,3 +19,7 @@ All change events bubble and are composed. Programmatic property writes generall
 - Timer monotonic performance.now; disconnect/disable silently freeze and stop frame scheduling. Reconnect does not restart. Completion once; reset clears elapsed.
 
 Candidate declarations supplied but not compiled. See component-specific README and actual browser fixture; do not claim unsupported runtime or installed versions.
+
+## Expansion contracts
+
+[Folio B](folio-b/CONTRACTS.md) · [Folio C](folio-c/CONTRACTS.md) · [Folio D](folio-d/CONTRACTS.md) are verified live. [Folio E](folio-e/CONTRACTS.md) adds eight local candidate state contracts awaiting hosted browser verification. Per-control guides and declarations remain the exact source reference.
