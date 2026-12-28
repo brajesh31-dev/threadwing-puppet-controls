@@ -1,9 +1,19 @@
 # Verification evidence
 
-Completed static: python tests/static.py verifies six module syntax, unique definitions, embedded exact original alpha WebP references, private manifests, source demo/type paths, no declared imports or runtime network/audio calls. node --check tests/browser.mjs verifies harness syntax. No DOM behavior asserted.
+## First public source-preview checkpoint
 
-Actual browser harness: node tests/browser.mjs uses already authorized local Playwright Chromium; optional CHROMIUM_PATH selects existing executable. Loopback source in 1200,390,320 widths, normal/reduced motion, forms/keyboard, hold cancel/confirm, reorder, timer reconnect, independent instances, gallery width/image decode and error/external-request checks. Eighteen planned native cases and three gallery widths, not executed here.
+The first six original native controls passed static and hosted browser verification at commit `1581519101bd3b696eee2f516481f2b0d87615d7` on 28 December 2026. This is a development preview, not an assertion of a completed 219-control catalog.
 
-Local Chromium wrapper launch failed because /usr/lib/chromium/chromium missing; Playwright cache executable also absent. No installer download retry or circumvention. No browser pass, rendered gallery screenshot or live deployment claim. Declarations not compiled here.
+- `python tests/static.py`: six module syntax checks, unique definitions, exact embedded original alpha WebP data matches, private manifests, source demo/type paths, no runtime imports or declared network/audio calls.
+- `node tests/browser.mjs`: [hosted existing Chrome verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988583) passed 36 native standalone interaction scenarios (six controls × 930, 390 and 320 CSS pixels × standard/reduced motion), six gallery viewport/motion combinations, image decode, form/keyboard behavior, hold cancellation/confirmation, reorder, timer lifecycle, independent instances, overflow, and no external requests or page errors. Local wrapper was unavailable, so no local browser pass is claimed.
+- The Pages deploy initially failed before the Pages source was enabled. After enabling Actions-backed Pages, the same verified deployment job succeeded on attempt 2.
+- Seven canonical routes in the actual public sitemap (homepage plus six standalone control demos), robots.txt and sitemap.xml returned HTTP 200; each canonical page included its expected URL.
+- [CodeQL analysis](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988549) passed. All four actual security lists (malware, Dependabot, code scanning, secret scanning) had zero open alerts at this checkpoint.
 
-Before publication, repeat actual native touch and keyboard tests, intermediate cancellation/reversal, material/visual alignment inspection, alpha edge and gallery mobile checks, independent instance/lifecycle and form reset. Verify package allowlist and original embedded art approval. No fake quality claim or live count. Target219, six local implementations, zero live.
+## What this does not prove
+
+The 219-control target is not yet fulfilled. No public package, release or independent type compilation is claimed. No licensing permission is granted by publication of the preview. Each future control needs its own contract checks, original artwork provenance and actual hosted browser verification before expanding the live count.
+
+## Reproduce
+
+Run `python3 tests/static.py` and `node --check tests/browser.mjs`. The browser harness requires an existing compatible Chrome or Chromium executable and a test-only Playwright install; use `CHROMIUM_PATH` to select that executable. It uses a local loopback server, synthetic controls and local state only. Never insert private values into fixtures or enable audio. See the pinned Pages workflow for the hosted setup.
