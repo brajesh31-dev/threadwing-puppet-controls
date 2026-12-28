@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 102,
+  "implemented": 110,
   "live": 102,
   "components": [
     {
@@ -1375,6 +1375,118 @@
       "example": "<tw-elimination-carousel name=\"choice\"></tw-elimination-carousel>",
       "api": "Ring size 3–8, step 1–8, turn 0–size−1. Josephus-style counting from index0; remove each step-th label, resume from following index. The order includes final remaining label as last entry. Next/previous traverse the deterministic prefix; changing size/step resets turn. Fictional labels only.",
       "versionKey": "b6b4f3a9eeb1"
+    },
+    {
+      "slug": "layer-laminate",
+      "tag": "tw-layer-laminate",
+      "title": "Layer Laminate",
+      "serial": "NO.103 • ORDERED ALPHA COMPOSITING",
+      "description": "Adjust two actual glaze opacities and their stacking order. The ivory paper panel displays a true source-over composite, with the separate glass clip marking the front layer.",
+      "keys": [
+        "layer-laminate-frame",
+        "layer-laminate-mechanism"
+      ],
+      "example": "<tw-layer-laminate name=\"choice\"></tw-layer-laminate>",
+      "api": "Fixed opaque base RGB (236,220,183), amber source (178,65,45), blue source (46,92,120), alpha integers 0–100. Source-over RGB channels computed in stacking order, rounded only at final output. No real pigment or optical measurement.",
+      "versionKey": "3b2c3be93c0a"
+    },
+    {
+      "slug": "token-segmentation",
+      "tag": "tw-token-segmentation",
+      "title": "Token Segmentation",
+      "serial": "NO.104 • DICTIONARY WORD BREAK",
+      "description": "Enter a bounded local label string and choose permitted dictionary tokens. The paper strip shows a real minimum-token segmentation when possible; the separate cutter aligns with the first actual break.",
+      "keys": [
+        "token-segmentation-frame",
+        "token-segmentation-mechanism"
+      ],
+      "example": "<tw-token-segmentation name=\"choice\"></tw-token-segmentation>",
+      "api": "Source lower-case a–z only, maximum 24 characters. Dictionary [cord,co,rd,map,pin,maple,leaf,le,af] selected by nine-bit mask; dynamic programming chooses fewest tokens, ties lexical joined sequence. Empty string succeeds as empty; impossible nonempty source sets native custom validity.",
+      "versionKey": "acc871366988"
+    },
+    {
+      "slug": "group-ledger",
+      "tag": "tw-group-ledger",
+      "title": "Group Ledger",
+      "serial": "NO.105 • CATEGORY COUNTS AND TOTALS",
+      "description": "Edit four local material records and their signed units. The slate ledger computes actual counts and signed totals by category, with a brass marker moving to the most populated group.",
+      "keys": [
+        "group-ledger-frame",
+        "group-ledger-mechanism"
+      ],
+      "example": "<tw-group-ledger name=\"choice\"></tw-group-ledger>",
+      "api": "Four records with group oak, linen or brass and whole units −9 to 9. Summary keeps all three fixed categories, including empty groups. Marker chooses highest record count, ties in order oak, linen, brass. Local abstract units, not currency.",
+      "versionKey": "1f952b4626c5"
+    },
+    {
+      "slug": "track-allocator",
+      "tag": "tw-track-allocator",
+      "title": "Track Allocator",
+      "serial": "NO.106 • MINIMUM INTERVAL LANES",
+      "description": "Set four actual rehearsal intervals. The green rail assigns each to the first available non-overlapping lane; the minimum number of lanes and true interval placement update.",
+      "keys": [
+        "track-allocator-frame",
+        "track-allocator-mechanism"
+      ],
+      "example": "<tw-track-allocator name=\"choice\"></tw-track-allocator>",
+      "api": "Four nonempty half-open integer ranges [start,end) inside 0–12; start 0–11, end 1–12. Normalization raises end to at least start+1. Sort by start then source order, reuse the first lane whose last end ≤ start, otherwise allocate a new lane. Touching endpoints share a lane.",
+      "versionKey": "bfc8c1f2958d"
+    },
+    {
+      "slug": "scene-choice",
+      "tag": "tw-scene-choice",
+      "title": "Scene Choice",
+      "serial": "NO.107 • RANKED FICTIONAL SCENE CHOICE",
+      "description": "Rank three fictional stage scenes on five local rehearsal cards. The tally panel computes an actual transfer round and identifies the remaining chosen scene; the stamp moves to its column.",
+      "keys": [
+        "scene-choice-frame",
+        "scene-choice-mechanism"
+      ],
+      "example": "<tw-scene-choice name=\"choice\"></tw-scene-choice>",
+      "api": "Five complete rankings of M moon, F forest, H harbor. Count highest active preference; majority is more than half (3 of 5). Otherwise remove least-count scene; ties remove the last in fixed order M,F,H. Transfer preferences until a winner. Fictional local selection, not a real election.",
+      "versionKey": "898c2aaab2a8"
+    },
+    {
+      "slug": "dot-cell",
+      "tag": "tw-dot-cell",
+      "title": "Dot Cell",
+      "serial": "NO.108 • SIX-DOT LETTER PATTERN",
+      "description": "Choose a basic uncontracted English Braille letter or edit six actual dot positions. The embossed paper cell shows the real Unicode pattern and its matching basic letter, with the separate punch following the highest active dot.",
+      "keys": [
+        "dot-cell-frame",
+        "dot-cell-mechanism"
+      ],
+      "example": "<tw-dot-cell name=\"choice\"></tw-dot-cell>",
+      "api": "Mask 0–63; dot numbers 1–3 left column top-down and 4–6 right column top-down. Basic English A–Z uncontracted letter patterns only. Unknown/multimarker patterns remain custom; no translation or accessibility-device claim.",
+      "versionKey": "eae8b53618de"
+    },
+    {
+      "slug": "determinant-slate",
+      "tag": "tw-determinant-slate",
+      "title": "Determinant Slate",
+      "serial": "NO.109 • EXACT THREE-BY-THREE DETERMINANT",
+      "description": "Edit nine actual small values. The slate computes an exact determinant and the three signed first-row cofactor terms; a brass clamp marks negative, zero or positive orientation.",
+      "keys": [
+        "determinant-slate-frame",
+        "determinant-slate-mechanism"
+      ],
+      "example": "<tw-determinant-slate name=\"choice\"></tw-determinant-slate>",
+      "api": "Nine row-major integers −3 through 3. Determinant via first-row cofactor expansion. Exposes signed cofactors, signed terms and exact sum; zero singular state is valid. Educational arithmetic only.",
+      "versionKey": "6dd8ae062e18"
+    },
+    {
+      "slug": "complex-plane",
+      "tag": "tw-complex-plane",
+      "title": "Complex Plane",
+      "serial": "NO.110 • COMPLEX PRODUCT GEOMETRY",
+      "description": "Set two abstract complex numbers. Their true product is plotted as an actual vector on the wooden plane; the separate brass compass pointer turns toward its computed direction.",
+      "keys": [
+        "complex-plane-frame",
+        "complex-plane-mechanism"
+      ],
+      "example": "<tw-complex-plane name=\"choice\"></tw-complex-plane>",
+      "api": "Four integers a,b,c,d in −3..3 for z=a+bi, w=c+di. Product (ac−bd, ad+bc), modulus hypot, argument atan2 in degrees; null argument at zero. Uniform coordinate scale and descriptive arithmetic only.",
+      "versionKey": "c63decdd7924"
     }
   ]
 }
