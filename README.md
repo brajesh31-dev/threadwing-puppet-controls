@@ -2,9 +2,9 @@
 
 Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; six objects carry six different local state contracts.
 
-**Candidate target: 219. Implemented locally: 6. Verified live: 0. Registry releases/packages: 0.** The target was selected once. The first six are a quality-gated foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented and verified live: 6. Registry releases/packages: 0.** The target was selected once. The first six are a quality-gated foundation, not a claim that the target is already built.
 
-[Local gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
+[Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
 ## Explore the mechanisms
 
@@ -27,7 +27,7 @@ Serve authorized local candidate loopback:
 
     python3 -m http.server 8080 --bind 127.0.0.1
 
-Open localhost:8080. Six independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. Actual browser verification pending.
+Open localhost:8080. Six independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
 
 ## Integration
 
@@ -40,7 +40,11 @@ Embedded artwork requires no separate runtime image requests. Private source man
 
 ## Current verification
 
-Static evidence: six standalone module syntax checks, exact embedded image matches, 17 distinct alpha WebP layers and private package inventory verified. Browser regression scenarios written for all six across 1200,390,320 CSS widths, normal/reduced motion, keyboard/pointer actions, forms and independent instances, **not run**. Installed Chromium wrapper couldn't locate executable; no cached Playwright browser. No downloader workaround or fabricated screenshots. Root reviewer should run actual suite and inspect visual alignment before publication or quality comparison claims.
+Static source checks passed: six standalone module syntax checks, exact embedded image comparisons, 17 distinct alpha WebP layers, private package inventory and source/demo/type paths.
+
+[Hosted verification and Pages deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988583) passed at commit `1581519101bd3b696eee2f516481f2b0d87615d7`: 36 independent control scenarios (6 controls × 3 viewport widths × 2 motion preferences), gallery rendering/overflow, asset decode, real native input and form interactions, and zero external requests/page errors. Deployment succeeded on attempt 2 after enabling GitHub Pages. All seven canonical routes in the published sitemap returned HTTP 200 with their expected canonical URLs. [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988549) passed; malware, dependency, code-scanning and secret-scanning lists had no open findings at the checkpoint. Local Chromium was unavailable; the browser evidence above is hosted, not a claimed local run. Type declarations have not been independently compiled.
+
+This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
 ## Rights and scope
 
