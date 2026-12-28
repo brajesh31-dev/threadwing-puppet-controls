@@ -1,8 +1,8 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; thirty-eight implemented objects carry thirty-eight different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; forty-six implemented objects carry forty-six different local state contracts.
 
-**Roadmap target: 219. Implemented: 38. Verified live: 38. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls; the target is not yet built.
+**Roadmap target: 219. Implemented: 46. Verified live: 38. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original local candidates pending hosted verification; the target is not yet built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -75,6 +75,20 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Literal Proof | Find and replace literal text in a bounded local paper proof. The loupe moves as matches are found; preview shows the exact proposed result and Commit updates the actual source text. | [Demo](controls/literal-proof/demo.html) · [API](controls/literal-proof/README.md) |
 | Outline Rack | Explore a real local expandable hierarchy of workshop labels. Opening and collapsing a branch changes its actual visible children, and selecting a leaf stores its complete path without changing independent branch expansion. | [Demo](controls/outline-rack/demo.html) · [API](controls/outline-rack/README.md) |
 
+
+### Folio F: eight local candidate mechanisms (hosted verification pending)
+
+| Control | Functional contract | Standalone preview |
+|---|---|---|
+| Aspect Jig | Resize a real two-dimensional paper frame, with optional 2:1 aspect lock. The two dimensions remain independent when unlocked, and engaging the lock reconciles the pair. | [Demo](controls/aspect-jig/demo.html) · [API](controls/aspect-jig/README.md) |
+| Fraction Wheel | Edit a genuine fraction and simplify it using its greatest common divisor. A carved dial fills the actual proportion, and reducing the pair preserves that proportion exactly. | [Demo](controls/fraction-wheel/demo.html) · [API](controls/fraction-wheel/README.md) |
+| Tray Assignment | Assign three distinct carved props to three actual tray sockets. Choosing an already used socket automatically swaps its old occupant into the previous socket; the mapping remains one-to-one. | [Demo](controls/tray-assignment/demo.html) · [API](controls/tray-assignment/README.md) |
+| Snap Rail | Choose a free position and a quantization increment. The brass shoe snaps to the nearest allowed division while the raw position remains separately visible and editable. | [Demo](controls/snap-rail/demo.html) · [API](controls/snap-rail/README.md) |
+| Draw Cabinet | Draw each of four fictional cue labels exactly once in a reproducible seeded order. The dispenser ejects the actual next label and retains a finite exhausted state. | [Demo](controls/draw-cabinet/demo.html) · [API](controls/draw-cabinet/README.md) |
+| Expression Strip | Enter a constrained local arithmetic expression. The paper receipt shows actual computed result or invalid state, with standard multiplication/division precedence and no eval or code execution. | [Demo](controls/expression-strip/demo.html) · [API](controls/expression-strip/README.md) |
+| Contrast Lens | Compare two actual digital colors through a decorative optical viewer. Independent foreground/background swatch choices compute relative luminance contrast, displayed ratio and a sample. | [Demo](controls/contrast-lens/demo.html) · [API](controls/contrast-lens/README.md) |
+| Margin Diff | Compare two bounded local strings with an actual contiguous-difference model. The dual paper frame highlights common prefix/suffix and the changed middle span as literal deletions and insertions. | [Demo](controls/margin-diff/demo.html) · [API](controls/margin-diff/README.md) |
+
 ## Gallery and standalone controls
 
 Editorial workbench composition, not themed dashboard tiles. Each object can run without the gallery, one standalone JavaScript ES module with inline styles/template/raster layers, no runtime dependencies, external artwork requests, shared global event handlers or audio.
@@ -109,6 +123,8 @@ Folio D has eight locally verified new standalone native modules, sixteen origin
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
 Folio E adds eight original native modules verified by strict local static checks, sixteen independent alpha WebPs and eighteen exact inline references. See [Folio E contracts](docs/folio-e/CONTRACTS.md), [art provenance](art/provenance-e.json) and [test plan](docs/folio-e/TESTING.md). Its 48 native browser scenarios, plus the 180 preserved previously hosted scenarios, make 228 verified hosted cases across 930/390/320 and normal/reduced motion. All 30 prior runtime, demo and artwork source bytes are unchanged. [Hosted Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52223554935) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52223554944) passed at exact source commit `133985f033d24b69a97bd898d95b47a84c16281c`. All 228 native cases passed; an outdated gallery-reset assertion was corrected to assert the implemented count and independently check the verified-live label. Direct checks returned the exact bytes for 39 canonical routes, sitemap, robots and both catalogs (43 total). A live visual inspection confirmed Calendar Leaf correctly advanced February 28 to February 29 and March 1, 2028.
+
+Folio F adds eight original native modules covered by strict local static checks, sixteen independent alpha WebPs and eighteen exact inline references. See [Folio F contracts](docs/folio-f/CONTRACTS.md), [art provenance](art/provenance-f.json) and [test plan](docs/folio-f/TESTING.md). Its 48 native browser cases alongside the 228 previously verified cases make 276 planned hosted scenarios across 930/390/320 and normal/reduced motion. All 38 prior runtime, demo and artwork source bytes remain unchanged. A local Pages build generated 47 canonical routes; no Folio F deployment, actual hosted/browser pass or new live count is claimed.
 
 ## Rights and scope
 
