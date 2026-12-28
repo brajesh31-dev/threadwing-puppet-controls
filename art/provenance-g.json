@@ -1,0 +1,315 @@
+{
+  "original": "art/original-atlas-g.png",
+  "sha256": "0e057fdf179d77ae8ccc7be8f92ed7b5a49b62b5514aa6bcf25a6e4a55c0ccee",
+  "size": [
+    1536,
+    1024
+  ],
+  "method": "Original built-in generated atlas; exact cropping and alpha WebP conversion; no reused assets. Original alpha retained.",
+  "layers": [
+    {
+      "name": "gate",
+      "region": [
+        46,
+        0,
+        362,
+        282
+      ],
+      "dimensions": [
+        299,
+        271
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/gate.webp",
+      "sha256": "cdc21a6304901006b6795e9c5c9d63b279ed4a2da4a5f3f798ba64780c73c5f7"
+    },
+    {
+      "name": "flap",
+      "region": [
+        487,
+        24,
+        735,
+        271
+      ],
+      "dimensions": [
+        236,
+        233
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/flap.webp",
+      "sha256": "8dbb8baea6f71169c8183b9ee6007524a538df783b1d1cd14c01a2851878a53d"
+    },
+    {
+      "name": "cam",
+      "region": [
+        836,
+        10,
+        1126,
+        291
+      ],
+      "dimensions": [
+        277,
+        265
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/cam.webp",
+      "sha256": "500a029ff8c827395b1a33cfe60ada69207433595c9c8ce8375962e93d662277"
+    },
+    {
+      "name": "follower",
+      "region": [
+        1243,
+        33,
+        1460,
+        277
+      ],
+      "dimensions": [
+        195,
+        232
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/follower.webp",
+      "sha256": "d848f9ee92e058d9cfbba20d8e1089beb0486ba0567d8a0802a34db032c84260"
+    },
+    {
+      "name": "bins",
+      "region": [
+        12,
+        304,
+        457,
+        528
+      ],
+      "dimensions": [
+        434,
+        206
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/bins.webp",
+      "sha256": "6376a5bee3e972721a9000a6be878e0ef42d2461c57c3abc0bd7be53479a4c8f"
+    },
+    {
+      "name": "bead",
+      "region": [
+        520,
+        312,
+        729,
+        514
+      ],
+      "dimensions": [
+        192,
+        188
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/bead.webp",
+      "sha256": "08a8c2d276ec4f1f1dc8bafe448433af0add5a445f41498bd28af93a4774dea8"
+    },
+    {
+      "name": "board",
+      "region": [
+        837,
+        290,
+        1101,
+        545
+      ],
+      "dimensions": [
+        254,
+        241
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-g/board.webp",
+      "sha256": "9aad30258c13b76cadde52c443b3207f88904fb0bceec840b9eccff8feb8fda3"
+    },
+    {
+      "name": "marker",
+      "region": [
+        1224,
+        294,
+        1472,
+        545
+      ],
+      "dimensions": [
+        228,
+        236
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/marker.webp",
+      "sha256": "4036558ea1d4b732475739fbb93f5dfe3d85ffa9b2e2f9723e50ee43a12ef720"
+    },
+    {
+      "name": "proscenium",
+      "region": [
+        17,
+        532,
+        433,
+        795
+      ],
+      "dimensions": [
+        399,
+        250
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/proscenium.webp",
+      "sha256": "954788a35282ad407ccf85026baf2dafa57ce0992c73cd7cb5666cd1c152af59"
+    },
+    {
+      "name": "lantern",
+      "region": [
+        493,
+        514,
+        674,
+        800
+      ],
+      "dimensions": [
+        163,
+        273
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/lantern.webp",
+      "sha256": "3041edb170b9a978b2476a61c3b9f59331adcb02ff798034d38fce41abac07bb"
+    },
+    {
+      "name": "rail",
+      "region": [
+        730,
+        606,
+        1137,
+        762
+      ],
+      "dimensions": [
+        387,
+        139
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-g/rail.webp",
+      "sha256": "754e32ce7fa30bc7f1c6b4e6af0f7eeb8a35b99fb41aa0f06c144f084677a653"
+    },
+    {
+      "name": "strip",
+      "region": [
+        1167,
+        622,
+        1526,
+        746
+      ],
+      "dimensions": [
+        344,
+        110
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/strip.webp",
+      "sha256": "b602beee7d8b810a2ffac3cafcb969f76d7bd21a1c6504067435059a34f7d01f"
+    },
+    {
+      "name": "loom",
+      "region": [
+        40,
+        799,
+        361,
+        1024
+      ],
+      "dimensions": [
+        308,
+        220
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/loom.webp",
+      "sha256": "a022ddcbe3f7262f42f6f63dc03f0b361fedc5e88541ea1af657c38b7c0b7a38"
+    },
+    {
+      "name": "loop",
+      "region": [
+        441,
+        827,
+        690,
+        1018
+      ],
+      "dimensions": [
+        234,
+        179
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/loop.webp",
+      "sha256": "55b928e1bde59c764adae2f3520ba9865af4e34acd386b949105570bd68531e4"
+    },
+    {
+      "name": "shelf",
+      "region": [
+        708,
+        834,
+        1149,
+        1018
+      ],
+      "dimensions": [
+        397,
+        169
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/shelf.webp",
+      "sha256": "5c13f7187f6ff2516d9c77518464bdee7b670362c9bbc4793932e26b234604d7"
+    },
+    {
+      "name": "card",
+      "region": [
+        1181,
+        826,
+        1507,
+        1011
+      ],
+      "dimensions": [
+        307,
+        165
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-g/card.webp",
+      "sha256": "6327f1508559c83d6507732d2d2d5746a844d6fce7f16f9664e95e393e2ec708"
+    }
+  ]
+}
