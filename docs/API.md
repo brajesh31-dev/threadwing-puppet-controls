@@ -52,3 +52,7 @@ Folio M introduces weighted shortest route, finite cellular evolution, prime sie
 
 ## Folio N verified live
 Folio N introduces ordered alpha compositing, local dictionary segmentation, category aggregation, minimum lane allocation, fictional ranked scene selection, basic six-dot letter patterns, exact 3×3 determinant and complex product geometry. See [contracts](folio-n/CONTRACTS.md).
+
+
+## Folio O candidate
+Folio O introduces exact convex hull geometry, constrained prop optimization, finite-state mass transitions, legal disc transfer, run-clue row validation, 2×2 matrix product, local action key preview/conflict and two-byte endian order. See [contracts](folio-o/CONTRACTS.md).
