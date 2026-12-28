@@ -26,3 +26,7 @@ A new original 1536 × 1024 transparent ImageGen atlas was independently authore
 
 ## Folio J verified live
 Original transparent 1536×1024 atlas has 16 separate inspected independent wood, brass, enamel, ivory and theatrical material silhouettes. All crops are exact RGBA lossless WebP. See [provenance](../art/provenance-j.json).
+
+
+## Folio K candidate
+Original 1536×1024 transparent atlas has sixteen inspected lossless RGBA material layers, blank stationary frames and separate movable original parts. Actual stage overlays share each measured frame pixel plane and centered contain registration. See [provenance](../art/provenance-k.json).
