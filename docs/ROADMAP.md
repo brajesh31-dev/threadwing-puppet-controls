@@ -33,3 +33,7 @@ At Folio I checkpoint, 70 implemented and verified live, fixed 219 target. Eight
 
 ## Folio J verified live
 The fixed 219 target remains; 78 implemented and verified live. Folio J adds eight new controls verified on the corrected source with native Chrome, Pages, CodeQL and live visual reviews.
+
+
+## Folio K candidate
+The fixed 219 target remains; 86 implemented, 78 verified live. Folio K adds eight candidates; the verified count changes only after hosted browser and Pages gates.
