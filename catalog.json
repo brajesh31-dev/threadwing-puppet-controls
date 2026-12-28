@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 126,
+  "implemented": 134,
   "live": 126,
   "components": [
     {
@@ -1711,6 +1711,118 @@
       "example": "<tw-word-grid name=\"choice\"></tw-word-grid>",
       "api": "Fixed rows CORD / MAPE / PINL / LEAF. Query uppercase A–Z only, max four characters. Every matching straight line in eight directions without wrapping is returned as ordered cell indices; one-character query counts each matching cell once. Empty query has no matches. No external lookup.",
       "versionKey": "520ff368d98b"
+    },
+    {
+      "slug": "horner-rack",
+      "tag": "tw-horner-rack",
+      "title": "Horner Rack",
+      "serial": "NO.127 • NESTED POLYNOMIAL EVALUATION",
+      "description": "Evaluate a bounded cubic with its real Horner intermediate accumulators; a brass nib tracks the final accumulator on a signed scale.",
+      "keys": [
+        "horner-rack-frame",
+        "horner-rack-mechanism"
+      ],
+      "example": "<tw-horner-rack name=\"choice\"></tw-horner-rack>",
+      "api": "Four integer coefficients, descending powers, −2..2; integer x −3..3. Intermediate accumulator starts at leading coefficient then multiplies by x and adds the next coefficient. Result equals actual cubic evaluation; bounds −80..80. Educational local arithmetic.",
+      "versionKey": "218286fd4962"
+    },
+    {
+      "slug": "window-sum-slate",
+      "tag": "tw-window-sum-slate",
+      "title": "Window Sum Slate",
+      "serial": "NO.128 • RECTANGULAR MATRIX QUERY",
+      "description": "Move a rectangular inspection window through a four-by-four matrix; exact selected sum, count and actual illuminated cells follow its bounds.",
+      "keys": [
+        "window-sum-slate-frame",
+        "window-sum-slate-mechanism"
+      ],
+      "example": "<tw-window-sum-slate name=\"choice\"></tw-window-sum-slate>",
+      "api": "Fixed matrix [[3,-1,2,4],[0,5,-2,1],[2,3,4,-1],[1,0,2,6]]. Row and column bounds inclusive, zero-based 0..3 and normalized to noncrossing. Sum and count computed from the real selected rectangle. Local sample data only.",
+      "versionKey": "13549d96a870"
+    },
+    {
+      "slug": "partition-tower",
+      "tag": "tw-partition-tower",
+      "title": "Partition Tower",
+      "serial": "NO.129 • INTEGER PARTITIONS",
+      "description": "Select a small integer and a largest permitted part; the actual number of unordered positive partitions appears and a fabric carriage slides to that count.",
+      "keys": [
+        "partition-tower-frame",
+        "partition-tower-mechanism"
+      ],
+      "example": "<tw-partition-tower name=\"choice\"></tw-partition-tower>",
+      "api": "Integer n 0..12, largest permitted part 1..12. Count unordered multisets of positive integers summing to n with each part at most cap. Empty partition counts once for n=0. Dynamic program uses increasing part sizes; examples return first four descending partitions.",
+      "versionKey": "49a90cf2352c"
+    },
+    {
+      "slug": "line-crossing",
+      "tag": "tw-line-crossing",
+      "title": "Line Crossing",
+      "serial": "NO.130 • LINE INTERSECTION",
+      "description": "Set slopes and intercepts of two local lines; a brass crosshair physically tracks their exact intersection, or parks for parallel and coincident lines.",
+      "keys": [
+        "line-crossing-frame",
+        "line-crossing-mechanism"
+      ],
+      "example": "<tw-line-crossing name=\"choice\"></tw-line-crossing>",
+      "api": "Two lines y=m·x+b with integer m,b −3..3. Distinct slopes yield x=(b₂−b₁)/(m₁−m₂) and y=m₁·x+b₁. Equal slopes classify parallel or coincident. Plot covers x −6..6 and y −6..6; off-window points park with actual coordinates still visible.",
+      "versionKey": "3f46ec11c22a"
+    },
+    {
+      "slug": "gray-code-rail",
+      "tag": "tw-gray-code-rail",
+      "title": "Gray Code Rail",
+      "serial": "NO.131 • REFLECTED GRAY REPRESENTATION",
+      "description": "Edit an unsigned byte or its reflected Gray code; both actual bit rows update and a ruby slider locates the Gray numeric value.",
+      "keys": [
+        "gray-code-rail-frame",
+        "gray-code-rail-mechanism"
+      ],
+      "example": "<tw-gray-code-rail name=\"choice\"></tw-gray-code-rail>",
+      "api": "Unsigned 0..255 binary input. Reflected Gray encoding n XOR (n shifted right one). Gray edits decoded by cumulative XOR of shifted words. Neighboring binary values differ in exactly one Gray bit. Display is local educational binary representation.",
+      "versionKey": "7966691cc765"
+    },
+    {
+      "slug": "circle-chord",
+      "tag": "tw-circle-chord",
+      "title": "Circle Chord",
+      "serial": "NO.132 • DISTANCE AND CHORD LENGTH",
+      "description": "Set a circle radius and a signed horizontal chord height. The physical brass pointer tracks the real chord midpoint while the slate shows its calculated length.",
+      "keys": [
+        "circle-chord-frame",
+        "circle-chord-mechanism"
+      ],
+      "example": "<tw-circle-chord name=\"choice\"></tw-circle-chord>",
+      "api": "Integer radius 1..10; signed integer height −10..10. Valid chord when |height| ≤ radius, length 2√(radius²−height²), tangencies have length zero. Outside circle is a valid no-chord local state. No physical or safety measurement.",
+      "versionKey": "0c02a285b62a"
+    },
+    {
+      "slug": "roman-tablet",
+      "tag": "tw-roman-tablet",
+      "title": "Roman Tablet",
+      "serial": "NO.133 • CANONICAL ROMAN NUMERALS",
+      "description": "Edit a local integer and a physical stamp marks the scale while the tablet presents its canonical Roman numeral and actual subtractive tokens.",
+      "keys": [
+        "roman-tablet-frame",
+        "roman-tablet-mechanism"
+      ],
+      "example": "<tw-roman-tablet name=\"choice\"></tw-roman-tablet>",
+      "api": "Integer 1..3999. Canonical modern Roman convention, descending values M,CM,D,CD,C,XC,L,XL,X,IX,V,IV,I; greedy subtractive encoding. Readonly tokens retain their numeric contributions. No historical date or archival claim.",
+      "versionKey": "71c88d692736"
+    },
+    {
+      "slug": "sequence-period",
+      "tag": "tw-sequence-period",
+      "title": "Sequence Period",
+      "serial": "NO.134 • EXACT REPEATING SEQUENCE",
+      "description": "Edit a bounded alphabetic local sequence; a woven shuttle moves to the end of its true smallest repeating block and repeated groups appear distinctly.",
+      "keys": [
+        "sequence-period-frame",
+        "sequence-period-mechanism"
+      ],
+      "example": "<tw-sequence-period name=\"choice\"></tw-sequence-period>",
+      "api": "Uppercase A–F, maximum 12 characters. Exact period is smallest positive divisor of length whose repeated initial block equals the whole sequence; aperiodic sequence has its own length, empty period 0. No network or external text.",
+      "versionKey": "b1c0361a9d14"
     }
   ]
 }
