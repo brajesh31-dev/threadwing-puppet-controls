@@ -1,8 +1,8 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; six objects carry six different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; fourteen implemented objects carry fourteen different local state contracts.
 
-**Roadmap target: 219. Implemented and verified live: 6. Registry releases/packages: 0.** The target was selected once. The first six are a quality-gated foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented: 14. Previously verified live: 6. Registry releases/packages: 0.** The target was selected once. The first six are a verified foundation; the eight additional Folio B controls await their exact hosted checks, not a claim that the target is already built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -19,6 +19,20 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Prop Rail | four unique props, actual reordered cloned arrays and focus | real DOM order with FLIP animation | [Demo](controls/prop-rail/demo.html), [API](controls/prop-rail/README.md) |
 | Curtain Wind Timer | monotonic local duration/start/pause/resume/reset and completion | winding spool and curtains follow actual elapsed | [Demo](controls/curtain-wind-timer/demo.html), [API](controls/curtain-wind-timer/README.md) |
 
+
+### Folio B: new workshop mechanisms (hosted gate pending)
+
+| Control | Functional contract | Standalone preview |
+|---|---|---|
+| Bobbin Stepper | Step a bounded count of decorative coils; a real stack grows around a carved bobbin, with separate increment and decrement controls. | [Demo](controls/bobbin-stepper/demo.html) · [API](controls/bobbin-stepper/README.md) |
+| Joint Window | Select a noncrossing interval by moving two brass stop markers. Both actual values govern the open length between independent stage joints. | [Demo](controls/joint-window/demo.html) · [API](controls/joint-window/README.md) |
+| Pose Rack | Choose up to two decorative puppet poses; each checked puppet physically rises in its own rack, unavailable options stay out of the actual multi-selection. | [Demo](controls/pose-rack/demo.html) · [API](controls/pose-rack/README.md) |
+| Stage Hatch | Open the carved inspection hatch to reveal actual host-owned content. The hatch moves independently and controls an accessible slotted disclosure panel. | [Demo](controls/stage-hatch/demo.html) · [API](controls/stage-hatch/README.md) |
+| Cue Ribbon | Build a short unique fictional cue sequence. Actual ribbon cards drop onto brass pegs as list entries are added; remove or undo individual edits. | [Demo](controls/cue-ribbon/demo.html) · [API](controls/cue-ribbon/README.md) |
+| Mask Archive | Find hand-painted masks by the actual query and color family. Only matching props remain on the cabinet shelf; select one real identity. | [Demo](controls/mask-archive/demo.html) · [API](controls/mask-archive/README.md) |
+| Cord Ledger | Allocate a conserved pool of decorative thread loops between two drawers. A transfer moves one real item; total stays fixed, both counts remain visible. | [Demo](controls/cord-ledger/demo.html) · [API](controls/cord-ledger/README.md) |
+| Script Scroll | Edit a bounded fictional cue note. A parchment card physically unrolls as the actual local text grows; text length, preview and value remain native. | [Demo](controls/script-scroll/demo.html) · [API](controls/script-scroll/README.md) |
+
 ## Gallery and standalone controls
 
 Editorial workbench composition, not themed dashboard tiles. Each object can run without the gallery, one standalone JavaScript ES module with inline styles/template/raster layers, no runtime dependencies, external artwork requests, shared global event handlers or audio.
@@ -27,7 +41,7 @@ Serve authorized local candidate loopback:
 
     python3 -m http.server 8080 --bind 127.0.0.1
 
-Open localhost:8080. Six independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
+Open localhost:8080. Fourteen independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
 
 ## Integration
 
@@ -43,6 +57,8 @@ Embedded artwork requires no separate runtime image requests. Private source man
 Static source checks passed: six standalone module syntax checks, exact embedded image comparisons, 17 distinct alpha WebP layers, private package inventory and source/demo/type paths.
 
 [Hosted verification and Pages deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988583) passed at commit `1581519101bd3b696eee2f516481f2b0d87615d7`: 36 independent control scenarios (6 controls × 3 viewport widths × 2 motion preferences), gallery rendering/overflow, asset decode, real native input and form interactions, and zero external requests/page errors. Deployment succeeded on attempt 2 after enabling GitHub Pages. All seven canonical routes in the published sitemap returned HTTP 200 with their expected canonical URLs. [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988549) passed; malware, dependency, code-scanning and secret-scanning lists had no open findings at the checkpoint. Local Chromium was unavailable; the browser evidence above is hosted, not a claimed local run. Type declarations have not been independently compiled.
+
+For Folio B, root static verification covers eight distinct additional modules, 16 new original alpha WebP layers and 24 exact embedded references. The separate 48-case hosted native harness is prepared; prior six-control tests are preserved and include gallery filter/reset checks. See [Folio B contracts](docs/folio-b/CONTRACTS.md), [art provenance](art/provenance-b.json), [Folio B testing](docs/folio-b/TESTING.md).
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
