@@ -2,7 +2,7 @@
   "target": 219,
   "priorLive": 54,
   "expansionImplemented": 8,
-  "expansionLive": 0,
+  "expansionLive": 8,
   "components": [
     {
       "slug": "matrix-slate",
