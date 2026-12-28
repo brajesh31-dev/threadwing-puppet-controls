@@ -3,8 +3,8 @@ from pathlib import Path
 from PIL import Image
 root=Path(__file__).resolve().parents[1]
 c=json.loads((root/'catalog.json').read_text());p=json.loads((root/'art/provenance.json').read_text())
-assert c['target']==219 and c['implemented']==62 and 54<=c['live']<=c['implemented']
-assert len(c['components'])==62 and len({x['tag'] for x in c['components']})==62
+assert c['target']==219 and c['implemented']==70 and 62<=c['live']<=c['implemented']
+assert len(c['components'])==70 and len({x['tag'] for x in c['components']})==70
 c['components']=c['components'][:6]
 assert len({x['tag'] for x in c['components']})==6
 allowed={hashlib.sha256((root/l['file']).read_bytes()).hexdigest() for l in p['layers']}
