@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-matrix-slate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Edit six actual numeric cells in a two-by-three matrix, then transpose the displayed matrix into a three-by-two orientation. Each displayed cell remains mapped to the same canonical value."
+}
