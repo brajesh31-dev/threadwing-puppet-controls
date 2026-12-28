@@ -1,6 +1,6 @@
 # Folio Q · native runtime contracts
 
-Eight new dependency-free form-associated controls; 126 previous verified live, 134 implemented pending hosted gates. Every moving part follows actual state.
+Eight new dependency-free form-associated controls; 134 implemented and verified live following the hosted gates. Every moving part follows actual state.
 
 ## Horner Rack
 
