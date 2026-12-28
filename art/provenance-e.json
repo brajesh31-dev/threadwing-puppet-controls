@@ -1,0 +1,315 @@
+{
+  "original": "art/original-atlas-e.png",
+  "sha256": "eb885225cbb80e42128efaa253460af2c3df46c69b9ae890e67512aab35d542e",
+  "size": [
+    1287,
+    1222
+  ],
+  "method": "Original built-in generated atlas; exact cropping and alpha WebP conversion; no reused assets. Original alpha retained.",
+  "layers": [
+    {
+      "name": "calendar",
+      "region": [
+        0,
+        0,
+        350,
+        322
+      ],
+      "dimensions": [
+        324,
+        311
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/calendar.webp",
+      "sha256": "ce42a07008713d8cdb5e2e61488ec35e227b465c90e24741dcfc11e9e754cf6f"
+    },
+    {
+      "name": "marker",
+      "region": [
+        358,
+        43,
+        683,
+        289
+      ],
+      "dimensions": [
+        298,
+        228
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/marker.webp",
+      "sha256": "385eea2056c3ba5ed515c400be28fb6d7a9ef5ff823afb622a8f5a952921bf06"
+    },
+    {
+      "name": "clock",
+      "region": [
+        697,
+        0,
+        1024,
+        322
+      ],
+      "dimensions": [
+        297,
+        307
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/clock.webp",
+      "sha256": "d5432a8c723e24b32bb957d0c01094852c7654f485b9f1094a8ca59f1a3590cf"
+    },
+    {
+      "name": "hand",
+      "region": [
+        1117,
+        7,
+        1196,
+        310
+      ],
+      "dimensions": [
+        52,
+        282
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/hand.webp",
+      "sha256": "2c368f62a3e79fec2f16e8e2cdae9f2b8b7c1f099b95c6b8a809a3399c80a1a8"
+    },
+    {
+      "name": "board",
+      "region": [
+        0,
+        315,
+        321,
+        635
+      ],
+      "dimensions": [
+        297,
+        306
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/board.webp",
+      "sha256": "4d6daba0da8600ecf24cbc7fc36eb594a86d4ec6b22cbe8e6b08de4a50b40810"
+    },
+    {
+      "name": "puppet",
+      "region": [
+        321,
+        354,
+        655,
+        608
+      ],
+      "dimensions": [
+        317,
+        229
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/puppet.webp",
+      "sha256": "adf8ce58c5eb408161c427ea94f1a262214066f32a158489fa0430469355ea3b"
+    },
+    {
+      "name": "drawers",
+      "region": [
+        650,
+        317,
+        1019,
+        636
+      ],
+      "dimensions": [
+        341,
+        301
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/drawers.webp",
+      "sha256": "dc686dce44dc89b3ad1ffaa23ccd182019cdda15b114b27a551d73375dd83a9a"
+    },
+    {
+      "name": "latch",
+      "region": [
+        1030,
+        373,
+        1280,
+        608
+      ],
+      "dimensions": [
+        221,
+        212
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/latch.webp",
+      "sha256": "a6ccf20cf8d7a6e315bc10c58bc7d8e361c08785b73977f3c3e2e625d7cf83f7"
+    },
+    {
+      "name": "redjar",
+      "region": [
+        38,
+        633,
+        280,
+        925
+      ],
+      "dimensions": [
+        211,
+        275
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/redjar.webp",
+      "sha256": "2ccf82b972dcbb8ea7db4bdaf7043b206850cc842f040f39a223db3eb7780b03"
+    },
+    {
+      "name": "bluejar",
+      "region": [
+        324,
+        635,
+        566,
+        925
+      ],
+      "dimensions": [
+        213,
+        277
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/bluejar.webp",
+      "sha256": "06e22bb0f5b2a50d6b70f853d27ea5f06042932c2c40addea812c674f484c3d9"
+    },
+    {
+      "name": "frame",
+      "region": [
+        589,
+        642,
+        966,
+        908
+      ],
+      "dimensions": [
+        369,
+        251
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/frame.webp",
+      "sha256": "b8aa449ec76cfc0c18090e98132c3f477af81b54840d0103097670965d2fab96"
+    },
+    {
+      "name": "spacer",
+      "region": [
+        973,
+        744,
+        1281,
+        822
+      ],
+      "dimensions": [
+        285,
+        52
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/spacer.webp",
+      "sha256": "08b02f75d7aa18ab408ef8ea9b282dc2304a65a406bc79b4c06f8515d0c1a116"
+    },
+    {
+      "name": "loupe",
+      "region": [
+        4,
+        925,
+        320,
+        1222
+      ],
+      "dimensions": [
+        283,
+        291
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/loupe.webp",
+      "sha256": "f321ab6981f375f99aae51ae8525c4ae12241e7b41a0d0b4b7ab3a701515de9d"
+    },
+    {
+      "name": "proofcard",
+      "region": [
+        322,
+        954,
+        619,
+        1210
+      ],
+      "dimensions": [
+        284,
+        233
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/proofcard.webp",
+      "sha256": "bf5fe5563a9cb7becf2b26becec7b912662555fb56bb00d26779f3e6441090ab"
+    },
+    {
+      "name": "tree",
+      "region": [
+        623,
+        916,
+        1001,
+        1222
+      ],
+      "dimensions": [
+        350,
+        293
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/tree.webp",
+      "sha256": "4164bac42d205045bdc1f16df4f33bca8f4552e0a39c5d8f2f5abaaace03ed16"
+    },
+    {
+      "name": "tag",
+      "region": [
+        1020,
+        917,
+        1270,
+        1218
+      ],
+      "dimensions": [
+        216,
+        280
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-e/tag.webp",
+      "sha256": "26b95894189eb738249069e00b7720133020b7c29691db50ab757fc89447a33d"
+    }
+  ]
+}
