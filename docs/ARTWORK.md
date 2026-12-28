@@ -52,5 +52,5 @@ Original transparent 1536×1024 atlas has sixteen inspected lossless RGBA materi
 Original transparent 1536×1024 atlas has sixteen inspected exact RGBA material layers. Blank carved frames pair with opener, enamel label carrier, brass/copper nibs, shuttle, spool, jeweled indicator and magnifier. See [provenance](../art/provenance-p.json).
 
 
-## Folio Q candidate
+## Folio Q verified live
 Folio Q adds eight frame/mechanism pairs from a new original transparent atlas (16 lossless original crops with two documented adjacent-sprite exclusion masks). See [provenance](../art/provenance-q.json) and [design](folio-q/DESIGN.md).
