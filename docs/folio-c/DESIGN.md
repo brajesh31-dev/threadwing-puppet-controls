@@ -2,7 +2,7 @@
 
 The folio extends the earlier marionette room with a different collection of theatre craft. The cabinet is frontal, the paper folio unfolds across the stage, the brass pointer travels horizontally, and the wooden surface tile tilts around its revision cursor. These are visual roles attached to the state rather than ornamental hover-only effects. The actual artwork is a newly generated product atlas checked into the isolated source preview; no previously published artwork or external reference code is needed. Region crops preserve transparency and source imperfections.
 
-![Folio folds](../art/layers/booklet.webp)
+![Folio folds](../../art/layers-c/booklet.webp)
 
 - Cue Timeline exposes the cue position both as movement of a carriage and as text. It is not a time-based media player.
 - Prop Cabinet uses a sliding drawer movement for automatic tab selection. Each panel may contain real host content, not a rendered screenshot.
