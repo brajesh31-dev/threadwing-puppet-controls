@@ -1,0 +1,112 @@
+{
+  "target": 219,
+  "priorLive": 38,
+  "expansionImplemented": 8,
+  "expansionLive": 0,
+  "components": [
+    {
+      "slug": "aspect-jig",
+      "tag": "tw-aspect-jig",
+      "title": "Aspect Jig",
+      "serial": "NO.39 \u2022 LOCKED FRAME",
+      "description": "Resize a real two-dimensional paper frame, with optional 2:1 aspect lock. The two dimensions remain independent when unlocked, and engaging the lock reconciles the pair.",
+      "keys": [
+        "frame",
+        "arm"
+      ],
+      "example": "<tw-aspect-jig name=\"choice\"></tw-aspect-jig>",
+      "api": "Integer width10\u2013100, height5\u2013100, default locked2:1. Locked width rounds to even and height=width/2; native height edit derives width, programmatic locked object uses width as authority. Unlock retains values, relock reconciles from width. JSON form; toy paper geometry only."
+    },
+    {
+      "slug": "fraction-wheel",
+      "tag": "tw-fraction-wheel",
+      "title": "Fraction Wheel",
+      "serial": "NO.40 \u2022 RATIONAL DIAL",
+      "description": "Edit a genuine fraction and simplify it using its greatest common divisor. A carved dial fills the actual proportion, and reducing the pair preserves that proportion exactly.",
+      "keys": [
+        "dial",
+        "wedge"
+      ],
+      "example": "<tw-fraction-wheel name=\"choice\"></tw-fraction-wheel>",
+      "api": "Proper integer fraction denominator1\u201312, numerator0\u2013denominator. Denominator reduction clamps numerator; readonly reduced pair computed using Euclidean gcd, zero reduces to0/1. Reduce action preserves ratio. JSON form tuple."
+    },
+    {
+      "slug": "tray-assignment",
+      "tag": "tw-tray-assignment",
+      "title": "Tray Assignment",
+      "serial": "NO.41 \u2022 UNIQUE SOCKETS",
+      "description": "Assign three distinct carved props to three actual tray sockets. Choosing an already used socket automatically swaps its old occupant into the previous socket; the mapping remains one-to-one.",
+      "keys": [
+        "tray",
+        "token"
+      ],
+      "example": "<tw-tray-assignment name=\"choice\"></tw-tray-assignment>",
+      "api": "Complete permutation mapping fixed props A/B/C to unique socket1/2/3. Native select change swaps the prior occupant, no duplication. Invalid programmatic permutation defaults [1,2,3]. JSON form tuple; no actual allocation/reservation."
+    },
+    {
+      "slug": "snap-rail",
+      "tag": "tw-snap-rail",
+      "title": "Snap Rail",
+      "serial": "NO.42 \u2022 CALIBRATED SHOE",
+      "description": "Choose a free position and a quantization increment. The brass shoe snaps to the nearest allowed division while the raw position remains separately visible and editable.",
+      "keys": [
+        "rail",
+        "shoe"
+      ],
+      "example": "<tw-snap-rail name=\"choice\"></tw-snap-rail>",
+      "api": "Raw integer0\u2013100 and step whitelist1/5/10/20/25, readonly nearest division via Math.round (half up). Step change preserves raw, explicit Commit assigns snapped raw. JSON form object; decorative numeric model."
+    },
+    {
+      "slug": "draw-cabinet",
+      "tag": "tw-draw-cabinet",
+      "title": "Draw Cabinet",
+      "serial": "NO.43 \u2022 REPRODUCIBLE CUE DECK",
+      "description": "Draw each of four fictional cue labels exactly once in a reproducible seeded order. The dispenser ejects the actual next label and retains a finite exhausted state.",
+      "keys": [
+        "dispenser",
+        "cards"
+      ],
+      "example": "<tw-draw-cabinet name=\"choice\"></tw-draw-cabinet>",
+      "api": "Seed integer0\u201399 and cursor0\u20134. Deterministic permutation using small seeded Fisher-Yates arithmetic (not cryptography), drawn getter fresh ordered prefix. Seed edit resets cursor; fourth draw exhausts. Restart same seed, same order. No gambling, payments or rewards. JSON form."
+    },
+    {
+      "slug": "expression-strip",
+      "tag": "tw-expression-strip",
+      "title": "Expression Strip",
+      "serial": "NO.44 \u2022 ARITHMETIC PROOF",
+      "description": "Enter a constrained local arithmetic expression. The paper receipt shows actual computed result or invalid state, with standard multiplication/division precedence and no eval or code execution.",
+      "keys": [
+        "adder",
+        "receipt"
+      ],
+      "example": "<tw-expression-strip name=\"choice\"></tw-expression-strip>",
+      "api": "Bounded string30 UTF-16 units; grammar one to six 1\u20133-digit unsigned integer operands with + - * /, whitespace ignored. Multiplication/division precedence, left associativity, divide by zero/nonfinite or absolute result above one billion invalid, readonly numeric result rounded to eight decimals. Native custom form validity; raw form string. No eval, functions, system commands or real financial calculations."
+    },
+    {
+      "slug": "contrast-lens",
+      "tag": "tw-contrast-lens",
+      "title": "Contrast Lens",
+      "serial": "NO.45 \u2022 TWO-SWATCH OPTIC",
+      "description": "Compare two actual digital colors through a decorative optical viewer. Independent foreground/background swatch choices compute relative luminance contrast, displayed ratio and a sample.",
+      "keys": [
+        "viewer",
+        "loupe"
+      ],
+      "example": "<tw-contrast-lens name=\"choice\"></tw-contrast-lens>",
+      "api": "Independent foreground/background whitelist of four hex colors; ratio from sRGB linear channel conversion and relative luminance, (light+.05)/(dark+.05). Same color1, swap preserves ratio. JSON form object, numeric result not actual accessibility conformance."
+    },
+    {
+      "slug": "margin-diff",
+      "tag": "tw-margin-diff",
+      "title": "Margin Diff",
+      "serial": "NO.46 \u2022 PROOF FRAME",
+      "description": "Compare two bounded local strings with an actual contiguous-difference model. The dual paper frame highlights common prefix/suffix and the changed middle span as literal deletions and insertions.",
+      "keys": [
+        "dualframe",
+        "pencil"
+      ],
+      "example": "<tw-margin-diff name=\"choice\"></tw-margin-diff>",
+      "api": "Both local strings capped100 UTF-16 units. Fresh diff object via longest common prefix/suffix measured in Unicode code points, nonoverlapping; middle span removed/added in literal text. Swap reverses sides. Not full sequence diff, no files or external data. JSON form."
+    }
+  ]
+}
