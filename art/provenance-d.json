@@ -1,0 +1,315 @@
+{
+  "original": "art/original-atlas-d.png",
+  "sha256": "1eb6ebed40263fb3162b5d4ad0a13c6540cc6e3e1f5b90ed942643e21951ae4d",
+  "size": [
+    1261,
+    1247
+  ],
+  "method": "Original built-in generated atlas; exact cropping and alpha WebP conversion; no reused assets. Original alpha retained.",
+  "layers": [
+    {
+      "name": "pegboard",
+      "region": [
+        5,
+        15,
+        319,
+        322
+      ],
+      "dimensions": [
+        282,
+        280
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/pegboard.webp",
+      "sha256": "75eb59489a8fed75d7fbb7be9160c3d7536f363c35be9b38319e0f326c56b842"
+    },
+    {
+      "name": "peg",
+      "region": [
+        395,
+        20,
+        532,
+        319
+      ],
+      "dimensions": [
+        117,
+        279
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/peg.webp",
+      "sha256": "e8211750620829376a99b36f0c8b76e808fcc131b807bd4a7dd5d7be2fd46c61"
+    },
+    {
+      "name": "gate",
+      "region": [
+        630,
+        42,
+        924,
+        322
+      ],
+      "dimensions": [
+        275,
+        253
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/gate.webp",
+      "sha256": "b1ae168ac6d647e8ad9d923b526bee97e519217d3d31b8294c6e530c19241f22"
+    },
+    {
+      "name": "scene",
+      "region": [
+        930,
+        98,
+        1260,
+        292
+      ],
+      "dimensions": [
+        316,
+        172
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/scene.webp",
+      "sha256": "50a43203befa7c51b59adc88c03f767854584ebcbdcb2d343ca330c72c8371d4"
+    },
+    {
+      "name": "keyboard",
+      "region": [
+        5,
+        340,
+        366,
+        655
+      ],
+      "dimensions": [
+        333,
+        282
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/keyboard.webp",
+      "sha256": "f35510797316647d7a9740fe561359e96185c50c2d76207c051ed06db888a36f"
+    },
+    {
+      "name": "keycap",
+      "region": [
+        390,
+        377,
+        607,
+        625
+      ],
+      "dimensions": [
+        187,
+        219
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/keycap.webp",
+      "sha256": "74c1d96b41fb9189dd48aee87b962f507e5434f4d56cf70f7b35dd93339a3f03"
+    },
+    {
+      "name": "gauge",
+      "region": [
+        623,
+        319,
+        990,
+        663
+      ],
+      "dimensions": [
+        343,
+        315
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/gauge.webp",
+      "sha256": "6c762df7d2e6acf97c2b51471c793c4c32cd886d0db57c79b1cab8e04b49b62c"
+    },
+    {
+      "name": "needle",
+      "region": [
+        1040,
+        365,
+        1208,
+        612
+      ],
+      "dimensions": [
+        137,
+        224
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/needle.webp",
+      "sha256": "13045690d0021a575b26ded6783d739bb4112d346d28109f0d766e80c70b78d0"
+    },
+    {
+      "name": "stamp",
+      "region": [
+        28,
+        650,
+        272,
+        937
+      ],
+      "dimensions": [
+        220,
+        274
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/stamp.webp",
+      "sha256": "bb54c6bcfe375287b485fb23155d85890bc5e353666cd6546e9dc9b475917950"
+    },
+    {
+      "name": "tag",
+      "region": [
+        283,
+        704,
+        582,
+        903
+      ],
+      "dimensions": [
+        271,
+        170
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/tag.webp",
+      "sha256": "50eeb671155d6362ef6b02a4bf04bea2b97c9f0e715d8cea54d0858b17ecd8b0"
+    },
+    {
+      "name": "sortbox",
+      "region": [
+        587,
+        678,
+        1016,
+        923
+      ],
+      "dimensions": [
+        409,
+        223
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/sortbox.webp",
+      "sha256": "7e3ebd86b78d8414831bd38ae83b61164582e108cc262d9f48a0b95848399554"
+    },
+    {
+      "name": "token",
+      "region": [
+        1019,
+        682,
+        1250,
+        920
+      ],
+      "dimensions": [
+        208,
+        220
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/token.webp",
+      "sha256": "aa49927ea458d9111c9c937d8367adc64f80eeaa69cfc7ec93b54dfdb302fd0d"
+    },
+    {
+      "name": "rack",
+      "region": [
+        5,
+        946,
+        347,
+        1245
+      ],
+      "dimensions": [
+        326,
+        276
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/rack.webp",
+      "sha256": "4ab3e622b1519a24658bdfea23c53312ba4f2123c37a67b56b347f76a5f6b4d9"
+    },
+    {
+      "name": "label",
+      "region": [
+        349,
+        1008,
+        622,
+        1182
+      ],
+      "dimensions": [
+        254,
+        146
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/label.webp",
+      "sha256": "d9fee1330375f148b590111653323bb7fb907cc4bf89b4c14f1ccfa033d57e77"
+    },
+    {
+      "name": "star",
+      "region": [
+        627,
+        941,
+        906,
+        1210
+      ],
+      "dimensions": [
+        263,
+        249
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/star.webp",
+      "sha256": "999f462e982a9080ce53fb65510988d1ae11c3bd4045cb9503de84eee67cd06f"
+    },
+    {
+      "name": "base",
+      "region": [
+        910,
+        973,
+        1263,
+        1214
+      ],
+      "dimensions": [
+        341,
+        222
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-d/base.webp",
+      "sha256": "d38cbdf8699d1611170114ea67d0b43193bd233ad70ec1f032c9bff325a07d78"
+    }
+  ]
+}
