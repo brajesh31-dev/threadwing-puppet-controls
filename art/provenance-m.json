@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-m.png",
+  "sha256": "bdfad4fff48958db437ab60997000c8d976ff719829af5d1ab4b732937e77e05",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio M. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. Newly authored Folio M source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-m.py",
+  "layers": [
+    {
+      "file": "art/layers-m/route-stage-frame.webp",
+      "slug": "route-stage",
+      "role": "frame",
+      "sha256": "7d9c5b367f2247e2c75a46e192820e6eda28a98505c8d96165fffa1cb1fd4c00",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 453,
+      "height": 226,
+      "atlasBox": [
+        0,
+        38,
+        453,
+        264
+      ]
+    },
+    {
+      "file": "art/layers-m/route-stage-mechanism.webp",
+      "slug": "route-stage",
+      "role": "mechanism",
+      "sha256": "be51fa2c54b40756f7abf453fddb8a435180f9dc67f5a083500f21764376d58b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 237,
+      "height": 285,
+      "atlasBox": [
+        503,
+        0,
+        740,
+        285
+      ]
+    },
+    {
+      "file": "art/layers-m/life-stencil-frame.webp",
+      "slug": "life-stencil",
+      "role": "frame",
+      "sha256": "044997b7be2add2be2ab5c314ffb6e97b86ff7492fc0aa52d79cc5282de6a901",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 272,
+      "height": 272,
+      "atlasBox": [
+        830,
+        8,
+        1102,
+        280
+      ]
+    },
+    {
+      "file": "art/layers-m/life-stencil-mechanism.webp",
+      "slug": "life-stencil",
+      "role": "mechanism",
+      "sha256": "3250aab8494e53f11c41be5f9cd221aa5c99c94ff9238665881d91d16edc94b3",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 202,
+      "height": 265,
+      "atlasBox": [
+        1235,
+        20,
+        1437,
+        285
+      ]
+    },
+    {
+      "file": "art/layers-m/prime-plate-frame.webp",
+      "slug": "prime-plate",
+      "role": "frame",
+      "sha256": "22d12c3d6fa0fc8d2381d7536e6fa67d12b5249defe7078245aeac15e1a6db92",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 457,
+      "height": 212,
+      "atlasBox": [
+        0,
+        292,
+        457,
+        504
+      ]
+    },
+    {
+      "file": "art/layers-m/prime-plate-mechanism.webp",
+      "slug": "prime-plate",
+      "role": "mechanism",
+      "sha256": "39704ae2818088c28ad29e07b5fe8ce8eaac657ce16ab254048c6ae152ec74bb",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 298,
+      "height": 92,
+      "atlasBox": [
+        461,
+        346,
+        759,
+        438
+      ]
+    },
+    {
+      "file": "art/layers-m/interleave-rail-frame.webp",
+      "slug": "interleave-rail",
+      "role": "frame",
+      "sha256": "793577c092267a089125e77b0da279309ac0b07e70b7f054b986594ec3e030b7",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 408,
+      "height": 198,
+      "atlasBox": [
+        762,
+        302,
+        1170,
+        500
+      ]
+    },
+    {
+      "file": "art/layers-m/interleave-rail-mechanism.webp",
+      "slug": "interleave-rail",
+      "role": "mechanism",
+      "sha256": "f61bd0e08b23abb64e577f69e575ac4da18b29fd8e4ccbcc1ef7d31d72279e20",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 355,
+      "height": 105,
+      "atlasBox": [
+        1172,
+        347,
+        1527,
+        452
+      ]
+    },
+    {
+      "file": "art/layers-m/best-span-frame.webp",
+      "slug": "best-span",
+      "role": "frame",
+      "sha256": "4bc089a5da677bdb03ee46eed060167d8e69cff5a02a79d8e9fb27636911f360",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 457,
+      "height": 188,
+      "atlasBox": [
+        0,
+        537,
+        457,
+        725
+      ]
+    },
+    {
+      "file": "art/layers-m/best-span-mechanism.webp",
+      "slug": "best-span",
+      "role": "mechanism",
+      "sha256": "5465202ed2e5df5e2b3c6b6f0066cb7c494fb69b1cef843f5862b65845a53492",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 345,
+      "height": 128,
+      "atlasBox": [
+        456,
+        550,
+        801,
+        678
+      ]
+    },
+    {
+      "file": "art/layers-m/path-count-loom-frame.webp",
+      "slug": "path-count-loom",
+      "role": "frame",
+      "sha256": "a4851d7f05037d77cd0fbc3cfd042d3edac48e88899eb5f9381802972cae49f9",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 255,
+      "height": 239,
+      "atlasBox": [
+        837,
+        508,
+        1092,
+        747
+      ]
+    },
+    {
+      "file": "art/layers-m/path-count-loom-mechanism.webp",
+      "slug": "path-count-loom",
+      "role": "mechanism",
+      "sha256": "c400d3f21e2122b2943a953cdde361bca85549c06687938155686524abf236e9",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 393,
+      "height": 130,
+      "atlasBox": [
+        1135,
+        567,
+        1528,
+        697
+      ]
+    },
+    {
+      "file": "art/layers-m/scatter-frame-frame.webp",
+      "slug": "scatter-frame",
+      "role": "frame",
+      "sha256": "f14a1bff555fbb9966837cd345bb59a72af48a534b106b87ff2beca3066b5ca7",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 279,
+      "height": 271,
+      "atlasBox": [
+        83,
+        748,
+        362,
+        1019
+      ]
+    },
+    {
+      "file": "art/layers-m/scatter-frame-mechanism.webp",
+      "slug": "scatter-frame",
+      "role": "mechanism",
+      "sha256": "846cb9e22143e6977b24ebb855aa5fd7aea55d47bde27ff4e5b9efb5f3c04ce8",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 144,
+      "height": 269,
+      "atlasBox": [
+        525,
+        750,
+        669,
+        1019
+      ]
+    },
+    {
+      "file": "art/layers-m/elimination-carousel-frame.webp",
+      "slug": "elimination-carousel",
+      "role": "frame",
+      "sha256": "0db5e3978f396d7d1acf76063af830e6ed5b3ceab9fea0ed1df1c613ff676f42",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 281,
+      "height": 276,
+      "atlasBox": [
+        794,
+        748,
+        1075,
+        1024
+      ]
+    },
+    {
+      "file": "art/layers-m/elimination-carousel-mechanism.webp",
+      "slug": "elimination-carousel",
+      "role": "mechanism",
+      "sha256": "f6bcb92abbba6f7a76c2019c94c1bbab49ebdc551ff17ddd81d5ba6bea807ae5",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 407,
+      "height": 95,
+      "atlasBox": [
+        1118,
+        837,
+        1525,
+        932
+      ]
+    }
+  ]
+}
