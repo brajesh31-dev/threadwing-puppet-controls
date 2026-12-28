@@ -20,3 +20,7 @@ Actual real browser visual inspection/comparison pending; not a visual-equivalen
 
 ## Folio J verified live
 Original carved workshop objects are material-rendered independent alpha sprites, not generic dashboard cards. Native state is linked to visible geometry. See [design](folio-j/DESIGN.md).
+
+
+## Folio K candidate
+Original walnut, linen, slate and brass objects have no prepainted duplicate nodes or ghost hardware. Movable artifact pivots are registered to the original raster coordinate plane. See [design](folio-k/DESIGN.md).
