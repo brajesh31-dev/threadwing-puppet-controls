@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-logic-lantern",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Choose three independent Boolean inputs and a logic operation. The corresponding stage lantern glows only when the actual AND, OR or odd-parity XOR expression evaluates true."
+}
