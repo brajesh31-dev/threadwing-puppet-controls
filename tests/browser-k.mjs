@@ -49,10 +49,25 @@ const scenarios={
  await a.getByLabel('Bracket symbols').fill('()'.repeat(7));await geometry(a,[25.4,72]);
 },
 'triangle-brace':async(page,a,b)=>{
- assert.equal(await a.evaluate(e=>e.checkValidity()),true);await a.getByLabel('Side C').fill('1');assert.equal(await state(a,'valid'),false);assert.equal(await a.evaluate(e=>e.checkValidity()),false);assert.equal(await a.locator('polygon').count(),0);
- await move(a,'.mechanism','transform',async()=>{await a.getByLabel('Side C').fill('6')});assert.equal(await a.evaluate(e=>e.checkValidity()),true);assert.deepEqual(await form(a),{a:8,b:7,c:6});
+ assert.equal(await a.evaluate(e=>e.checkValidity()),true);
+ // Let the departing jaw reach the actual invalid dock before restoring the exact starting
+ // triangle. Otherwise an immediate reversal can cancel a still-unpainted transition and
+ // make the computed transform equal to the original apex even when the control is correct.
+ await move(a,'.mechanism','transform',()=>a.getByLabel('Side C').fill('1'));
+ assert.equal(await state(a,'valid'),false);assert.equal(await a.evaluate(e=>e.checkValidity()),false);assert.equal(await a.locator('polygon').count(),0);
+ await geometry(a,[83,79]);
+ const dock=await a.locator('.mechanism').evaluate(e=>{const p=new DOMPoint(0,0).matrixTransform(e.getScreenCTM()).matrixTransform(e.ownerSVGElement.getScreenCTM().inverse());return[p.x,p.y]});
+ await move(a,'.mechanism','transform',()=>a.getByLabel('Side C').fill('6'));assert.equal(await a.evaluate(e=>e.checkValidity()),true);assert.deepEqual(await form(a),{a:8,b:7,c:6});
+ const apexRegistration=async()=>{
+  await geometry(a);
+  const d=await a.evaluate(e=>{const s=e.shadowRoot,part=s.querySelector('#mechanism'),apex=s.querySelector('[data-vertex="2"]'),svg=s.querySelector('#plot');
+   const origin=new DOMPoint(0,0).matrixTransform(part.getScreenCTM()),p=new DOMPoint(apex.cx.baseVal.value,apex.cy.baseVal.value).matrixTransform(svg.getScreenCTM());
+   const local=origin.matrixTransform(svg.getScreenCTM().inverse());return{error:Math.hypot(origin.x-p.x,origin.y-p.y),anchor:[local.x,local.y]}});
+  assert.ok(d.error<.7,'Caliper tip must meet the actual constructed apex: '+JSON.stringify(d));return d.anchor;
+ };
+ const restored=await apexRegistration();assert.ok(Math.hypot(restored[0]-dock[0],restored[1]-dock[1])>10,'Jaw must actually move from invalid dock to reconstructed apex in frame coordinates');
  await a.getByLabel('Side A').focus();await page.keyboard.press('ArrowUp');assert.equal((await state(a)).a,9);assert.equal((await state(b)).a,8);
- const p=await a.locator('polygon').evaluate(e=>[...Array(e.points.numberOfItems)].map((_,i)=>{const q=e.points.getItem(i);return[q.x,q.y]})),dist=(x,y)=>Math.hypot(x[0]-y[0],x[1]-y[1]),scale=dist(p[0],p[1])/6;assert.ok(Math.abs(dist(p[0],p[2])/scale-7)<.002&&Math.abs(dist(p[1],p[2])/scale-9)<.002);await geometry(a);
+ const p=await a.locator('polygon').evaluate(e=>[...Array(e.points.numberOfItems)].map((_,i)=>{const q=e.points.getItem(i);return[q.x,q.y]})),dist=(x,y)=>Math.hypot(x[0]-y[0],x[1]-y[1]),scale=dist(p[0],p[1])/6;assert.ok(Math.abs(dist(p[0],p[2])/scale-7)<.002&&Math.abs(dist(p[1],p[2])/scale-9)<.002);await apexRegistration();
 },
 'stencil-fill':async(page,a,b)=>{
  await move(a,'.mechanism','transform',()=>a.getByLabel('Paint seed').selectOption('5'));assert.deepEqual(await state(a,'region'),[]);await geometry(a,[42.75,42]);
