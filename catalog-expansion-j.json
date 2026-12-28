@@ -16,7 +16,7 @@
       ],
       "example": "<tw-cord-network name=\"choice\"></tw-cord-network>",
       "api": "Four fixed nodes A–D, six undirected edges in AB, AC, AD, BC, BD, CD order. Value is a six-bit mask (0–63), ordered connected components are computed by graph traversal. Buttons toggle individual edges by keyboard/touch; no network access.",
-      "versionKey": "cd366f8fe72d"
+      "versionKey": "4b3d4cc0aaa2"
     },
     {
       "slug": "coin-counter",
