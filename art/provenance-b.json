@@ -1,0 +1,251 @@
+{
+  "original": "art/original-atlas-b.png",
+  "sha256": "19849abe407a75d4c1c63d44bd1f52495d808abebfe16f353db3e357d4740485",
+  "method": "Built-in original transparent product sprite atlas; crop and alpha WebP format conversion only; no external images or reused prior source/art",
+  "size": [
+    1254,
+    1254
+  ],
+  "layers": [
+    {
+      "name": "bobbin",
+      "region": [
+        0,
+        0,
+        315,
+        313
+      ],
+      "dimensions": [
+        198,
+        297
+      ],
+      "file": "art/layers/bobbin.webp",
+      "sha256": "98970f9c015ec56680ce2060baac14ea0c9d02091e342e85da2660c5810093a2"
+    },
+    {
+      "name": "coil",
+      "region": [
+        315,
+        0,
+        630,
+        313
+      ],
+      "dimensions": [
+        208,
+        210
+      ],
+      "file": "art/layers/coil.webp",
+      "sha256": "d67f8416f50fd5c496aa52fced26cad040b1ce9e81e03a7eb38c25dfe08690f0"
+    },
+    {
+      "name": "track",
+      "region": [
+        630,
+        0,
+        945,
+        313
+      ],
+      "dimensions": [
+        302,
+        112
+      ],
+      "file": "art/layers/track.webp",
+      "sha256": "e940c23cc01bb98e33964524005ae9ee00f5546377b83655b2016195343d121f"
+    },
+    {
+      "name": "stop",
+      "region": [
+        945,
+        0,
+        1254,
+        313
+      ],
+      "dimensions": [
+        185,
+        240
+      ],
+      "file": "art/layers/stop.webp",
+      "sha256": "4466a79036dd68b048980ad7c64cde8611a8ddb39b71fb25dc829dc4defb8af2"
+    },
+    {
+      "name": "bow",
+      "region": [
+        0,
+        313,
+        315,
+        636
+      ],
+      "dimensions": [
+        220,
+        304
+      ],
+      "file": "art/layers/bow.webp",
+      "sha256": "eb24925343be4c575336ebcd278215b296f65d075e44fee0787f560364b6aa71"
+    },
+    {
+      "name": "wide",
+      "region": [
+        315,
+        313,
+        630,
+        636
+      ],
+      "dimensions": [
+        312,
+        311
+      ],
+      "file": "art/layers/wide.webp",
+      "sha256": "b10ab0fdd3fa99508c3cd880b4fc5dd1ca36d370b7346f05aae92c8ef57f9430"
+    },
+    {
+      "name": "seated",
+      "region": [
+        630,
+        313,
+        945,
+        636
+      ],
+      "dimensions": [
+        225,
+        276
+      ],
+      "file": "art/layers/seated.webp",
+      "sha256": "35e85312e5c2345f679c3e847453582a920125592155465a35484cd25df477f2"
+    },
+    {
+      "name": "rack",
+      "region": [
+        945,
+        313,
+        1254,
+        636
+      ],
+      "dimensions": [
+        299,
+        144
+      ],
+      "file": "art/layers/rack.webp",
+      "sha256": "43bec498ceb68cff7e0814f180f37545a4226664d5d191f1bf761572070ea5db"
+    },
+    {
+      "name": "hatch",
+      "region": [
+        0,
+        636,
+        315,
+        948
+      ],
+      "dimensions": [
+        273,
+        289
+      ],
+      "file": "art/layers/hatch.webp",
+      "sha256": "6e13c9e7d317a6a709b53096cef79da7df194d685e74ab804a5acb448e5317f7"
+    },
+    {
+      "name": "drawer",
+      "region": [
+        315,
+        636,
+        630,
+        948
+      ],
+      "dimensions": [
+        301,
+        215
+      ],
+      "file": "art/layers/drawer.webp",
+      "sha256": "9331fdace06613930106745f13af08f942a6ac5e0248b845ee7bca48adeed320"
+    },
+    {
+      "name": "ribbon",
+      "region": [
+        630,
+        636,
+        945,
+        948
+      ],
+      "dimensions": [
+        110,
+        292
+      ],
+      "file": "art/layers/ribbon.webp",
+      "sha256": "766a7c4ee55a50b98fb442b1afcb0bbc9983cff5cb5b83e487ddcc9ef8cafdfe"
+    },
+    {
+      "name": "pin",
+      "region": [
+        945,
+        636,
+        1254,
+        948
+      ],
+      "dimensions": [
+        105,
+        274
+      ],
+      "file": "art/layers/pin.webp",
+      "sha256": "f9436d6a589b5f0468352491173c7275fdea8ab1bceb0c6401ba815a92476f65"
+    },
+    {
+      "name": "sage-mask",
+      "region": [
+        0,
+        948,
+        315,
+        1254
+      ],
+      "dimensions": [
+        224,
+        261
+      ],
+      "file": "art/layers/sage-mask.webp",
+      "sha256": "0a5bacc56b474cb56141b517950337f4736674ad93ad4f1883ae58853ac8b3ea"
+    },
+    {
+      "name": "rust-mask",
+      "region": [
+        315,
+        948,
+        630,
+        1254
+      ],
+      "dimensions": [
+        214,
+        262
+      ],
+      "file": "art/layers/rust-mask.webp",
+      "sha256": "ecabffdeb5df7982a49bb3348318bab190b9a32e6dbea851962f18e93bb93bee"
+    },
+    {
+      "name": "blue-mask",
+      "region": [
+        630,
+        948,
+        945,
+        1254
+      ],
+      "dimensions": [
+        233,
+        271
+      ],
+      "file": "art/layers/blue-mask.webp",
+      "sha256": "815b3b2e83d584b17237eb576f0efe5ca624767981d312ee8d35bb6115379a7a"
+    },
+    {
+      "name": "scroll",
+      "region": [
+        945,
+        948,
+        1254,
+        1254
+      ],
+      "dimensions": [
+        272,
+        265
+      ],
+      "file": "art/layers/scroll.webp",
+      "sha256": "e456ea37129317d31d291267ffeda8012683add1a000afd0d8a7620f8527712f"
+    }
+  ]
+}
