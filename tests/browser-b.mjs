@@ -8,6 +8,7 @@ const require=createRequire(import.meta.url);
 const {chromium}=require('playwright');
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const cat=JSON.parse(await readFile(resolve(root,'catalog-expansion-b.json'),'utf8'));
+const integrated=JSON.parse(await readFile(resolve(root,'catalog.json'),'utf8'));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp','.json':'application/json'};
 const server=createServer(async(req,res)=>{try{const path=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(relative(root,path).startsWith('..'))throw Error('path');const file=(await stat(path)).isDirectory()?resolve(path,'index.html'):path;res.writeHead(200,{'content-type':mime[extname(file)]||'application/octet-stream'});res.end(await readFile(file));}catch{res.writeHead(404);res.end()}});
 const port=await new Promise(r=>server.listen(0,'127.0.0.1',()=>r(server.address().port)));
@@ -50,7 +51,7 @@ try{
  for(const width of [930,390,320])for(const reducedMotion of ['no-preference','reduce']){
   const context=await browser.newContext({viewport:{width,height:844},reducedMotion,hasTouch:width!==930});
   const page=await context.newPage(),errors=[],external=[];page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(!r.url().startsWith(origin)&&!r.url().startsWith('data:'))external.push(r.url())});
-  await page.goto(origin+'/index.html');await page.evaluate(tags=>Promise.all(tags.map(t=>customElements.whenDefined(t))),cat.components.map(x=>x.tag));assert.equal(await page.locator('.entry').count(),38);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'gallery overflow');await page.evaluate(()=>Promise.all([...document.querySelectorAll('img')].map(i=>i.decode())));
+  await page.goto(origin+'/index.html');await page.evaluate(tags=>Promise.all(tags.map(t=>customElements.whenDefined(t))),cat.components.map(x=>x.tag));assert.equal(await page.locator('.entry').count(),integrated.implemented);assert.equal(await page.locator('.stats [data-count=implemented]').textContent(),String(integrated.implemented));assert.equal(await page.locator('.stats [data-count=live]').textContent(),String(integrated.live));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'gallery overflow');await page.evaluate(()=>Promise.all([...document.querySelectorAll('img')].map(i=>i.decode())));
   for(const c of cat.components){const [a,b]=await load(page,c.slug);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'demo overflow '+c.slug);await scenarios[c.slug](page,a,b);if(c.slug!=='stage-hatch'){await a.evaluate(e=>e.disabled=true);assert.equal(await form(a),null,'disabled form omitted '+c.slug);await a.evaluate(e=>e.disabled=false)}assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'post-state overflow '+c.slug);count++}
   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);await context.close();
  }
