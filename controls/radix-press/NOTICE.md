@@ -1,0 +1,1 @@
+Private original source-preview candidate. Generated art provenance in ../../art/provenance-h.json; no public redistribution grant or license action asserted. No external artwork/audio or existing reference source reused.
