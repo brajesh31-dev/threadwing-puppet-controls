@@ -37,3 +37,7 @@ The fixed 219 target remains; 78 implemented and verified live. Folio J adds eig
 
 ## Folio K verified live
 The fixed 219 target remains; 86 implemented and verified live. Folio K adds eight controls on corrected source, verified by hosted native Chrome, Pages, CodeQL and direct visual review. 133 distinct controls remain on the roadmap.
+
+
+## Folio L candidate
+The fixed 219 target remains; 94 implemented, 86 verified live. Folio L adds eight candidates; the verified count changes only after hosted browser and Pages gates.
