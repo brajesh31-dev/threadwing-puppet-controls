@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-prop-rail",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Order theatrical props on a carved rail. Each piece moves to its real position; adjacent action buttons update a serializable order, preserving focus.",
+  "types": "./index.d.ts"
+}
