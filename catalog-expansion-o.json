@@ -1,0 +1,120 @@
+{
+  "target": 219,
+  "priorLive": 110,
+  "expansionImplemented": 8,
+  "expansionLive": 0,
+  "components": [
+    {
+      "slug": "hull-frame",
+      "tag": "tw-hull-frame",
+      "title": "Hull Frame",
+      "serial": "NO.111 • CONVEX HULL GEOMETRY",
+      "description": "Edit five paired local coordinates. The wood frame computes the actual convex hull of the unique points and its area; a separate brass nib follows the final hull vertex.",
+      "keys": [
+        "hull-frame-frame",
+        "hull-frame-mechanism"
+      ],
+      "example": "<tw-hull-frame name=\"choice\"></tw-hull-frame>",
+      "api": "Five integer coordinate pairs 0–10. Andrew monotone chain, sorted lexicographic unique points, discard collinear interior points. Hull is counterclockwise beginning at lexicographic minimum; degenerate cases return one point or segment with zero area. Educational geometry.",
+      "versionKey": "8ab5710cd063"
+    },
+    {
+      "slug": "packing-choice",
+      "tag": "tw-packing-choice",
+      "title": "Packing Choice",
+      "serial": "NO.112 • EXACT CONSTRAINED PROP SELECTION",
+      "description": "Choose eligible fictional props and capacity. The tray highlights the real highest-score subset under the weight constraint, with a brass tray marker following its selected count.",
+      "keys": [
+        "packing-choice-frame",
+        "packing-choice-mechanism"
+      ],
+      "example": "<tw-packing-choice name=\"choice\"></tw-packing-choice>",
+      "api": "Six fixed props A–F have (weight,score) [(3,5),(4,6),(5,9),(2,3),(6,11),(1,1)]. Eligibility mask 0–63, capacity 0–18. Enumerate subsets; choose max score, then lower weight, then lexical label sequence. Abstract fictional units, not currency.",
+      "versionKey": "9e27da81c44b"
+    },
+    {
+      "slug": "probability-shuttle",
+      "tag": "tw-probability-shuttle",
+      "title": "Probability Shuttle",
+      "serial": "NO.113 • FINITE-STATE MASS TRANSITIONS",
+      "description": "Choose a fictional three-state transition pattern, initial state and finite step count. The loom shows mathematically conserved exact distribution fractions, and the red-thread shuttle moves toward the most occupied state.",
+      "keys": [
+        "probability-shuttle-frame",
+        "probability-shuttle-mechanism"
+      ],
+      "example": "<tw-probability-shuttle name=\"choice\"></tw-probability-shuttle>",
+      "api": "States A,B,C. Scenarios steady [[8,1,1],[1,8,1],[1,1,8]], circulate [[2,8,0],[0,2,8],[8,0,2]], settle [[2,4,4],[0,5,5],[0,0,10]], rows sum to ten. Initial mass is one state, 0–8 steps, exact integer numerator vector over denominator 10^steps. Leader ties A,B,C. Educational probability, no prediction or real risk.",
+      "versionKey": "3ca0cd064c5e"
+    },
+    {
+      "slug": "hanoi-stand",
+      "tag": "tw-hanoi-stand",
+      "title": "Hanoi Stand",
+      "serial": "NO.114 • LEGAL DISC TRANSFER",
+      "description": "Choose an origin and destination peg and move the top disc. Four actual wood-and-brass discs occupy their true stack positions; only a smaller disc may sit on a larger one.",
+      "keys": [
+        "hanoi-stand-frame",
+        "hanoi-stand-mechanism"
+      ],
+      "example": "<tw-hanoi-stand name=\"choice\"></tw-hanoi-stand>",
+      "api": "Three peg arrays in bottom-to-top order, exactly unique discs 1–4, descending each stack. Invalid host assignment resets to [[4,3,2,1],[],[]]. Source and destination are local draft choices; a legal move moves one top disc to an empty peg or larger top. Complete when all discs occupy peg C. Reset restores initial state.",
+      "versionKey": "df616a8ebcf8"
+    },
+    {
+      "slug": "nonogram-strip",
+      "tag": "tw-nonogram-strip",
+      "title": "Nonogram Strip",
+      "serial": "NO.115 • ROW RUN CLUE VALIDATION",
+      "description": "Choose a fictional row clue and toggle its eight actual squares. The strip evaluates contiguous filled runs; the engraving punch follows the first mismatched run.",
+      "keys": [
+        "nonogram-strip-frame",
+        "nonogram-strip-mechanism"
+      ],
+      "example": "<tw-nonogram-strip name=\"choice\"></tw-nonogram-strip>",
+      "api": "Eight-bit mask 0–255; fixed clue patterns 2,1 / 3 / 1,1,1 / 4,2. Computed runs are contiguous lengths of set bits from left to right. Exact matching required for native form validity. A mismatch identifies its first run, or a missing run if none remains.",
+      "versionKey": "4a92391f61bf"
+    },
+    {
+      "slug": "product-slate",
+      "tag": "tw-product-slate",
+      "title": "Product Slate",
+      "serial": "NO.116 • EXACT TWO-BY-TWO MATRIX PRODUCT",
+      "description": "Edit two actual two-by-two integer matrices. The slate shows their exact product and the separate brass nib highlights the output cell with largest absolute value.",
+      "keys": [
+        "product-slate-frame",
+        "product-slate-mechanism"
+      ],
+      "example": "<tw-product-slate name=\"choice\"></tw-product-slate>",
+      "api": "Two row-major four-entry arrays a,b, integers −3..3. Product is ordinary A×B, each cell an actual row-column dot product. Largest absolute magnitude chooses first row-major cell on tie. Educational local arithmetic.",
+      "versionKey": "e6abea875002"
+    },
+    {
+      "slug": "key-rack",
+      "tag": "tw-key-rack",
+      "title": "Key Rack",
+      "serial": "NO.117 • LOCAL KEY MAPPING AND CONFLICTS",
+      "description": "Assign single letters to four fictional local actions and try one key in the dedicated focused field. Real duplicate assignments are identified, and an ivory key marker follows the uniquely matched action.",
+      "keys": [
+        "key-rack-frame",
+        "key-rack-mechanism"
+      ],
+      "example": "<tw-key-rack name=\"choice\"></tw-key-rack>",
+      "api": "Four keys A–Z or empty for Next, Previous, Inspect, Reset labels. Duplicate nonempty keys invalidate form; empty unused keys are valid. Typing a letter or choosing it in the dedicated local try selector previews a unique mapping, ambiguous duplicate or unassigned, without triggering any global shortcut or real operation. No modifier shortcuts or external listeners.",
+      "versionKey": "6222c60a24b9"
+    },
+    {
+      "slug": "byte-rail",
+      "tag": "tw-byte-rail",
+      "title": "Byte Rail",
+      "serial": "NO.118 • EDITABLE TWO-BYTE ORDER",
+      "description": "Edit one canonical sixteen-bit whole number or either displayed byte. Switching byte order changes only the actual byte layout, and the separate brass slider follows the selected order.",
+      "keys": [
+        "byte-rail-frame",
+        "byte-rail-mechanism"
+      ],
+      "example": "<tw-byte-rail name=\"choice\"></tw-byte-rail>",
+      "api": "Canonical unsigned integer 0–65535 and order big/little. Big displays high byte then low; little displays low then high. Byte edits 0–255 update the canonical number based on displayed significance. No network or security operation.",
+      "versionKey": "8726b15d772d"
+    }
+  ]
+}
