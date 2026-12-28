@@ -62,5 +62,5 @@ Folio O introduces exact convex hull geometry, constrained prop optimization, fi
 Folio P introduces actual quoted-record parsing, LRU retention, nearest-point metrics, real polynomial roots, binary tree traversal, bounded graph maximum flow, binary16 decoding and directional word matches. See [contracts](folio-p/CONTRACTS.md).
 
 
-## Folio Q candidate
+## Folio Q verified live
 Folio Q adds Horner evaluation, rectangular matrix sums, integer partitions, line intersections, Gray representations, circle chord lengths, canonical Roman numeral tokens and exact sequence periods. See [contracts](folio-q/CONTRACTS.md).
