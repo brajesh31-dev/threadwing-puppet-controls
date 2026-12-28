@@ -26,5 +26,5 @@ Original carved workshop objects are material-rendered independent alpha sprites
 Original walnut, linen, slate and brass objects have no prepainted duplicate nodes or ghost hardware. Movable artifact pivots are registered to the original raster coordinate plane. See [design](folio-k/DESIGN.md).
 
 
-## Folio L candidate
+## Folio L verified live
 Separate carved physical objects and blank registration frames prevent duplicate ghost hardware; stage material pivots are fitted to the original decoded raster geometry, with actual model marks in the same plane. See [design](folio-l/DESIGN.md).
