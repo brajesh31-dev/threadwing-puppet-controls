@@ -34,5 +34,5 @@ Candidate declarations supplied but not compiled. See component-specific README 
 Eight new form-associated custom elements cover stable priority, lossless run encoding, synthetic check digits, monotonic stopwatch/laps, constrained allocation, circular pointer angle, Unicode token indexing, and deterministic LCS. All have cloned value assignments, form state and native event contracts; see [actual APIs](folio-i/CONTRACTS.md).
 
 
-## Folio J candidate
+## Folio J verified live
 Folio J introduces graph connectivity, minimum exact token change, recurring offsets, factorial permutation rank, domino tiling, finite-state recognition, first-fit packing and ideal gear phase. Each host uses JSON value, native forms and cloned bubbling event snapshots. See [contracts](folio-j/CONTRACTS.md).
