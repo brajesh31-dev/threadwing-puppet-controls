@@ -8,5 +8,5 @@ Reduced motion removes nonessential transitions and skips reorder FLIP, preservi
 The dispenser releases the actual queue head, spool responds to runs, punch changes at computed validity, stopwatch and angle needles rotate from state, divider follows allocation, bookmark follows matches and loom links derive from actual LCS pairs. Explicit paint layers preserve visible state. See [Folio I motion](folio-i/MOTION.md).
 
 
-## Folio J candidate
+## Folio J verified live
 The shuttle tracks graph groups; tokens rise with change count; marker tracks recurrence; ticket seat tracks permutation; domino follows the candidate; puppet traverses state; parcel tracks bin count; gears rotate in opposing measured phases. Reduced motion preserves state while shortening transitions.
