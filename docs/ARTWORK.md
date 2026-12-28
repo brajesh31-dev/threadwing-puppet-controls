@@ -10,4 +10,6 @@ Folio C uses a third original generated sheet art/original-atlas-c.png, sixteen 
 
 Folio D uses a fourth original generated sheet art/original-atlas-d.png, sixteen images isolated in art/layers-d and exact source/crop records in art/provenance-d.json. See [Folio D design](folio-d/DESIGN.md). The hosted native browser matrix passed relevant artwork decoding and responsive interaction; the refined pegboard alignment regression passed.
 
+Folio E adds a fifth original generated atlas art/original-atlas-e.png, sixteen independent alpha WebP crops in art/layers-e and exact source/crop hashes in art/provenance-e.json. Eighteen inline references match these exact bytes. [Folio E design](folio-e/DESIGN.md) describes the distinct object compositions. Hosted browser decode and interaction verification remain pending.
+
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
