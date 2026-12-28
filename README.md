@@ -1,8 +1,8 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; thirty implemented objects carry thirty different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; thirty-eight implemented objects carry thirty-eight different local state contracts.
 
-**Roadmap target: 219. Implemented: 30. Verified live: 30. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented: 38. Verified live: 30. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight local candidate controls, pending hosted verification; the target is not yet built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -61,6 +61,20 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Branch Gate | Follow a guarded three-stage local rehearsal sequence. Choose a scenery branch, explicitly acknowledge the review, then finish; backtracking resets the review guard and never accepts a skipped phase. | [Demo](controls/branch-gate/demo.html) · [API](controls/branch-gate/README.md) |
 | Craft Rubric | Score three independent fictional design criteria from zero to three. Each earned carved star physically appears and the normalized aggregate of all criteria is shown. | [Demo](controls/craft-rubric/demo.html) · [API](controls/craft-rubric/README.md) |
 
+
+### Folio E: eight local candidate mechanisms (hosted verification pending)
+
+| Control | Functional contract | Standalone preview |
+|---|---|---|
+| Calendar Leaf | Select an actual local Gregorian date from a fictional rehearsal calendar. The selected calendar cell is illuminated by the moving brass marker and the calendar changes across month boundaries. | [Demo](controls/calendar-leaf/demo.html) · [API](controls/calendar-leaf/README.md) |
+| Call Clock | Set a local time-of-day label (not a timer). Two brass hands point at actual hour and minute values and carry correctly through a day boundary. | [Demo](controls/call-clock/demo.html) · [API](controls/call-clock/README.md) |
+| Stage Coordinate | Set a genuine two-dimensional point on a local theatrical blocking board. Drag the wooden puppet marker or independently set labeled native sliders; both coordinates control its physical position. | [Demo](controls/stage-coordinate/demo.html) · [API](controls/stage-coordinate/README.md) |
+| Bundle Check | Select single materials or whole independent bundles. Parent checkboxes show a genuine mixed selection state while drawer latches reflect none, partial or full completion. | [Demo](controls/bundle-check/demo.html) · [API](controls/bundle-check/README.md) |
+| Pigment Blend | Combine two independent fictional pigment amounts with a fixed cream base. The actual computed RGB color fills a stage swatch while both original pigment jars respond to their respective amounts. | [Demo](controls/pigment-blend/demo.html) · [API](controls/pigment-blend/README.md) |
+| Line Compositor | Compose a bounded local string into actual lines at a chosen column width. Brass spacers move as the line measure changes and paper preview renders the exact wrapped line output. | [Demo](controls/line-compositor/demo.html) · [API](controls/line-compositor/README.md) |
+| Literal Proof | Find and replace literal text in a bounded local paper proof. The loupe moves as matches are found; preview shows the exact proposed result and Commit updates the actual source text. | [Demo](controls/literal-proof/demo.html) · [API](controls/literal-proof/README.md) |
+| Outline Rack | Explore a real local expandable hierarchy of workshop labels. Opening and collapsing a branch changes its actual visible children, and selecting a leaf stores its complete path without changing independent branch expansion. | [Demo](controls/outline-rack/demo.html) · [API](controls/outline-rack/README.md) |
+
 ## Gallery and standalone controls
 
 Editorial workbench composition, not themed dashboard tiles. Each object can run without the gallery, one standalone JavaScript ES module with inline styles/template/raster layers, no runtime dependencies, external artwork requests, shared global event handlers or audio.
@@ -93,6 +107,8 @@ Folio C has eight locally verified original standalone modules, sixteen new orig
 Folio D has eight locally verified new standalone native modules, sixteen original alpha image layers, 27 matching embedded references, private component manifests and 48 prepared independent hosted cases. See [Folio D contracts](docs/folio-d/CONTRACTS.md), [art provenance](art/provenance-d.json), [Folio D tests](docs/folio-d/TESTING.md). [Folio D hosted Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52217830307) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52217830301) passed at exact source commit `666254ed359f2fc573b9af0dd2b328d2d9771184`. All 180 native scenarios across the four folios passed, including the new pegboard coordinate-alignment regression. Direct checks returned the exact deployed bytes for all 31 canonical pages, sitemap and robots; the refined pegboard module also matched its SHA-256.
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
+
+Folio E adds eight original native modules verified by strict local static checks, sixteen independent alpha WebPs and eighteen exact inline references. See [Folio E contracts](docs/folio-e/CONTRACTS.md), [art provenance](art/provenance-e.json) and [test plan](docs/folio-e/TESTING.md). Its 48 native browser scenarios, plus the 180 preserved previously hosted scenarios, make 228 planned cases across 930/390/320 and normal/reduced motion. All 30 prior runtime, demo and artwork source bytes are unchanged. A local Pages build generated 39 canonical routes, but no Folio E deployment, hosted/browser pass or new live count is claimed.
 
 ## Rights and scope
 
