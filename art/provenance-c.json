@@ -1,0 +1,315 @@
+{
+  "original": "art/original-atlas-c.png",
+  "sha256": "d93ede9f918453211c9c99e12a2752b310785885c8f2db0fb832cf1b9d49cc38",
+  "size": [
+    1536,
+    1024
+  ],
+  "method": "Original built-in generated atlas; exact cropping and alpha WebP conversion; no reused assets. Source has nonuniform semitransparent background; layer crop retains it.",
+  "layers": [
+    {
+      "name": "timeline",
+      "region": [
+        20,
+        174,
+        750,
+        280
+      ],
+      "dimensions": [
+        717,
+        104
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/timeline.webp",
+      "sha256": "025f67ec2e72c528bec465301f6b5fa7223adc1a2c7b923133d41c09704cbdca"
+    },
+    {
+      "name": "carriage",
+      "region": [
+        518,
+        82,
+        618,
+        175
+      ],
+      "dimensions": [
+        93,
+        85
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-c/carriage.webp",
+      "sha256": "72afa7105cbc91a918e92e5cfb60c4ec9c8d6ce079bdc42cf903b0fd2bc594ae"
+    },
+    {
+      "name": "cabinet",
+      "region": [
+        788,
+        0,
+        1093,
+        285
+      ],
+      "dimensions": [
+        264,
+        282
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/cabinet.webp",
+      "sha256": "039ec85c4c56817c5f306da80587d42d39800fa6fc995b7f8ffcde0eb060a3dc"
+    },
+    {
+      "name": "drawer",
+      "region": [
+        1137,
+        107,
+        1508,
+        277
+      ],
+      "dimensions": [
+        335,
+        155
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-c/drawer.webp",
+      "sha256": "706f553c46c9457a3f10ca51519039fb3a825ab4dce52580932dd475c91996f5"
+    },
+    {
+      "name": "booklet",
+      "region": [
+        9,
+        325,
+        450,
+        533
+      ],
+      "dimensions": [
+        430,
+        189
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/booklet.webp",
+      "sha256": "e9802dd79e9c976fa4950820fbfc0a5fac79cc97b3ba111a159573cc8ae38103"
+    },
+    {
+      "name": "pointer",
+      "region": [
+        466,
+        400,
+        778,
+        457
+      ],
+      "dimensions": [
+        297,
+        39
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-c/pointer.webp",
+      "sha256": "efa6fcda3882cee5601d41052c8e83874bedd95a6baa59c3f391da634c989c30"
+    },
+    {
+      "name": "press",
+      "region": [
+        805,
+        286,
+        1098,
+        550
+      ],
+      "dimensions": [
+        276,
+        260
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/press.webp",
+      "sha256": "cc513a8d54c5921af73a0d6343c38e277bf077629b8ff0c19f604e8c19d40cc8"
+    },
+    {
+      "name": "sheet",
+      "region": [
+        1171,
+        311,
+        1507,
+        542
+      ],
+      "dimensions": [
+        315,
+        219
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/sheet.webp",
+      "sha256": "176284791a1fb92e7dc9968a059f097895e0f089101dbc3c7139d7f5670f0ab0"
+    },
+    {
+      "name": "beam",
+      "region": [
+        20,
+        600,
+        480,
+        672
+      ],
+      "dimensions": [
+        451,
+        70
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/beam.webp",
+      "sha256": "eccffe7859de5a838bc9b5f8e2d7cac56cff7e3794ba0968e66d79b353703066"
+    },
+    {
+      "name": "weight",
+      "region": [
+        539,
+        551,
+        694,
+        752
+      ],
+      "dimensions": [
+        142,
+        193
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/weight.webp",
+      "sha256": "087038d4673aad3e116137fb5a53868070d253662e7db2665a9ec8124eb41703"
+    },
+    {
+      "name": "palette",
+      "region": [
+        803,
+        548,
+        1032,
+        771
+      ],
+      "dimensions": [
+        216,
+        215
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/palette.webp",
+      "sha256": "abd6cf54124a83e23785c8dc5e6631777f0408afc6b6097af951c21468ac8f21"
+    },
+    {
+      "name": "red-cloth",
+      "region": [
+        1090,
+        573,
+        1535,
+        755
+      ],
+      "dimensions": [
+        428,
+        173
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/red-cloth.webp",
+      "sha256": "a743f035cda56cf784308797c6aeb4e51ab4e0161e431dc1f6bd6bc4e2af073b"
+    },
+    {
+      "name": "sage-cloth",
+      "region": [
+        0,
+        779,
+        390,
+        1007
+      ],
+      "dimensions": [
+        379,
+        206
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/sage-cloth.webp",
+      "sha256": "8454bebc64751eaaff3587366d1d63be8b0c74fa6e839ec4b91328405ffde89d"
+    },
+    {
+      "name": "blue-cloth",
+      "region": [
+        391,
+        782,
+        772,
+        1003
+      ],
+      "dimensions": [
+        368,
+        208
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/blue-cloth.webp",
+      "sha256": "624e30cda04b196105b734268549644f7f44c73bb8a5c6a54ba858023af6a984"
+    },
+    {
+      "name": "tile",
+      "region": [
+        794,
+        774,
+        1040,
+        1018
+      ],
+      "dimensions": [
+        231,
+        224
+      ],
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "file": "art/layers-c/tile.webp",
+      "sha256": "71aa77bca646038cd33aa683b87440615f3baa5710af5d64fd84416511e9ccef"
+    },
+    {
+      "name": "projector",
+      "region": [
+        1105,
+        755,
+        1536,
+        1024
+      ],
+      "dimensions": [
+        421,
+        260
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "file": "art/layers-c/projector.webp",
+      "sha256": "f81c89bb4bd0cb3f00151f4a29a6c3d7941faef0a1535d3df4c28400ccc0f4ad"
+    }
+  ]
+}
