@@ -5,7 +5,7 @@ from xml.etree.ElementTree import Element,SubElement,tostring
 root=Path(__file__).resolve().parents[1];out=root/'_site';base='https://brajesh31-dev.github.io/threadwing-puppet-controls/'
 assert not out.exists()
 out.mkdir()
-for name in ('gallery.css','gallery-search.js','catalog.json','catalog-expansion-b.json','catalog-expansion-c.json','catalog-expansion-d.json','catalog-expansion-e.json','catalog-expansion-f.json','catalog-expansion-g.json','catalog-expansion-h.json','catalog-expansion-i.json','README.md','NOTICE.md'):
+for name in ('gallery.css','gallery-search.js','catalog.json','catalog-expansion-b.json','catalog-expansion-c.json','catalog-expansion-d.json','catalog-expansion-e.json','catalog-expansion-f.json','catalog-expansion-g.json','catalog-expansion-h.json','catalog-expansion-i.json','catalog-expansion-j.json','README.md','NOTICE.md'):
     shutil.copyfile(root/name,out/name)
 for name in ('docs','controls'):
     shutil.copytree(root/name,out/name)
@@ -17,7 +17,8 @@ shutil.copytree(root/'art/layers-f',out/'art/layers-f')
 shutil.copytree(root/'art/layers-g',out/'art/layers-g')
 shutil.copytree(root/'art/layers-h',out/'art/layers-h')
 shutil.copytree(root/'art/layers-i',out/'art/layers-i')
-for name in ('provenance.json','provenance-b.json','provenance-c.json','provenance-d.json','provenance-e.json','provenance-f.json','provenance-g.json','provenance-h.json','provenance-i.json'):
+shutil.copytree(root/'art/layers-j',out/'art/layers-j')
+for name in ('provenance.json','provenance-b.json','provenance-c.json','provenance-d.json','provenance-e.json','provenance-f.json','provenance-g.json','provenance-h.json','provenance-i.json','provenance-j.json'):
     shutil.copyfile(root/'art'/name,out/'art'/name)
 catalog=json.loads((root/'catalog.json').read_text());assert len(catalog['components'])==catalog['implemented']
 def meta(src,title,desc,url):
