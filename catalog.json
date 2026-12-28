@@ -1,0 +1,96 @@
+{
+  "target": 219,
+  "implemented": 6,
+  "live": 0,
+  "components": [
+    {
+      "slug": "puppet-salute",
+      "title": "Puppet Salute",
+      "tag": "tw-puppet-salute",
+      "serial": "NO.01 \u2022 ARM JOINT",
+      "description": "Lift the puppet\u2019s articulated arm using a real boolean switch, with connected thread movement and separate, reflected form state.",
+      "assets": [
+        "torso",
+        "arm",
+        "leg",
+        "crossbar"
+      ],
+      "example": "<tw-puppet-salute name=\"salute\"></tw-puppet-salute>",
+      "contract": "Boolean: checked property/attribute, value 'on'/'off', disabled. User activation emits threadwing-change {value,checked,previous}; property writes silent. Form value on/off; reset restores initial. Switch and duplicate labeled button are equivalent, both synchronized."
+    },
+    {
+      "slug": "thread-tension",
+      "title": "Thread Tension",
+      "tag": "tw-thread-tension",
+      "serial": "NO.02 \u2022 PULLEY",
+      "description": "A native percentage range that winds the rope onto a brass wheel and lifts a carved counterweight. Actual optical stage height follows the chosen value.",
+      "assets": [
+        "pulley",
+        "spool",
+        "weight"
+      ],
+      "example": "<tw-thread-tension name=\"tension\" value=\"35\"></tw-thread-tension>",
+      "contract": "Integer 0\u2013100 value; native range has input and change. threadwing-input tracks intermediate value; threadwing-change on committed native change. Programmatic writes silent. Form value numeric string. Invalid value normalizes to 35; no physical units."
+    },
+    {
+      "slug": "scene-cradle",
+      "title": "Scene Cradle",
+      "tag": "tw-scene-cradle",
+      "serial": "NO.03 \u2022 SCENE RACK",
+      "description": "Choose one of three decorative scenes. The scenery carriage moves the chosen physical prop to center while a velvet reveal moves with it.",
+      "assets": [
+        "curtain",
+        "bird",
+        "moon",
+        "mask"
+      ],
+      "example": "<tw-scene-cradle name=\"scene\" value=\"moon\"></tw-scene-cradle>",
+      "contract": "Value bird, moon or mask. Native button radio group with roving tabindex and arrows, Home/End. Change event only when user changes selection; programmatic writes silent. Independent state and form value."
+    },
+    {
+      "slug": "cue-clamp",
+      "title": "Cue Clamp",
+      "tag": "tw-cue-clamp",
+      "serial": "NO.04 \u2022 STAGE CUE",
+      "description": "Hold the carved clamp for a deliberate cue. The cord tightens and the clamp closes as progress increases; releasing before completion cancels safely. A confirmed state is reversible.",
+      "assets": [
+        "clamp",
+        "tassel",
+        "crossbar"
+      ],
+      "example": "<tw-cue-clamp name=\"cue\"></tw-cue-clamp>",
+      "contract": "850 ms hold: pointer and Space/Enter; early release, pointer cancel/lostcapture, blur, Escape or disconnect cancel; checked value 'set' or 'released'. Commit once, reset button reverses. Programmatic writes silent; form reset restores initial."
+    },
+    {
+      "slug": "prop-rail",
+      "title": "Prop Rail",
+      "tag": "tw-prop-rail",
+      "serial": "NO.05 \u2022 PEG BOARD",
+      "description": "Order theatrical props on a carved rail. Each piece moves to its real position; adjacent action buttons update a serializable order, preserving focus.",
+      "assets": [
+        "tray",
+        "bird",
+        "moon",
+        "mask",
+        "lantern"
+      ],
+      "example": "<tw-prop-rail name=\"props\"></tw-prop-rail>",
+      "contract": "Array value [bird,moon,mask,lantern] in unique order. Adjacent moves via buttons or Alt+arrow on selected item; reset restores canonical ordering. Independent cloned event detail arrays and form JSON string. Invalid input normalizes to default."
+    },
+    {
+      "slug": "curtain-wind-timer",
+      "title": "Curtain Wind Timer",
+      "tag": "tw-curtain-wind-timer",
+      "serial": "NO.06 \u2022 WINDING TIMER",
+      "description": "A local timed cue where the velvet curtains gradually close as elapsed time changes and the brass winding spool follows it. Start, pause, resume and reset without sound.",
+      "assets": [
+        "curtain",
+        "spool",
+        "moon",
+        "crossbar"
+      ],
+      "example": "<tw-curtain-wind-timer name=\"timer\" duration=\"15\"></tw-curtain-wind-timer>",
+      "contract": "Integer duration 5\u201360 sec, elapsed readonly ms, running readonly, start/pause/reset explicit methods emit action events. Completion emits finish once; disconnect/disable silently freeze; no autoplay/sound. Form value elapsed whole seconds."
+    }
+  ]
+}
