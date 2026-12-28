@@ -26,3 +26,7 @@ Route wheel tracks real path length; dibber follows next birth or removal; prime
 
 ## Folio N verified live
 Glaze clip follows top layer; cutter follows actual word break; marker follows most populated category; carriage follows lane count; stamp follows winning fictional scene; embossing punch follows raised dot; clamp follows determinant sign; pointer follows complex product direction.
+
+
+## Folio O candidate
+Hull nib follows actual vertex; tray follows selected count; shuttle follows leading probability state; each physical disc independently moves; engraving punch follows first run mismatch; pointed nib follows actual product cell; ivory key follows local preview/conflict; brass slider follows byte order.
