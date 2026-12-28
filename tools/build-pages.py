@@ -5,13 +5,14 @@ from xml.etree.ElementTree import Element,SubElement,tostring
 root=Path(__file__).resolve().parents[1];out=root/'_site';base='https://brajesh31-dev.github.io/threadwing-puppet-controls/'
 assert not out.exists()
 out.mkdir()
-for name in ('gallery.css','gallery-search.js','catalog.json','catalog-expansion-b.json','catalog-expansion-c.json','README.md','NOTICE.md'):
+for name in ('gallery.css','gallery-search.js','catalog.json','catalog-expansion-b.json','catalog-expansion-c.json','catalog-expansion-d.json','README.md','NOTICE.md'):
     shutil.copyfile(root/name,out/name)
 for name in ('docs','controls'):
     shutil.copytree(root/name,out/name)
 shutil.copytree(root/'art/layers',out/'art/layers')
 shutil.copytree(root/'art/layers-c',out/'art/layers-c')
-for name in ('provenance.json','provenance-b.json','provenance-c.json'):
+shutil.copytree(root/'art/layers-d',out/'art/layers-d')
+for name in ('provenance.json','provenance-b.json','provenance-c.json','provenance-d.json'):
     shutil.copyfile(root/'art'/name,out/'art'/name)
 catalog=json.loads((root/'catalog.json').read_text());assert len(catalog['components'])==catalog['implemented']
 def meta(src,title,desc,url):
