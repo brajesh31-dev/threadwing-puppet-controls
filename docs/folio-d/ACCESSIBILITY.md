@@ -1,0 +1,7 @@
+# Accessible behavior and limits
+
+All moving art is decorative, with text labels and visible real native controls. Pegboard coordinates are explicitly labeled and checked cells remain removable at capacity. Keyboard activation of Space and normal checkbox semantics supply a non-pointer path. The typewriter capture has explicit recording status, Escape cancellation, blur cancellation, and a sample button for users without a physical keyboard. Browser-reserved keystrokes may be unavailable; there is no global key listener.
+
+The unit gauge has labeled native number/select fields; the same canonical value appears in the status. The label proof reports expected format and aria-invalid; native custom validity participates in form checking. Its local validation does not store or authenticate data. The workshop sort has two named select labels. Hanging Priority has explicit up/down accessible names, boundary-disabled controls and focus restoration to the moved row's next usable button. The branch gate hides the actual noncurrent sections and uses aria-current=step. Native forward controls are disabled until prerequisites; backward and reset are available. Craft Rubric has three native labeled radio groups and readable numeric totals; gold stars are not the only indicator.
+
+Reduced-motion preference suppresses transitions, and the priority reorder skips FLIP animation. Pointer/touch and keyboard tests target DOM state, not pixel-only screenshots. Manual screen reader review and visual contrast review remain separate; no blanket conformance claim.
