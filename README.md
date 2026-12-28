@@ -1,8 +1,8 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; fourteen implemented objects carry fourteen different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; twenty-two implemented objects carry twenty-two different local state contracts.
 
-**Roadmap target: 219. Implemented and verified live: 14. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented: 22. Verified live before Folio C gate: 14. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -33,6 +33,20 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Cord Ledger | Allocate a conserved pool of decorative thread loops between two drawers. A transfer moves one real item; total stays fixed, both counts remain visible. | [Demo](controls/cord-ledger/demo.html) · [API](controls/cord-ledger/README.md) |
 | Script Scroll | Edit a bounded fictional cue note. A parchment card physically unrolls as the actual local text grows; text length, preview and value remain native. | [Demo](controls/script-scroll/demo.html) · [API](controls/script-scroll/README.md) |
 
+
+### Folio C: eight further original mechanisms (hosted verification pending)
+
+| Control | Functional contract | Standalone preview |
+|---|---|---|
+| Cue Timeline | Scrub through five actual rehearsal checkpoints. The independent brass carriage travels along the marked theatre rail and the active cue label updates. | [Demo](controls/cue-timeline/demo.html) · [API](controls/cue-timeline/README.md) |
+| Prop Cabinet | Choose one of three actual host content chambers; the selected physical drawer moves out and the matching slotted panel becomes visible. | [Demo](controls/prop-cabinet/demo.html) · [API](controls/prop-cabinet/README.md) |
+| Proof Checklist | A three-stage dependency checklist. Completing earlier proofs unlocks later stages; undoing a prerequisite clears downstream checks. Paper holes and press handle follow actual progress. | [Demo](controls/proof-checklist/demo.html) · [API](controls/proof-checklist/README.md) |
+| Counterweight Balance | Configure independent decorative weights on two arms. The beam tilts by the signed moment difference; unlike cord transfer, no conserved total constrains the two independent inputs. | [Demo](controls/counterweight-balance/demo.html) · [API](controls/counterweight-balance/README.md) |
+| Folio Index | Navigate an actual local seven-page booklet. The fold changes angle while the visible page and current page links change; direct selection and jumps share the current page. | [Demo](controls/folio-index/demo.html) · [API](controls/folio-index/README.md) |
+| Enamel Palette | Rotate a physically rendered enamel color wheel by choosing a native radio swatch. A real selected hexadecimal color applies to host-owned CSS-variable preview. | [Demo](controls/enamel-palette/demo.html) · [API](controls/enamel-palette/README.md) |
+| Cloth Comparator | Compare two original painted cloth samples by physically sliding a reveal boundary. The selected proportion is real and can be adjusted by native slider or direct endpoints. | [Demo](controls/cloth-comparator/demo.html) · [API](controls/cloth-comparator/README.md) |
+| Revision Tile | Record reversible changes to an ornamental surface motif. The actual undo/redo cursor traverses a bounded history; a fresh edit after undo discards the future. | [Demo](controls/revision-tile/demo.html) · [API](controls/revision-tile/README.md) |
+
 ## Gallery and standalone controls
 
 Editorial workbench composition, not themed dashboard tiles. Each object can run without the gallery, one standalone JavaScript ES module with inline styles/template/raster layers, no runtime dependencies, external artwork requests, shared global event handlers or audio.
@@ -41,7 +55,7 @@ Serve authorized local candidate loopback:
 
     python3 -m http.server 8080 --bind 127.0.0.1
 
-Open localhost:8080. Fourteen independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
+Open localhost:8080. Twenty-two independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
 
 ## Integration
 
@@ -59,6 +73,8 @@ Static source checks passed: six standalone module syntax checks, exact embedded
 [Hosted verification and Pages deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988583) passed at commit `1581519101bd3b696eee2f516481f2b0d87615d7`: 36 independent control scenarios (6 controls × 3 viewport widths × 2 motion preferences), gallery rendering/overflow, asset decode, real native input and form interactions, and zero external requests/page errors. Deployment succeeded on attempt 2 after enabling GitHub Pages. All seven canonical routes in the published sitemap returned HTTP 200 with their expected canonical URLs. [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988549) passed; malware, dependency, code-scanning and secret-scanning lists had no open findings at the checkpoint. Local Chromium was unavailable; the browser evidence above is hosted, not a claimed local run. Type declarations have not been independently compiled.
 
 For Folio B, root static verification covers eight distinct additional modules, 16 new original alpha WebP layers and 24 exact embedded references. [Folio B hosted verification and deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245694) succeeded at commit `71828983d4ea2370785121005155b304514ecf6b`: 36 preserved first-batch and 48 Folio B native scenarios (84 total), actual gallery filter/reset, native controls, image decode, reduced motion and narrow widths. A terminal-addition Cue Ribbon focus defect was corrected using exact dataset comparison and a focused regression assertion; the fresh browser run passed. All 15 canonical production URLs returned HTTP 200. [Exact CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245731) passed, with zero open findings across all four security categories. The original six control and artwork files remain byte-for-byte unchanged. See [Folio B contracts](docs/folio-b/CONTRACTS.md), [art provenance](art/provenance-b.json), [Folio B testing](docs/folio-b/TESTING.md).
+
+Folio C has eight locally verified original standalone modules, sixteen new original alpha WebP layers, eighteen matching embedded references, independent declarations and 48 prepared hosted native scenarios. See [Folio C contracts](docs/folio-c/CONTRACTS.md), [art provenance](art/provenance-c.json), [Folio C testing](docs/folio-c/TESTING.md). Newly implemented counts become verified live only after the exact hosted gate.
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
