@@ -6,3 +6,7 @@ Test keyboard/touch, state count/text independent of art or color, 1200/390/320 
 
 ## Folio I candidate
 Visible native labels, status output, form validity and reset, disabled fieldset omission, touch/pointer/keyboard alternatives and reduced-motion support are part of each independent contract. Automated browser accessibility and visual gates remain pending for I. See [Folio I accessibility](folio-i/ACCESSIBILITY.md).
+
+
+## Folio J candidate
+Folio J uses explicit native labels, buttons, selects and range/number input, aria-pressed for selections, live state and native form association. Detached controls abort listeners and reconnect without duplicate listeners. See [accessibility](folio-j/ACCESSIBILITY.md).
