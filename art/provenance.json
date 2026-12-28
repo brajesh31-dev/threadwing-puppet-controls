@@ -1,0 +1,266 @@
+{
+  "original": "art/threadwing-original-atlas.png",
+  "sha256": "026a8b62d8c0d38b377545606dd764fda10b34f3034d9bb899889a46d61bfcf4",
+  "method": "Built-in image generation, original transparent sprite atlas; crop and WebP conversion only. No references or third-party assets.",
+  "dimensions": [
+    1261,
+    1247
+  ],
+  "layers": [
+    {
+      "name": "torso",
+      "originalRegion": [
+        0,
+        0,
+        315,
+        316
+      ],
+      "size": [
+        246,
+        302
+      ],
+      "file": "art/layers/torso.webp",
+      "sha256": "8a39ced4ff6e21cb2c404409a1bd40e4c48b7490ea7b374e39edd1265eca2870"
+    },
+    {
+      "name": "arm",
+      "originalRegion": [
+        319,
+        0,
+        630,
+        316
+      ],
+      "size": [
+        253,
+        298
+      ],
+      "file": "art/layers/arm.webp",
+      "sha256": "16e1fbb54375bbe8305e1245dad7b1416b052475b5cb90759b6e0f9dc1f32d45"
+    },
+    {
+      "name": "leg",
+      "originalRegion": [
+        632,
+        0,
+        945,
+        316
+      ],
+      "size": [
+        114,
+        302
+      ],
+      "file": "art/layers/leg.webp",
+      "sha256": "16d97948738de76f5e9b1aade0acc73e2842576b54171e26d792aaccfdce5bbe"
+    },
+    {
+      "name": "crossbar",
+      "originalRegion": [
+        946,
+        0,
+        1261,
+        316
+      ],
+      "size": [
+        291,
+        296
+      ],
+      "file": "art/layers/crossbar.webp",
+      "sha256": "364c6afc3e9d92acb9794a99f1ee1a9c9e0954b116ac1bd8b47baf021b93d474"
+    },
+    {
+      "name": "curtain",
+      "originalRegion": [
+        0,
+        319,
+        158,
+        615
+      ],
+      "size": [
+        156,
+        274
+      ],
+      "file": "art/layers/curtain.webp",
+      "sha256": "0535bd3ed4aaa428fa4204b8d405b817b83be19ca92e85dcfb162371098458dd"
+    },
+    {
+      "name": "curtain-full",
+      "originalRegion": [
+        0,
+        319,
+        315,
+        615
+      ],
+      "size": [
+        313,
+        274
+      ],
+      "file": "art/layers/curtain-full.webp",
+      "sha256": "5cad06eafc4fbd9bb66db26e792f3d99f0e043ec31c21f2cb7d23c706afea9a4"
+    },
+    {
+      "name": "tassel",
+      "originalRegion": [
+        319,
+        319,
+        630,
+        615
+      ],
+      "size": [
+        107,
+        286
+      ],
+      "file": "art/layers/tassel.webp",
+      "sha256": "41c415e1dcbd2481ea2e58dae1cc86336f81fd72a8295d0f8ae56854b3d994e3"
+    },
+    {
+      "name": "pulley",
+      "originalRegion": [
+        632,
+        319,
+        945,
+        615
+      ],
+      "size": [
+        178,
+        284
+      ],
+      "file": "art/layers/pulley.webp",
+      "sha256": "5a9b7c5c842ef43725cb2780c48ebe61c91795e398a2b54ba696c536481e1fc5"
+    },
+    {
+      "name": "spool",
+      "originalRegion": [
+        946,
+        319,
+        1261,
+        615
+      ],
+      "size": [
+        277,
+        233
+      ],
+      "file": "art/layers/spool.webp",
+      "sha256": "ed583adf62275b576109840a37e73b725544b394657f3712980f5a78124fe5d6"
+    },
+    {
+      "name": "scenery",
+      "originalRegion": [
+        0,
+        620,
+        315,
+        925
+      ],
+      "size": [
+        286,
+        268
+      ],
+      "file": "art/layers/scenery.webp",
+      "sha256": "94755d8516856194023f564f055c8da7c6db80fa871c82dfc694f30930a0b423"
+    },
+    {
+      "name": "bird",
+      "originalRegion": [
+        319,
+        620,
+        630,
+        925
+      ],
+      "size": [
+        256,
+        285
+      ],
+      "file": "art/layers/bird.webp",
+      "sha256": "a08ac3fad04bc3db1229b507cebc29039c5cac332035030e72d71580d54fc6d1"
+    },
+    {
+      "name": "moon",
+      "originalRegion": [
+        632,
+        620,
+        945,
+        925
+      ],
+      "size": [
+        240,
+        274
+      ],
+      "file": "art/layers/moon.webp",
+      "sha256": "242b0e287a8bddd3b4b52c6fb6624133b563519a59ad2d9607ad10d50026f614"
+    },
+    {
+      "name": "lantern",
+      "originalRegion": [
+        946,
+        620,
+        1261,
+        925
+      ],
+      "size": [
+        181,
+        291
+      ],
+      "file": "art/layers/lantern.webp",
+      "sha256": "8eeb8c8b3885ac8da41f514eba6a0ce460debe61cba7ec5efe7ca708805c3506"
+    },
+    {
+      "name": "clamp",
+      "originalRegion": [
+        0,
+        930,
+        315,
+        1247
+      ],
+      "size": [
+        253,
+        266
+      ],
+      "file": "art/layers/clamp.webp",
+      "sha256": "9afaf8de3552c5143ac82bd4714a01a221c2e1ce7e8264eef24218fc73c0853e"
+    },
+    {
+      "name": "weight",
+      "originalRegion": [
+        319,
+        930,
+        630,
+        1247
+      ],
+      "size": [
+        162,
+        301
+      ],
+      "file": "art/layers/weight.webp",
+      "sha256": "4efa5a1db9b67cd4686c754bcaeac5c6e237e9a3d1c9f3ec258d1a84c33ef31b"
+    },
+    {
+      "name": "mask",
+      "originalRegion": [
+        632,
+        930,
+        945,
+        1247
+      ],
+      "size": [
+        211,
+        304
+      ],
+      "file": "art/layers/mask.webp",
+      "sha256": "2fee394142000629dd522eda0a14211e6babab211922fb5a32a28ecd29ec6cc0"
+    },
+    {
+      "name": "tray",
+      "originalRegion": [
+        946,
+        930,
+        1261,
+        1247
+      ],
+      "size": [
+        313,
+        194
+      ],
+      "file": "art/layers/tray.webp",
+      "sha256": "34127f666dbe4cb79fcd3cc7102497aa9ac91dc782e26e6b167154fe71c9c31c"
+    }
+  ]
+}
