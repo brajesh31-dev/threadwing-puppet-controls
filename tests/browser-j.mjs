@@ -23,11 +23,40 @@ const hit=async(a,sel)=>{
 };
 const art=(a)=>a.evaluate(e=>{const s=e.shadowRoot;return Promise.all([...s.querySelectorAll('img')].map(async i=>{await i.decode();return i.naturalWidth>0&&i.naturalHeight>0}))});
 const move=async(a,sel,prop,action)=>{const before=await a.locator(sel).evaluate((e,k)=>getComputedStyle(e)[k],prop);await action();await a.locator(sel).evaluate((e,{before,prop})=>new Promise((resolve,reject)=>{let n=0;const tick=()=>{if(getComputedStyle(e)[prop]!==before)return resolve();if(++n>100)return reject(Error('moving artwork did not change '+prop));requestAnimationFrame(tick)};tick()}),{before,prop});};
+// Independently measured grommet centers from the original decoded frame, in artwork pixels.
+// Compare SVG points with the actual centered object-fit:contain image paint box at every viewport.
+const pegGeometry=async(a,expectedMask)=>{
+ await a.locator('.stage').scrollIntoViewIfNeeded();
+ const result=await a.evaluate((e,mask)=>{
+  const r=e.shadowRoot,base=r.querySelector('.base'),svg=r.querySelector('#graph'),box=base.getBoundingClientRect();
+  const full=[[64,73],[288,73],[64,173],[288,173]],pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]];
+  const scale=Math.min(box.width/base.naturalWidth,box.height/base.naturalHeight);
+  const offsetX=box.x+(box.width-base.naturalWidth*scale)/2,offsetY=box.y+(box.height-base.naturalHeight*scale)/2;
+  const actual=full.map(([x,y])=>({x:offsetX+x*scale,y:offsetY+y*scale}));
+  const matrix=svg.getScreenCTM(),toScreen=(x,y)=>new DOMPoint(x,y).matrixTransform(matrix);
+  const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+  const peg=[...svg.querySelectorAll('circle[data-node]')].map((n,i)=>{
+    const p=toScreen(n.cx.baseVal.value,n.cy.baseVal.value),label=svg.querySelector('[data-label="'+n.dataset.node+'"]'),labelBox=label.getBoundingClientRect();
+    const active=pairs.some(([x,y],j)=>(mask&(1<<j))&&(x===i||y===i));
+    const top=r.elementFromPoint(p.x,p.y);
+    return {id:n.dataset.node,error:dist(p,actual[i]),active:n.classList.contains('knot')===active,
+      paints:!active||top===n,clear:i%2?labelBox.left>p.x+14*scale:labelBox.right<p.x-14*scale};
+   });
+  const edges=[...svg.querySelectorAll('line')].map(n=>{const [a,b]=[...n.dataset.edge].map(x=>'ABCD'.indexOf(x));return {name:n.dataset.edge,start:dist(toScreen(n.x1.baseVal.value,n.y1.baseVal.value),actual[a]),end:dist(toScreen(n.x2.baseVal.value,n.y2.baseVal.value),actual[b]),visible:getComputedStyle(n).stroke!=='none'&&n.getTotalLength()>0}});
+  return {width:base.naturalWidth,height:base.naturalHeight,fit:getComputedStyle(base).objectFit,position:getComputedStyle(base).objectPosition,peg,edges};
+ },expectedMask);
+ assert.deepEqual([result.width,result.height,result.fit,result.position],[354,243,'contain','50% 50%']);
+ assert.equal(result.peg.length,4);
+ assert.ok(result.peg.every(p=>p.error<.6&&p.active&&p.paints&&p.clear),'Grommet centers, knots, adjacent labels: '+JSON.stringify(result.peg));
+ const names=['AB','AC','AD','BC','BD','CD'].filter((_,i)=>expectedMask&(1<<i));
+ assert.deepEqual(result.edges.map(x=>x.name),names);assert.ok(result.edges.every(x=>x.start<.6&&x.end<.6&&x.visible),'Real cord endpoints: '+JSON.stringify(result.edges));
+};
 const scenarios={
 'cord-network':async(page,a,b)=>{
- await a.evaluate(e=>e.value=0);assert.equal((await state(a,'groups')).length,4);await hit(a,'.plot');
- await move(a,'.mechanism','left',()=>press(page,a.getByRole('button',{name:'A–B'})));assert.equal(await a.locator('#graph line').count(),1);assert.deepEqual(await state(a,'groups'),[['A','B'],['C'],['D']]);assert.equal(await form(a),1);assert.equal(await state(b),21);
- await a.getByRole('button',{name:'C–D'}).focus();await page.keyboard.press('Enter');assert.equal(await state(a),33);assert.equal((await state(a,'groups')).length,2);
+ await a.evaluate(e=>e.value=0);assert.equal((await state(a,'groups')).length,4);await hit(a,'.plot');await pegGeometry(a,0);
+ await move(a,'.mechanism','left',()=>press(page,a.getByRole('button',{name:'A–B'})));assert.equal(await a.locator('#graph line').count(),1);assert.deepEqual(await state(a,'groups'),[['A','B'],['C'],['D']]);assert.equal(await form(a),1);assert.equal(await state(b),21);await pegGeometry(a,1);
+ await a.getByRole('button',{name:'C–D'}).focus();await page.keyboard.press('Enter');assert.equal(await state(a),33);assert.equal((await state(a,'groups')).length,2);await pegGeometry(a,33);
+ for(const name of ['A–C','A–D','B–C','B–D'])await press(page,a.getByRole('button',{name}));assert.equal(await state(a),63);assert.equal(await form(a),63);assert.equal((await state(a,'groups')).length,1);assert.equal(await a.locator('#status').textContent(),'A–B–C–D • 1 connected group');await pegGeometry(a,63);assert.equal(await state(b),21);
 },
 'coin-counter':async(page,a,b)=>{
  await a.getByLabel('Token target').fill('17');assert.deepEqual(await state(a,'solution'),[10,7]);await hit(a,'.wells');
