@@ -19,3 +19,6 @@ Folio G adds a seventh original generated atlas art/original-atlas-g.png, sixtee
 Folio H adds an eighth original generated atlas art/original-atlas-h.png, sixteen independently hashed alpha WebP crops in art/layers-h and exact crop/hash lineage in art/provenance-h.json. Nineteen inline references match these bytes. [Folio H design](folio-h/DESIGN.md) documents practical stage fittings. Hosted decode, geometric interactions, repaired stacking and direct visual verification passed.
 
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
+
+## Folio I reconstruction
+A new original 1536 × 1024 transparent ImageGen atlas was independently authored after a workspace reset. Sixteen disjoint inspected regions are reproduced with lossless exact WebP RGBA byte equality; see [lineage](../art/provenance-i.json) and [design](folio-i/DESIGN.md). No claim of restoring the lost I art.
