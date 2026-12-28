@@ -1,0 +1,5 @@
+# Native interaction and accessibility
+
+Named native controls and independent text feedback. Decorative images have empty alt in modules. Stage switch and equivalent labeled button synchronize; native range surfaces share value and stage focus outline. Radio buttons rove tabindex, arrows/Home/End. Hold keyboard Space/Enter and early release/blur/Escape; focus transfers to release after confirmation. Rail selected prop and earlier/later use labels with position, disabled bounds, Alt+arrow alternative. Timer duration and explicit transition buttons, time/status and no per-frame live region update.
+
+Test keyboard/touch, state count/text independent of art or color, 1200/390/320 widths, 200% zoom/reflow, focus, screen reader naming, redundant surface convenience, reduced motion and independent form reset. Static source is not accessibility certification; real browser and assistive tech verification pending. No audio required.
