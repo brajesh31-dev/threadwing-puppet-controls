@@ -62,5 +62,5 @@ Local syntax, exact alpha crops and 508 synthetic check cases, 4096 allocation c
 Folio J includes a separate 4,724-case model oracle and 48 actual native browser scenarios. All 468 accumulated native scenarios passed at corrected source commit `577663f2cf1aaf195f34414ac0ac3c7baf603eb9`. See [testing](folio-j/TESTING.md).
 
 
-## Folio K candidate
-Folio K includes a 24,542-case independent model suite and 48 prepared actual browser scenarios, with frame/image/anchor geometry, valid native form behavior and two-instance tests. See [testing](folio-k/TESTING.md).
+## Folio K verified live
+Folio K includes a 24,542-case independent model suite and 48 passing actual browser scenarios, with frame/image/anchor geometry, valid native form behavior and two-instance tests. All 516 accumulated native scenarios passed at corrected source commit `4a4bf439f9bc4e940f5845d8033500bfc2de3d36`. See [testing](folio-k/TESTING.md).
