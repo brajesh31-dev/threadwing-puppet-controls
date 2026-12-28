@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-stage-coordinate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Set a genuine two-dimensional point on a local theatrical blocking board. Drag the wooden puppet marker or independently set labeled native sliders; both coordinates control its physical position."
+}
