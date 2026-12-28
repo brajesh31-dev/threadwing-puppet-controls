@@ -1,0 +1,7 @@
+# Folio M · verification protocol
+
+Static suite checks 16 exact lossless alpha crops, embedded image references and hashes, syntax, unique private manifests, no runtime external dependencies/network/audio, exact frame-fit viewBox and version-keyed gallery/demo URLs. The 137,748 independent model cases compare brute route enumeration, all finite four-by-four masks, trial divisors, Unicode source consumption, brute contiguous interval scores, all four-by-four obstacle masks, pairwise covariance formula and independent circular counting.
+
+**Hosted browser pending in this candidate.** Six environments (930, 390, 320 CSS pixels × normal/reduced motion), eight actual native cases each. The scenarios verify labels, keyboards, touch, one native input/change pair and custom event, two independent instances, native JSON forms and validity, disabled host/fieldset omission, reset/reconnect, exact actual image registration, visible material movement, no unexpected external requests or page errors. Actual route line endpoints, predicted-change anchors, inspection marker, span boundary, scatter centroid and carousel rotation are explicitly checked. The full prior browser fixtures remain unchanged.
+
+Commands: `python3 tests/static-m.py`, `node tests/model-m.mjs`, `node --check tests/browser-m.mjs`; hosted `CHROMIUM_PATH=/path/to/existing/chrome node tests/browser-m.mjs`. Full Pages workflow tests prior suites and builds 103 canonical preview routes. Prior verified live count 94; local static and models are not deployment or accessibility certification.
