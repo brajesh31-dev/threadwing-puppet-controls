@@ -1,14 +1,14 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; seventy-eight implemented objects carry seventy-eight different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; eighty-six implemented objects carry eighty-six different local state contracts.
 
-**Roadmap target: 219. Implemented: 86. Verified live: 78. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original verified live controls. Folio G adds eight original verified live controls. Folio H adds eight verified live mechanisms. Folio I adds eight reconstructed original native controls, verified live. Folio J adds eight further verified live mechanisms. The target is not yet built.
+**Roadmap target: 219. Implemented: 86. Verified live: 86. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original verified live controls. Folio G adds eight original verified live controls. Folio H adds eight verified live mechanisms. Folio I adds eight reconstructed original native controls, verified live. Folio J adds eight further verified live mechanisms. Folio K adds eight additional verified live controls. The target is not yet built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
 ## Explore the mechanisms
 
-The workshop objects derive from an original transparent image-generated sprite atlas. Seventeen transparent WebP source layers were cropped and converted without external images or reused franchise content. Separate object layers move to make state legible. Unlike a screenshot, the arm lifts only as the switch changes, the weight shifts height when the range changes, and a reordered prop has a different real serializable position.
+The foundation workshop objects derive from an original transparent image-generated sprite atlas: seventeen transparent WebP source layers were cropped and converted without external images or reused franchise content. Later folios each add original separately documented material layers. Separate object layers move to make state legible. Unlike a screenshot, the arm lifts only as the switch changes, the weight shifts height when the range changes, and a reordered prop has a different real serializable position.
 
 | Control | Actual functional model | Moving object | Standalone |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Serve authorized local candidate loopback:
 
     python3 -m http.server 8080 --bind 127.0.0.1
 
-Open localhost:8080. Seventy-eight independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
+Open localhost:8080. Eighty-six independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
 
 ## Integration
 
@@ -198,7 +198,7 @@ Folio I uses a newly generated transparent original atlas. All sixteen crops rep
 At the exact corrected source commit `577663f2cf1aaf195f34414ac0ac3c7baf603eb9`, [hosted Pages verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52267919722) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52267919786) passed. The [actual native Chrome job](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52267919722/job/161637401292) logged 36 + 9 × 48 = 468 scenarios across three viewport widths and both motion preferences, zero unexpected external requests/page errors, including independent paint and endpoint checks. The corrected Cord Network cord endpoints now visibly enter the original brass holes; toggling A–C changed the first instance from two connected groups to one while the companion remained at two. Gear Coupler visibly rotated the paired gears from driver 90° to 359° and driven 300.0° to 120.7°, leaving the companion at its initial angles. All 91 checked public resources matched exact generated bytes (79 canonical routes, robots, sitemap, two catalogs and eight J modules); four actual security lists were empty. All prior artwork and other 77 runtime/demo controls were unchanged by the alignment repair. No new public package, licence or release claim.
 
 
-### Folio K: eight newly implemented mechanisms; hosted verification pending
+### Folio K: eight verified live mechanisms
 
 | Control | Actual local state | Demo |
 |---|---|---|
@@ -212,3 +212,5 @@ At the exact corrected source commit `577663f2cf1aaf195f34414ac0ac3c7baf603eb9`,
 | Kernel Press | Edit nine actual small values and choose a fixed three-by-three coefficient stencil. The brass press tracks the signed weighted sum, and the signed weighted sum is computed locally. | [Demo](controls/kernel-press/demo.html) |
 
 [Folio K native contracts](docs/folio-k/CONTRACTS.md) · [Artwork provenance](art/provenance-k.json) · [Testing](docs/folio-k/TESTING.md). No package or release claim.
+
+At exact corrected source commit `4a4bf439f9bc4e940f5845d8033500bfc2de3d36`, [hosted Pages verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52280597519) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52280597533) passed. The [actual native Chrome job](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52280597519/job/161679676854) logged 36 + 10 × 48 = **516 passing native scenarios** across three viewport widths and both motion preferences, with zero unexpected external requests or page errors. All 99 directly checked public resources returned exact generated bytes (87 canonical routes, robots, sitemap, two catalogs and eight K modules). The initial Triangle Brace fixture sampled an unsettled CSS transition before immediately reversing it; the corrected test now waits for the invalid-state dock, requires movement in both directions and compares the brass caliper tip with the actual triangle apex. Live visual inspection confirmed that changing side C from 6 to 1 removes the invalid triangle and docks the jaw, while the companion maintains its area 20.333 and perimeter 21. Restoring side C to 6 returns the area 20.333 and aligns the jaw to the actual apex. Search Caliper changed from target 12 to 5, exact index 1 and probes 4, 2, 1, 0; the companion stayed at target 12/index 4, and the brass loupe visibly moved. The 24,542 independent Folio K model cases passed; all prior 78 runtime/demo/art paths remain exact. No public package, licensing or release claim.
