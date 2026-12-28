@@ -28,4 +28,4 @@ Candidate declarations supplied but not compiled. See component-specific README 
 
 [Folio G](folio-g/CONTRACTS.md) adds eight verified live state contracts.
 
-[Folio H](folio-h/CONTRACTS.md) adds eight local candidate state contracts awaiting hosted verification.
+[Folio H](folio-h/CONTRACTS.md) adds eight verified live state contracts.
