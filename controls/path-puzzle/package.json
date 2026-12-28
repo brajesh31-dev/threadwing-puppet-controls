@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-path-puzzle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Extend a local paper-puzzle path one orthogonal neighbor at a time. The painted token moves to the actual path endpoint, visited positions are retained, and one-step backtracking removes the latest cell."
+}
