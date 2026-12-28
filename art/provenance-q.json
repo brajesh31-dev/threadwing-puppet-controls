@@ -1,0 +1,332 @@
+{
+  "original": "art/original-atlas-q.png",
+  "sha256": "5ffaae00ed158d529d5167fbdf950f293fa4ae46564a7e8cebfe4a7481164414",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio Q. Each layer is a lossless pixel crop of the inspected region. Two overlapping scanline regions use recorded zero-alpha masks to exclude adjacent sprites only; retained original pixel colors are unchanged. No referenced or third-party images. Newly authored Folio Q source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-q.py",
+  "layers": [
+    {
+      "file": "art/layers-q/horner-rack-frame.webp",
+      "slug": "horner-rack",
+      "role": "frame",
+      "sha256": "1707b6aaf917e5f6bfdd1ecf1f68454131902968be576383161a3cef6f8a91dc",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 518,
+      "height": 303,
+      "atlasBox": [
+        17,
+        0,
+        535,
+        303
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/horner-rack-mechanism.webp",
+      "slug": "horner-rack",
+      "role": "mechanism",
+      "sha256": "fb065f0316339d9a37d663deb9971ab61d56c622d392bf92cd06b9274c59a4f2",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 50,
+      "height": 262,
+      "atlasBox": [
+        630,
+        28,
+        680,
+        290
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/window-sum-slate-frame.webp",
+      "slug": "window-sum-slate",
+      "role": "frame",
+      "sha256": "91d26483b5f0d3c7fca8a70fb0986cc6cceb69b7611ed5cf6d8b07c97a5d7ae1",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 488,
+      "height": 296,
+      "atlasBox": [
+        775,
+        0,
+        1263,
+        296
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/window-sum-slate-mechanism.webp",
+      "slug": "window-sum-slate",
+      "role": "mechanism",
+      "sha256": "fcba13f589bbadcde6653b198519f2a2d55e6dc309e4859a6d30ddbfdc82974f",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 256,
+      "height": 169,
+      "atlasBox": [
+        1270,
+        68,
+        1526,
+        237
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/partition-tower-frame.webp",
+      "slug": "partition-tower",
+      "role": "frame",
+      "sha256": "fd15240a29d1b58b33564ee388f040593f3ed90a5ecbb7f06d59ea69a7997a6e",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 516,
+      "height": 265,
+      "atlasBox": [
+        19,
+        304,
+        535,
+        569
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/partition-tower-mechanism.webp",
+      "slug": "partition-tower",
+      "role": "mechanism",
+      "sha256": "f998ab48466ab2b76c4737beea1a56b915e2d5c128b3447cc04802580c963525",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 222,
+      "height": 118,
+      "atlasBox": [
+        541,
+        389,
+        763,
+        507
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/line-crossing-frame.webp",
+      "slug": "line-crossing",
+      "role": "frame",
+      "sha256": "15a90a09e1de074b58742f4afd88cab06f97709fc782f42b9057fb3b4370d129",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 472,
+      "height": 268,
+      "atlasBox": [
+        782,
+        296,
+        1254,
+        564
+      ],
+      "neighborMasks": [
+        [
+          890,
+          549,
+          1135,
+          564
+        ]
+      ]
+    },
+    {
+      "file": "art/layers-q/line-crossing-mechanism.webp",
+      "slug": "line-crossing",
+      "role": "mechanism",
+      "sha256": "e0123220a1e05741d9387ce8c13447d6e97d6393cb56c7cc7676a510b68017b1",
+      "alphaExtrema": [
+        0,
+        252
+      ],
+      "width": 224,
+      "height": 232,
+      "atlasBox": [
+        1280,
+        316,
+        1504,
+        548
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/gray-code-rail-frame.webp",
+      "slug": "gray-code-rail",
+      "role": "frame",
+      "sha256": "a877b044067bfead33e40e0c12295f853cc62c5e3d5a718ce1f9899beccf538a",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 507,
+      "height": 213,
+      "atlasBox": [
+        23,
+        575,
+        530,
+        788
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/gray-code-rail-mechanism.webp",
+      "slug": "gray-code-rail",
+      "role": "mechanism",
+      "sha256": "e127f87f311721b14c614e937ad5052870dcee762960ce8725434e0bb77470af",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 236,
+      "height": 112,
+      "atlasBox": [
+        539,
+        614,
+        775,
+        726
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/circle-chord-frame.webp",
+      "slug": "circle-chord",
+      "role": "frame",
+      "sha256": "41cbdbe7877aacadbf8c75460321f760a841776b0c58affb91a97e03a5f3fa8f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 429,
+      "height": 262,
+      "atlasBox": [
+        795,
+        548,
+        1224,
+        810
+      ],
+      "neighborMasks": [
+        [
+          795,
+          548,
+          890,
+          564
+        ],
+        [
+          1135,
+          548,
+          1224,
+          564
+        ]
+      ]
+    },
+    {
+      "file": "art/layers-q/circle-chord-mechanism.webp",
+      "slug": "circle-chord",
+      "role": "mechanism",
+      "sha256": "b3ba821d2e7d8b06cbd93e9ebbe333444dfcccb180d2f92323cc93b7a42426a7",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 264,
+      "height": 78,
+      "atlasBox": [
+        1263,
+        639,
+        1527,
+        717
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/roman-tablet-frame.webp",
+      "slug": "roman-tablet",
+      "role": "frame",
+      "sha256": "f4638494b6cc24033e2fa8a85dbb7f83de359996db5e0c8e7ebc014405e4458d",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 503,
+      "height": 233,
+      "atlasBox": [
+        13,
+        790,
+        516,
+        1023
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/roman-tablet-mechanism.webp",
+      "slug": "roman-tablet",
+      "role": "mechanism",
+      "sha256": "e05b2f14deaf054d70899c7eda77217dc870613c14200abf313671dd2f8b5116",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 116,
+      "height": 200,
+      "atlasBox": [
+        568,
+        815,
+        684,
+        1015
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/sequence-period-frame.webp",
+      "slug": "sequence-period",
+      "role": "frame",
+      "sha256": "36e67d3fe18020becfa6b6afc6dc80623251cd3577563bc13774b3ddde540603",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 496,
+      "height": 216,
+      "atlasBox": [
+        738,
+        808,
+        1234,
+        1024
+      ],
+      "neighborMasks": []
+    },
+    {
+      "file": "art/layers-q/sequence-period-mechanism.webp",
+      "slug": "sequence-period",
+      "role": "mechanism",
+      "sha256": "b033b3ec767c9d3e7ef5af74b9d5cc23c5c3dcb4314accc2d8910148e648ffcb",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 284,
+      "height": 72,
+      "atlasBox": [
+        1245,
+        872,
+        1529,
+        944
+      ],
+      "neighborMasks": []
+    }
+  ]
+}
