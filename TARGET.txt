@@ -1,2 +1,2 @@
 Threadwing Puppet Controls
-Target: 219 original independent controls; selected once. First candidate checkpoint: 6 planned flagships. No live deployment or registry publication.
+Target: 219 original independent controls; selected once. Current source candidate: 38 implemented, 30 previously verified live, 8 pending hosted verification. No registry publication or new distribution grant.
