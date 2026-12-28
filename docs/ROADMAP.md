@@ -28,8 +28,8 @@ Matrix Slate, Union Spool, Index Drawer, Page Slicer, Radix Press, Draft Seal, C
 Each needs standalone module, original art provenance, functional keyboard/touch/cancellation/lifecycle and actual browser verification before count expansion. No repeated skin padding or real machinery, weapon guidance, external interactions, uploads, financial activity or audio.
 
 ## Folio I verified live
-Current collection 70 implemented and verified live, fixed 219 target. Eight reconstructed controls passed hosted native/Pages and visual gates.
+At Folio I checkpoint, 70 implemented and verified live, fixed 219 target. Eight reconstructed controls passed hosted native/Pages and visual gates.
 
 
-## Folio J candidate
-The fixed 219 target remains; 78 implemented, 70 verified live. Folio J adds eight candidates, but the verified count does not change until the hosted browser and Pages gates pass.
+## Folio J verified live
+The fixed 219 target remains; 78 implemented and verified live. Folio J adds eight new controls verified on the corrected source with native Chrome, Pages, CodeQL and live visual reviews.
