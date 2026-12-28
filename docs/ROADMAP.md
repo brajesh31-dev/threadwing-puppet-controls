@@ -57,3 +57,7 @@ The fixed 219 target remains; 118 implemented and verified live. Folio O adds ei
 
 ## Folio P verified live
 The fixed 219 target remains; 126 implemented and verified live. Folio P adds eight independently verified native mechanisms. Hosted Pages/native browser/CodeQL, direct resource and representative manual checks passed.
+
+
+## Folio Q candidate
+The fixed 219 target remains; 134 implemented, 126 verified live. Folio Q adds eight candidates; hosted browser and Pages gates are required before increasing the verified count.
