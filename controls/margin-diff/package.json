@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-margin-diff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Compare two bounded local strings with an actual contiguous-difference model. The dual paper frame highlights common prefix/suffix and the changed middle span as literal deletions and insertions."
+}
