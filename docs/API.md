@@ -42,5 +42,5 @@ Folio J introduces graph connectivity, minimum exact token change, recurring off
 Folio K introduces nested-symbol validation, triangle construction, flood fill, maximum bipartite pairing, prefix-sum range query, modular congruence, lower-bound search and weighted stencil. Each host provides native JSON form value and cloned bubbling state events. See [contracts](folio-k/CONTRACTS.md).
 
 
-## Folio L candidate
+## Folio L verified live
 Folio L introduces decimal carries, reflection symmetry, directed dependency order, optimal prefix coding, affine transformation, quartile summary, Latin pattern conflicts and circular retention. Each host provides native JSON form value and cloned state events. See [contracts](folio-l/CONTRACTS.md).
