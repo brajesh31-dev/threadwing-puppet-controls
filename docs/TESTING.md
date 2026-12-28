@@ -14,6 +14,10 @@ The first six original native controls passed static and hosted browser verifica
 
 Eight additional components pass a separate static suite: 16 new alpha WebP layers, 24 matching embedded references, eight independent runtime declarations and private manifests. Root gallery now includes a local search/filter/reset and both browser suites retain the original six-control tests, for 84 actual successful native control scenarios across three viewport widths and two motion modes. [Hosted run](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245694) passed at `71828983d4ea2370785121005155b304514ecf6b`, after a repaired final-addition focus bug in Cue Ribbon and an explicit regression assertion. All 15 canonical URLs returned HTTP 200; [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245731) passed and all four actual alert lists had no open findings. Authoring-only regeneration reproduced all eight runtime bytes exactly.
 
+## Folio C candidate evidence
+
+Eight additional native modules passed syntax, strict source and embedded artwork checks; 16 independently hashed alpha WebPs and 18 matching inline asset references. 48 new native browser scenarios at 930,390,320 CSS pixels with both motion preferences are prepared, for 132 intended total after retaining prior A and B coverage. New live count awaits exact hosted proof.
+
 ## What this does not prove
 
 The 219-control target is not yet fulfilled. No public package, release or independent type compilation is claimed. No licensing permission is granted by publication of the preview. Each future control needs its own contract checks, original artwork provenance and actual hosted browser verification before expanding the live count.
