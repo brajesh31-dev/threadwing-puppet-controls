@@ -36,5 +36,5 @@ Folio O uses native labeled fields/buttons, pressed states, textual results, nat
 Folio P uses native labeled fields/buttons, pressed states, textual computed results and native delimited-record validity, disabled omission and reduced motion. No real-world routing, financial, service or security operation. See [accessibility](folio-p/ACCESSIBILITY.md).
 
 
-## Folio Q candidate
+## Folio Q verified live
 Folio Q exposes native labeled numeric/text inputs, visible actual results, live status and independent native form/reset semantics. See [accessibility](folio-q/ACCESSIBILITY.md).
