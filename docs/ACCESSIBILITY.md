@@ -14,3 +14,7 @@ Folio J uses explicit native labels, buttons, selects and range/number input, ar
 
 ## Folio K verified live
 Folio K uses named native inputs and buttons, live text, pressed states, explicit native constraint validity for bracket and triangle, disabled omission and reduced motion. See [accessibility](folio-k/ACCESSIBILITY.md).
+
+
+## Folio L candidate
+Folio L uses native fields/buttons, pressed states, text output and live state. Latin duplicate conflicts set native constraint validity; disabled omission, reset, isolated lifecycle and reduced motion are explicit. See [accessibility](folio-l/ACCESSIBILITY.md).
