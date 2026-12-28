@@ -1,0 +1,5 @@
+# State-driven motion
+
+Real state first; no idle animation suggesting machine activity, no sound. Puppet arm/crossbar/cord change from actual state; CSS reverses from intermediate. Pulley/spool/rope/weight direct percentage mapping, no hidden commit. Scenery carriage slides to actual radio choice. Clamp/tassel move gradually with the hold duration, cancellation retracts before actual value commit. Prop rail actual array and DOM order, FLIP on accepted move. Timer curtains/spool follow monotonic seconds, freeze on pause/disconnect and open on reset.
+
+Reduced motion removes nonessential transitions and skips reorder FLIP, preserving state and form/event semantics. Timer and hold elapsed still meaningful because time is the actual input. Verify real actual movement and interruptions in browser before publication.
