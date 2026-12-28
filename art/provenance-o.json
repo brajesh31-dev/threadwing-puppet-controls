@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-o.png",
+  "sha256": "38a9c56c1f26e8e9dd58e470f791d64fc97430885e56f56bfa8c3d2513563b78",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio O. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. Newly authored Folio O source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-o.py",
+  "layers": [
+    {
+      "file": "art/layers-o/hull-frame-frame.webp",
+      "slug": "hull-frame",
+      "role": "frame",
+      "sha256": "1a526ea96ecf9a744e2095306aa12c2afe72828cd79f7bfed5c786b376076162",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 292,
+      "height": 294,
+      "atlasBox": [
+        50,
+        0,
+        342,
+        294
+      ]
+    },
+    {
+      "file": "art/layers-o/hull-frame-mechanism.webp",
+      "slug": "hull-frame",
+      "role": "mechanism",
+      "sha256": "b5f1b543412554e4158806f777abbf917c529b01c3a2fd8d70e8ee9d7bd0a68f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 313,
+      "height": 88,
+      "atlasBox": [
+        410,
+        104,
+        723,
+        192
+      ]
+    },
+    {
+      "file": "art/layers-o/packing-choice-frame.webp",
+      "slug": "packing-choice",
+      "role": "frame",
+      "sha256": "4cab090a410f0ee174ddabada32e80f49dbeb70b18986a70a119eaf859dd9c2b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 390,
+      "height": 242,
+      "atlasBox": [
+        770,
+        31,
+        1160,
+        273
+      ]
+    },
+    {
+      "file": "art/layers-o/packing-choice-mechanism.webp",
+      "slug": "packing-choice",
+      "role": "mechanism",
+      "sha256": "411a54c5c0828103b5b94a94033137e1fb73de7690b17fdb407dc71cbaa2056b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 329,
+      "height": 138,
+      "atlasBox": [
+        1189,
+        82,
+        1518,
+        220
+      ]
+    },
+    {
+      "file": "art/layers-o/probability-shuttle-frame.webp",
+      "slug": "probability-shuttle",
+      "role": "frame",
+      "sha256": "45149e37ac230571bfa57b2a6707cc94bf797cbc183b7f21085713f63d713582",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 382,
+      "height": 238,
+      "atlasBox": [
+        11,
+        306,
+        393,
+        544
+      ]
+    },
+    {
+      "file": "art/layers-o/probability-shuttle-mechanism.webp",
+      "slug": "probability-shuttle",
+      "role": "mechanism",
+      "sha256": "93cf456da8a7a33f43d0605c38c0991c92878ecfdebfd8f4201eeb5e89cdf9ff",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 373,
+      "height": 100,
+      "atlasBox": [
+        402,
+        376,
+        775,
+        476
+      ]
+    },
+    {
+      "file": "art/layers-o/hanoi-stand-frame.webp",
+      "slug": "hanoi-stand",
+      "role": "frame",
+      "sha256": "5b098e2fcf05cd01dc81deb4e40fdde723ffab23533c0bcfb56881c8b9e91cea",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 400,
+      "height": 201,
+      "atlasBox": [
+        773,
+        327,
+        1173,
+        528
+      ]
+    },
+    {
+      "file": "art/layers-o/hanoi-stand-mechanism.webp",
+      "slug": "hanoi-stand",
+      "role": "mechanism",
+      "sha256": "00c2a7d0c5c9d11fbeb30dfeb45eeed4d4f737e368ef569f666530a08c6b1693",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 337,
+      "height": 131,
+      "atlasBox": [
+        1188,
+        362,
+        1525,
+        493
+      ]
+    },
+    {
+      "file": "art/layers-o/nonogram-strip-frame.webp",
+      "slug": "nonogram-strip",
+      "role": "frame",
+      "sha256": "cb17243ed3e10c21d2dfcf29f4ad3e6bb3db9cb425c24ecefb2378abc4ef5503",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 411,
+      "height": 217,
+      "atlasBox": [
+        4,
+        567,
+        415,
+        784
+      ]
+    },
+    {
+      "file": "art/layers-o/nonogram-strip-mechanism.webp",
+      "slug": "nonogram-strip",
+      "role": "mechanism",
+      "sha256": "0b79df917ecbb4def1dd64d30dd6ebe2479bce1617192dfb315239e1c314eb97",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 367,
+      "height": 97,
+      "atlasBox": [
+        433,
+        619,
+        800,
+        716
+      ]
+    },
+    {
+      "file": "art/layers-o/product-slate-frame.webp",
+      "slug": "product-slate",
+      "role": "frame",
+      "sha256": "17c8d0fdb301be7a7afef79d67e7893c834a52bc0fe3b99fc19662c9eb5912bf",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 278,
+      "height": 266,
+      "atlasBox": [
+        840,
+        534,
+        1118,
+        800
+      ]
+    },
+    {
+      "file": "art/layers-o/product-slate-mechanism.webp",
+      "slug": "product-slate",
+      "role": "mechanism",
+      "sha256": "712388927d2d70815311e432b41e937bf9a462a5350e8ccff19a41fccaca4eb0",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 375,
+      "height": 101,
+      "atlasBox": [
+        1150,
+        617,
+        1525,
+        718
+      ]
+    },
+    {
+      "file": "art/layers-o/key-rack-frame.webp",
+      "slug": "key-rack",
+      "role": "frame",
+      "sha256": "dbaa0b8469a4217d4746107e7866ec70e3fdfc41e375d05d628316eed296ee99",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 435,
+      "height": 215,
+      "atlasBox": [
+        10,
+        808,
+        445,
+        1023
+      ]
+    },
+    {
+      "file": "art/layers-o/key-rack-mechanism.webp",
+      "slug": "key-rack",
+      "role": "mechanism",
+      "sha256": "d3f250b71f7131f7bd59a4b52175b5e86b96ef11d9f6ff3eefa713041039fd41",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 185,
+      "height": 191,
+      "atlasBox": [
+        489,
+        818,
+        674,
+        1009
+      ]
+    },
+    {
+      "file": "art/layers-o/byte-rail-frame.webp",
+      "slug": "byte-rail",
+      "role": "frame",
+      "sha256": "0a9b3e89c93aadae437d644d7fb0d018b6faa9ae5b67b2d921c799ea26ce6f1e",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 463,
+      "height": 225,
+      "atlasBox": [
+        718,
+        796,
+        1181,
+        1021
+      ]
+    },
+    {
+      "file": "art/layers-o/byte-rail-mechanism.webp",
+      "slug": "byte-rail",
+      "role": "mechanism",
+      "sha256": "f51446ea656393708e313b8b67b862ef1a7ae312931562257d1cfce5eee953df",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 321,
+      "height": 100,
+      "atlasBox": [
+        1203,
+        860,
+        1524,
+        960
+      ]
+    }
+  ]
+}
