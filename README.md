@@ -2,7 +2,7 @@
 
 Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; forty-six implemented objects carry forty-six different local state contracts.
 
-**Roadmap target: 219. Implemented: 46. Verified live: 38. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original local candidates pending hosted verification; the target is not yet built.
+**Roadmap target: 219. Implemented: 46. Verified live: 46. Registry releases/packages: 0.** The target was selected once. Folios A–D are the thirty-control verified foundation. Folio E adds eight verified live controls. Folio F adds eight original verified live controls; the target is not yet built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -76,7 +76,7 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Outline Rack | Explore a real local expandable hierarchy of workshop labels. Opening and collapsing a branch changes its actual visible children, and selecting a leaf stores its complete path without changing independent branch expansion. | [Demo](controls/outline-rack/demo.html) · [API](controls/outline-rack/README.md) |
 
 
-### Folio F: eight local candidate mechanisms (hosted verification pending)
+### Folio F: eight verified live mechanisms
 
 | Control | Functional contract | Standalone preview |
 |---|---|---|
@@ -124,7 +124,7 @@ This is an original source preview only. No public registry package, license gra
 
 Folio E adds eight original native modules verified by strict local static checks, sixteen independent alpha WebPs and eighteen exact inline references. See [Folio E contracts](docs/folio-e/CONTRACTS.md), [art provenance](art/provenance-e.json) and [test plan](docs/folio-e/TESTING.md). Its 48 native browser scenarios, plus the 180 preserved previously hosted scenarios, make 228 verified hosted cases across 930/390/320 and normal/reduced motion. All 30 prior runtime, demo and artwork source bytes are unchanged. [Hosted Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52223554935) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52223554944) passed at exact source commit `133985f033d24b69a97bd898d95b47a84c16281c`. All 228 native cases passed; an outdated gallery-reset assertion was corrected to assert the implemented count and independently check the verified-live label. Direct checks returned the exact bytes for 39 canonical routes, sitemap, robots and both catalogs (43 total). A live visual inspection confirmed Calendar Leaf correctly advanced February 28 to February 29 and March 1, 2028.
 
-Folio F adds eight original native modules covered by strict local static checks, sixteen independent alpha WebPs and eighteen exact inline references. See [Folio F contracts](docs/folio-f/CONTRACTS.md), [art provenance](art/provenance-f.json) and [test plan](docs/folio-f/TESTING.md). Its 48 native browser cases alongside the 228 previously verified cases make 276 planned hosted scenarios across 930/390/320 and normal/reduced motion. All 38 prior runtime, demo and artwork source bytes remain unchanged. A local Pages build generated 47 canonical routes; no Folio F deployment, actual hosted/browser pass or new live count is claimed.
+Folio F adds eight original native modules covered by strict local static checks, sixteen independent alpha WebPs and eighteen exact inline references. See [Folio F contracts](docs/folio-f/CONTRACTS.md), [art provenance](art/provenance-f.json) and [test plan](docs/folio-f/TESTING.md). Its 48 native browser cases alongside the 228 previously verified cases make 276 verified hosted scenarios across 930/390/320 and normal/reduced motion. All 38 prior runtime, demo and artwork source bytes remain unchanged. At exact source commit `9f3629018aa5709d92e9d6a35d6d7f85c4d5e8c7`, [hosted Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52229323656) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52229323579) passed. GitHub job logs confirm 36 + 5 × 48 = 276 native cases, zero unexpected requests/page errors; the revised Fraction Wheel geometry tests ran for 0%, 25%, 50%, 75% and 100%. The direct public checks matched all 47 canonical routes plus sitemap, robots, both catalogs and the cache-versioned Fraction Wheel module (52 checks). A live visual inspection confirmed the proportionally filled circular sector, readable separate label, and reduction of 6/8 to 3/4 preserved a computed 270-degree gold sector and 75.0% readout.
 
 ## Rights and scope
 
