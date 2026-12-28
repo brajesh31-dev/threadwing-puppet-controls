@@ -12,4 +12,6 @@ Folio D uses a fourth original generated sheet art/original-atlas-d.png, sixteen
 
 Folio E adds a fifth original generated atlas art/original-atlas-e.png, sixteen independent alpha WebP crops in art/layers-e and exact source/crop hashes in art/provenance-e.json. Eighteen inline references match these exact bytes. [Folio E design](folio-e/DESIGN.md) describes the distinct object compositions. Hosted browser decode and interaction verification passed; the Calendar Leaf material render was independently inspected on the live public preview.
 
+Folio F adds a sixth original generated atlas art/original-atlas-f.png, sixteen independent alpha WebP crops in art/layers-f and exact source/crop hashes in art/provenance-f.json. Eighteen inline references match these exact bytes. [Folio F design](folio-f/DESIGN.md) describes the precision-fitting compositions. Hosted browser image decode, interaction and direct deployment verification remain pending.
+
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
