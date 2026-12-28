@@ -58,5 +58,5 @@ Folio N introduces ordered alpha compositing, local dictionary segmentation, cat
 Folio O introduces exact convex hull geometry, constrained prop optimization, finite-state mass transitions, legal disc transfer, run-clue row validation, 2×2 matrix product, local action key preview/conflict and two-byte endian order. See [contracts](folio-o/CONTRACTS.md).
 
 
-## Folio P candidate
+## Folio P verified live
 Folio P introduces actual quoted-record parsing, LRU retention, nearest-point metrics, real polynomial roots, binary tree traversal, bounded graph maximum flow, binary16 decoding and directional word matches. See [contracts](folio-p/CONTRACTS.md).
