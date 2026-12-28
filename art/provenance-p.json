@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-p.png",
+  "sha256": "1f7cd55dba373da06ba09e83cceb6ed76470fad59a49afff294ec377f64f371c",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio P. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. Newly authored Folio P source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-p.py",
+  "layers": [
+    {
+      "file": "art/layers-p/delimited-folio-frame.webp",
+      "slug": "delimited-folio",
+      "role": "frame",
+      "sha256": "716fe94144e3995ac3ea0ed59b2715934bd902cb0bd09564bc40461b0c26a4ce",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 428,
+      "height": 273,
+      "atlasBox": [
+        0,
+        0,
+        428,
+        273
+      ]
+    },
+    {
+      "file": "art/layers-p/delimited-folio-mechanism.webp",
+      "slug": "delimited-folio",
+      "role": "mechanism",
+      "sha256": "c3e355daff41a53def6cd9cc6e871d60cf31e0fced1f708f60a33f945a0e785b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 367,
+      "height": 72,
+      "atlasBox": [
+        423,
+        118,
+        790,
+        190
+      ]
+    },
+    {
+      "file": "art/layers-p/recency-rack-frame.webp",
+      "slug": "recency-rack",
+      "role": "frame",
+      "sha256": "edc366e80383558bfac8d7f1e71dbfbd4b0c0734867666b9611bd82526424c3e",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 392,
+      "height": 256,
+      "atlasBox": [
+        796,
+        16,
+        1188,
+        272
+      ]
+    },
+    {
+      "file": "art/layers-p/recency-rack-mechanism.webp",
+      "slug": "recency-rack",
+      "role": "mechanism",
+      "sha256": "a25fcc72987ae14f07a783de2ff28dec113bcfc2057ec0e6239007582b7049b2",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 330,
+      "height": 155,
+      "atlasBox": [
+        1198,
+        69,
+        1528,
+        224
+      ]
+    },
+    {
+      "file": "art/layers-p/nearest-beacon-frame.webp",
+      "slug": "nearest-beacon",
+      "role": "frame",
+      "sha256": "6ebb09300b467c9869f417c432316a8c29d2f78c471856a0a953d518b31486e9",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 287,
+      "height": 256,
+      "atlasBox": [
+        71,
+        279,
+        358,
+        535
+      ]
+    },
+    {
+      "file": "art/layers-p/nearest-beacon-mechanism.webp",
+      "slug": "nearest-beacon",
+      "role": "mechanism",
+      "sha256": "979b3a13ae3bd39a426ae6b9d3ba4f1a1119710a7f31350ab1be23bb4d948696",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 367,
+      "height": 71,
+      "atlasBox": [
+        423,
+        374,
+        790,
+        445
+      ]
+    },
+    {
+      "file": "art/layers-p/quadratic-press-frame.webp",
+      "slug": "quadratic-press",
+      "role": "frame",
+      "sha256": "53387b16af6f1a73ccc004b36679c1b56fe8e6ce1c5987ce5ac91a7c55e3f5a7",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 276,
+      "height": 259,
+      "atlasBox": [
+        855,
+        276,
+        1131,
+        535
+      ]
+    },
+    {
+      "file": "art/layers-p/quadratic-press-mechanism.webp",
+      "slug": "quadratic-press",
+      "role": "mechanism",
+      "sha256": "17553f0960ca30cf7157a6a82d20b01833811fe0fb7be20ebdb2041bb1f8075c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 359,
+      "height": 126,
+      "atlasBox": [
+        1175,
+        346,
+        1534,
+        472
+      ]
+    },
+    {
+      "file": "art/layers-p/traversal-stand-frame.webp",
+      "slug": "traversal-stand",
+      "role": "frame",
+      "sha256": "2feb9f99a3f192e53d31b1d070463c3b3bf764c57c8d4aed13080cb3c374db62",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 438,
+      "height": 239,
+      "atlasBox": [
+        0,
+        536,
+        438,
+        775
+      ]
+    },
+    {
+      "file": "art/layers-p/traversal-stand-mechanism.webp",
+      "slug": "traversal-stand",
+      "role": "mechanism",
+      "sha256": "d22488856fc61317ac2817861374ed615a1f487bf605e2495abc2ec7a9a161e4",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 325,
+      "height": 88,
+      "atlasBox": [
+        433,
+        619,
+        758,
+        707
+      ]
+    },
+    {
+      "file": "art/layers-p/flow-loom-frame.webp",
+      "slug": "flow-loom",
+      "role": "frame",
+      "sha256": "82a3513240da3288efd7a6eb5570b3603e44b5a7ebdae434d293301742677a32",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 453,
+      "height": 235,
+      "atlasBox": [
+        769,
+        536,
+        1222,
+        771
+      ]
+    },
+    {
+      "file": "art/layers-p/flow-loom-mechanism.webp",
+      "slug": "flow-loom",
+      "role": "mechanism",
+      "sha256": "43181e9e24b1959925e2457759fc451c478c60841460842ea633cb0905458ac4",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 142,
+      "height": 181,
+      "atlasBox": [
+        1311,
+        560,
+        1453,
+        741
+      ]
+    },
+    {
+      "file": "art/layers-p/half-float-rail-frame.webp",
+      "slug": "half-float-rail",
+      "role": "frame",
+      "sha256": "64f0bde56d90849475411213e82309594941ada552aa8706a563c8d4581acf9f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 440,
+      "height": 245,
+      "atlasBox": [
+        4,
+        776,
+        444,
+        1021
+      ]
+    },
+    {
+      "file": "art/layers-p/half-float-rail-mechanism.webp",
+      "slug": "half-float-rail",
+      "role": "mechanism",
+      "sha256": "f2a712caefc5557655e570ee972831bb4c9c56a9349566d67c269b914c50a1de",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 333,
+      "height": 78,
+      "atlasBox": [
+        457,
+        864,
+        790,
+        942
+      ]
+    },
+    {
+      "file": "art/layers-p/word-grid-frame.webp",
+      "slug": "word-grid",
+      "role": "frame",
+      "sha256": "d6d50987075ccd2a1ce41332a88bcd03ed1c021705f1db6fd8c1c223300249dc",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 273,
+      "height": 251,
+      "atlasBox": [
+        843,
+        773,
+        1116,
+        1024
+      ]
+    },
+    {
+      "file": "art/layers-p/word-grid-mechanism.webp",
+      "slug": "word-grid",
+      "role": "mechanism",
+      "sha256": "67cd2967e71b033bf7630d4653c73f8a7c887df39387c8ee2211a4fa16238411",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 364,
+      "height": 162,
+      "atlasBox": [
+        1163,
+        825,
+        1527,
+        987
+      ]
+    }
+  ]
+}
