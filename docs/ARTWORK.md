@@ -4,6 +4,6 @@ Built-in image generation produced one original transparent 4×4 sprite atlas, s
 
 Prompt specification: stylized-concept product sprites for artisan marionette workshop; strict 4×4 cells, fully transparent alpha, centered objects and padding; carved pale beech, brass joints, dark thread, worn sage/red enamel, stitched velvet, orthographic slight depth, soft studio light, handmade texture. Rows: torso/arm/leg/crossbar, curtains/tassel/pulley/spool, scene frames/bird/moon/lantern, clamp/counterweight/mask/tray. No letters, logos, brand, watermark or background.
 
-Folio B uses a second independent original transparent sheet (art/original-atlas-b.png), with sixteen additional alpha WebP layers and crop coordinates in art/provenance-b.json. It is separately described in [Folio B artwork](folio-b/ARTWORK.md); its browser gate remains pending.
+Folio B uses a second independent original transparent sheet (art/original-atlas-b.png), with sixteen additional alpha WebP layers and crop coordinates in art/provenance-b.json. It is separately described in [Folio B artwork](folio-b/ARTWORK.md); its hosted browser gate passed responsive image decoding and functional interactions.
 
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
