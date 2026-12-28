@@ -18,9 +18,9 @@ Eight additional components pass a separate static suite: 16 new alpha WebP laye
 
 Eight additional native modules passed syntax, strict source and embedded artwork checks; 16 independently hashed alpha WebPs and 18 matching inline asset references. 48 new native browser scenarios at 930,390,320 CSS pixels with both motion preferences passed in [Pages run 52212931034](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931034), alongside 84 preserved A and B scenarios (132 total). All 23 canonical production URLs were directly verified HTTP 200 with exact generated page bytes; [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931110) passed and all four actual security alert lists were clear.
 
-## Folio D local candidate evidence
+## Folio D hosted and direct verification
 
-Eight additional native standalone modules passed syntax, original art and embedded bytes checks, with 16 independent alpha WebPs and 27 matching inline assets. The 48 new native hosted scenarios plus 132 prior cases make 180 planned actual interactions, retaining 930/390/320 and both motion preferences. New live count awaits hosted and direct verification.
+Eight additional native standalone modules passed syntax, original art and embedded bytes checks, with 16 independent alpha WebPs and 27 matching inline assets. The 48 new native hosted scenarios plus 132 prior cases make 180 planned actual interactions, retaining 930/390/320 and both motion preferences. [Folio D hosted Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52217830307) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52217830301) passed at exact source commit `666254ed359f2fc573b9af0dd2b328d2d9771184`. All 180 native scenarios across the four folios passed, including the new pegboard coordinate-alignment regression. Direct checks returned the exact deployed bytes for all 31 canonical pages, sitemap and robots; the refined pegboard module also matched its SHA-256.
 
 ## What this does not prove
 
