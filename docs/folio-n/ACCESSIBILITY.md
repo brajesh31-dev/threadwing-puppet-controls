@@ -1,0 +1,5 @@
+# Folio N · accessible native state and forms
+
+Decorative frame carries empty alt and visual SVG is aria-hidden; meaningful results are duplicated in visible textual output and labeled native controls. Dynamic dictionary and dot buttons expose aria-pressed. Token Segmentation impossible states set native custom validity anchored to the source input. Scene ranking selects use complete fictional scene names, and Dot Cell status lists each active dot number, identified basic letter, and Unicode pattern. The six-dot educational model is not a general Braille translator or assistive-device certification.
+
+Enabled form entry serializes canonical JSON; host or fieldset disabled omits it, reset restores the documented initial state silently. Native numeric/range/selection keys and touch are retained; reduced motion keeps exact object position while shortening transition. No color-only result, audio, external service or user-data upload. Actual accessibility across all assistive technology requires independent assessment.
