@@ -1,0 +1,1 @@
+Original native code and independently generated transparent alpha artwork for Threadwing Folio K. New original Folio K source. No third-party image, character, music or external data. No code or artwork license grant/public package asserted.
