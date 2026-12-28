@@ -2,7 +2,7 @@
 
 Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; thirty implemented objects carry thirty different local state contracts.
 
-**Roadmap target: 219. Implemented: 30. Verified live before Folio D gate: 22. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented: 30. Verified live: 30. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -48,7 +48,7 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Revision Tile | Record reversible changes to an ornamental surface motif. The actual undo/redo cursor traverses a bounded history; a fresh edit after undo discards the future. | [Demo](controls/revision-tile/demo.html) · [API](controls/revision-tile/README.md) |
 
 
-### Folio D: eight additional local mechanisms (hosted verification pending)
+### Folio D: eight additional verified live mechanisms
 
 | Control | Functional contract | Standalone preview |
 |---|---|---|
@@ -90,7 +90,7 @@ For Folio B, root static verification covers eight distinct additional modules, 
 
 Folio C has eight locally verified original standalone modules, sixteen new original alpha WebP layers, eighteen matching embedded references, independent declarations and 48 successful hosted native scenarios. See [Folio C contracts](docs/folio-c/CONTRACTS.md), [art provenance](art/provenance-c.json), [Folio C testing](docs/folio-c/TESTING.md). The [Folio C Pages and hosted browser gate](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931034) passed at commit `a95e1ea9a2909aa4b07699aaf46870702c7f034e`: 36 first-batch, 48 Folio B and 48 Folio C native scenarios (132 total), gallery filtering/reset, real keyboard/pointer/touch, form, width and motion checks. All 23 canonical production pages were byte-verified, [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931110) passed with zero open alerts across all four security categories, and the new Counterweight Balance rendering was visually inspected. All 121 previous control and artwork blobs remained exact.
 
-Folio D has eight locally verified new standalone native modules, sixteen original alpha image layers, 27 matching embedded references, private component manifests and 48 prepared independent hosted cases. See [Folio D contracts](docs/folio-d/CONTRACTS.md), [art provenance](art/provenance-d.json), [Folio D tests](docs/folio-d/TESTING.md). Newly implemented counts become verified live only after the exact hosted gate.
+Folio D has eight locally verified new standalone native modules, sixteen original alpha image layers, 27 matching embedded references, private component manifests and 48 prepared independent hosted cases. See [Folio D contracts](docs/folio-d/CONTRACTS.md), [art provenance](art/provenance-d.json), [Folio D tests](docs/folio-d/TESTING.md). [Folio D hosted Pages and native browser verification](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52217830307) and [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52217830301) passed at exact source commit `666254ed359f2fc573b9af0dd2b328d2d9771184`. All 180 native scenarios across the four folios passed, including the new pegboard coordinate-alignment regression. Direct checks returned the exact deployed bytes for all 31 canonical pages, sitemap and robots; the refined pegboard module also matched its SHA-256.
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
