@@ -2,7 +2,7 @@
 
 Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; twenty-two implemented objects carry twenty-two different local state contracts.
 
-**Roadmap target: 219. Implemented: 22. Verified live before Folio C gate: 14. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented and verified live: 22. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -34,7 +34,7 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Script Scroll | Edit a bounded fictional cue note. A parchment card physically unrolls as the actual local text grows; text length, preview and value remain native. | [Demo](controls/script-scroll/demo.html) · [API](controls/script-scroll/README.md) |
 
 
-### Folio C: eight further original mechanisms (hosted verification pending)
+### Folio C: eight further verified live original mechanisms
 
 | Control | Functional contract | Standalone preview |
 |---|---|---|
@@ -74,7 +74,7 @@ Static source checks passed: six standalone module syntax checks, exact embedded
 
 For Folio B, root static verification covers eight distinct additional modules, 16 new original alpha WebP layers and 24 exact embedded references. [Folio B hosted verification and deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245694) succeeded at commit `71828983d4ea2370785121005155b304514ecf6b`: 36 preserved first-batch and 48 Folio B native scenarios (84 total), actual gallery filter/reset, native controls, image decode, reduced motion and narrow widths. A terminal-addition Cue Ribbon focus defect was corrected using exact dataset comparison and a focused regression assertion; the fresh browser run passed. All 15 canonical production URLs returned HTTP 200. [Exact CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245731) passed, with zero open findings across all four security categories. The original six control and artwork files remain byte-for-byte unchanged. See [Folio B contracts](docs/folio-b/CONTRACTS.md), [art provenance](art/provenance-b.json), [Folio B testing](docs/folio-b/TESTING.md).
 
-Folio C has eight locally verified original standalone modules, sixteen new original alpha WebP layers, eighteen matching embedded references, independent declarations and 48 prepared hosted native scenarios. See [Folio C contracts](docs/folio-c/CONTRACTS.md), [art provenance](art/provenance-c.json), [Folio C testing](docs/folio-c/TESTING.md). Newly implemented counts become verified live only after the exact hosted gate.
+Folio C has eight locally verified original standalone modules, sixteen new original alpha WebP layers, eighteen matching embedded references, independent declarations and 48 successful hosted native scenarios. See [Folio C contracts](docs/folio-c/CONTRACTS.md), [art provenance](art/provenance-c.json), [Folio C testing](docs/folio-c/TESTING.md). The [Folio C Pages and hosted browser gate](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931034) passed at commit `a95e1ea9a2909aa4b07699aaf46870702c7f034e`: 36 first-batch, 48 Folio B and 48 Folio C native scenarios (132 total), gallery filtering/reset, real keyboard/pointer/touch, form, width and motion checks. All 23 canonical production pages were byte-verified, [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931110) passed with zero open alerts across all four security categories, and the new Counterweight Balance rendering was visually inspected. All 121 previous control and artwork blobs remained exact.
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
