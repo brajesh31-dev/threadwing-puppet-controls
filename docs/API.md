@@ -38,5 +38,5 @@ Eight new form-associated custom elements cover stable priority, lossless run en
 Folio J introduces graph connectivity, minimum exact token change, recurring offsets, factorial permutation rank, domino tiling, finite-state recognition, first-fit packing and ideal gear phase. Each host uses JSON value, native forms and cloned bubbling event snapshots. See [contracts](folio-j/CONTRACTS.md).
 
 
-## Folio K candidate
+## Folio K verified live
 Folio K introduces nested-symbol validation, triangle construction, flood fill, maximum bipartite pairing, prefix-sum range query, modular congruence, lower-bound search and weighted stencil. Each host provides native JSON form value and cloned bubbling state events. See [contracts](folio-k/CONTRACTS.md).
