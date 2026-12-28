@@ -26,3 +26,6 @@ Matrix Slate, Union Spool, Index Drawer, Page Slicer, Radix Press, Draft Seal, C
 - Scene Note Divider — a genuine adjustable two-pane ratio within local bounds.
 
 Each needs standalone module, original art provenance, functional keyboard/touch/cancellation/lifecycle and actual browser verification before count expansion. No repeated skin padding or real machinery, weapon guidance, external interactions, uploads, financial activity or audio.
+
+## Folio I candidate
+Current candidate 70 implemented, 62 previously verified live, fixed 219 target. Eight reconstructed controls are not counted as live until actual hosted native/Pages and visual gates.
