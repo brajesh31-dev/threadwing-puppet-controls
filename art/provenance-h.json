@@ -1,0 +1,315 @@
+{
+  "original": "art/original-atlas-h.png",
+  "sha256": "a49e54482d28264d98a17acadc9dda1d382e7d7320d0ecf57318698e3bafe651",
+  "size": [
+    1448,
+    1086
+  ],
+  "method": "Original built-in generated atlas; exact cropping and alpha WebP conversion; no reused assets. Original alpha retained.",
+  "layers": [
+    {
+      "name": "slate",
+      "region": [
+        10,
+        0,
+        347,
+        270
+      ],
+      "dimensions": [
+        306,
+        243
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/slate.webp",
+      "sha256": "2d97072d717baa49d930a27fc167607e6ff5319e17fa89e400854827178d687d"
+    },
+    {
+      "name": "hinge",
+      "region": [
+        405,
+        20,
+        675,
+        257
+      ],
+      "dimensions": [
+        237,
+        209
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/hinge.webp",
+      "sha256": "35c2e440128f7d5fdc52a2ae52817c647f358ffb1883896c6efbeb6c580983d9"
+    },
+    {
+      "name": "rack",
+      "region": [
+        719,
+        36,
+        1086,
+        250
+      ],
+      "dimensions": [
+        338,
+        177
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/rack.webp",
+      "sha256": "facb1d5ba4e9959312168e7deff0348a22eb00c519279e5d8924e4c57e43d753"
+    },
+    {
+      "name": "strip",
+      "region": [
+        1091,
+        69,
+        1448,
+        222
+      ],
+      "dimensions": [
+        334,
+        116
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/strip.webp",
+      "sha256": "9083c512ff260ad14d5785375df298107bd0229889880403d0aefb84dd9339f6"
+    },
+    {
+      "name": "cabinet",
+      "region": [
+        55,
+        274,
+        306,
+        546
+      ],
+      "dimensions": [
+        219,
+        256
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/cabinet.webp",
+      "sha256": "e614b0e43a298e31204e08f4b7aa69129c886994e551575ca5037d6c2d0e0d87"
+    },
+    {
+      "name": "card",
+      "region": [
+        381,
+        318,
+        703,
+        532
+      ],
+      "dimensions": [
+        291,
+        186
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/card.webp",
+      "sha256": "9e9f08664edde6a823df65db05e4e847b866e615861df8d6e60587f97ffda779"
+    },
+    {
+      "name": "booklet",
+      "region": [
+        728,
+        296,
+        1087,
+        544
+      ],
+      "dimensions": [
+        328,
+        215
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/booklet.webp",
+      "sha256": "44e97d204d625d286d02f3e91b7386b50727574a90a6edc2adac8a21b2a0c1bf"
+    },
+    {
+      "name": "pointer",
+      "region": [
+        1212,
+        274,
+        1337,
+        546
+      ],
+      "dimensions": [
+        94,
+        251
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/pointer.webp",
+      "sha256": "66de310fc3e781ca7a2af0f6414be29238d22cee9e0308b98a5670d429968edd"
+    },
+    {
+      "name": "press",
+      "region": [
+        33,
+        545,
+        320,
+        825
+      ],
+      "dimensions": [
+        263,
+        248
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/press.webp",
+      "sha256": "92238019ccfb4fe403bd2da2acfed052031f91075be63e2343c28153eeaa5c0c"
+    },
+    {
+      "name": "receipt",
+      "region": [
+        381,
+        585,
+        707,
+        788
+      ],
+      "dimensions": [
+        298,
+        182
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/receipt.webp",
+      "sha256": "0a0b06876d5960880b7c29bdb027b97e6ea69bc979769326c7491862008f02ba"
+    },
+    {
+      "name": "seal",
+      "region": [
+        796,
+        545,
+        1025,
+        810
+      ],
+      "dimensions": [
+        201,
+        245
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/seal.webp",
+      "sha256": "c331bf4f9da3b28575af6aaddeb44e174e94281e1d236a93ed12454ed6b36123"
+    },
+    {
+      "name": "ticket",
+      "region": [
+        1102,
+        602,
+        1436,
+        777
+      ],
+      "dimensions": [
+        305,
+        147
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/ticket.webp",
+      "sha256": "ff2262660828aa051bdc803889e123e8f4fbc43445f8e31fc0c23b9ffab3945b"
+    },
+    {
+      "name": "plotboard",
+      "region": [
+        37,
+        820,
+        321,
+        1086
+      ],
+      "dimensions": [
+        257,
+        251
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/plotboard.webp",
+      "sha256": "7bef4068dc8b0f8a3edafdc20ae852823e7b80b7c23a72d45b6151f63f8ff5d7"
+    },
+    {
+      "name": "bead",
+      "region": [
+        433,
+        895,
+        645,
+        1008
+      ],
+      "dimensions": [
+        192,
+        87
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/bead.webp",
+      "sha256": "5708c70d6e0a09c2ec4a426b2d8a698d49510c7d133e7837aab4fe6c5047b3dc"
+    },
+    {
+      "name": "calendar",
+      "region": [
+        720,
+        819,
+        1088,
+        1086
+      ],
+      "dimensions": [
+        341,
+        244
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/calendar.webp",
+      "sha256": "65e6683068ebafd2d9b79327b884eed49ac864aa9f7e8695b60be0475061b3c7"
+    },
+    {
+      "name": "pin",
+      "region": [
+        1190,
+        864,
+        1338,
+        1039
+      ],
+      "dimensions": [
+        122,
+        150
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "file": "art/layers-h/pin.webp",
+      "sha256": "0cb09aaeaa892a21551d1f34701de8ddd0d6af2ac9f57f13be52d5e4ecd92052"
+    }
+  ]
+}
