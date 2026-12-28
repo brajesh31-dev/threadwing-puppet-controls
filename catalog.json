@@ -1,14 +1,14 @@
 {
   "target": 219,
-  "implemented": 62,
+  "implemented": 70,
   "live": 62,
   "components": [
     {
       "slug": "puppet-salute",
       "title": "Puppet Salute",
       "tag": "tw-puppet-salute",
-      "serial": "NO.01 \u2022 ARM JOINT",
-      "description": "Lift the puppet\u2019s articulated arm using a real boolean switch, with connected thread movement and separate, reflected form state.",
+      "serial": "NO.01 • ARM JOINT",
+      "description": "Lift the puppet’s articulated arm using a real boolean switch, with connected thread movement and separate, reflected form state.",
       "assets": [
         "torso",
         "arm",
@@ -22,7 +22,7 @@
       "slug": "thread-tension",
       "title": "Thread Tension",
       "tag": "tw-thread-tension",
-      "serial": "NO.02 \u2022 PULLEY",
+      "serial": "NO.02 • PULLEY",
       "description": "A native percentage range that winds the rope onto a brass wheel and lifts a carved counterweight. Actual optical stage height follows the chosen value.",
       "assets": [
         "pulley",
@@ -30,13 +30,13 @@
         "weight"
       ],
       "example": "<tw-thread-tension name=\"tension\" value=\"35\"></tw-thread-tension>",
-      "contract": "Integer 0\u2013100 value; native range has input and change. threadwing-input tracks intermediate value; threadwing-change on committed native change. Programmatic writes silent. Form value numeric string. Invalid value normalizes to 35; no physical units."
+      "contract": "Integer 0–100 value; native range has input and change. threadwing-input tracks intermediate value; threadwing-change on committed native change. Programmatic writes silent. Form value numeric string. Invalid value normalizes to 35; no physical units."
     },
     {
       "slug": "scene-cradle",
       "title": "Scene Cradle",
       "tag": "tw-scene-cradle",
-      "serial": "NO.03 \u2022 SCENE RACK",
+      "serial": "NO.03 • SCENE RACK",
       "description": "Choose one of three decorative scenes. The scenery carriage moves the chosen physical prop to center while a velvet reveal moves with it.",
       "assets": [
         "curtain",
@@ -51,7 +51,7 @@
       "slug": "cue-clamp",
       "title": "Cue Clamp",
       "tag": "tw-cue-clamp",
-      "serial": "NO.04 \u2022 STAGE CUE",
+      "serial": "NO.04 • STAGE CUE",
       "description": "Hold the carved clamp for a deliberate cue. The cord tightens and the clamp closes as progress increases; releasing before completion cancels safely. A confirmed state is reversible.",
       "assets": [
         "clamp",
@@ -65,7 +65,7 @@
       "slug": "prop-rail",
       "title": "Prop Rail",
       "tag": "tw-prop-rail",
-      "serial": "NO.05 \u2022 PEG BOARD",
+      "serial": "NO.05 • PEG BOARD",
       "description": "Order theatrical props on a carved rail. Each piece moves to its real position; adjacent action buttons update a serializable order, preserving focus.",
       "assets": [
         "tray",
@@ -81,7 +81,7 @@
       "slug": "curtain-wind-timer",
       "title": "Curtain Wind Timer",
       "tag": "tw-curtain-wind-timer",
-      "serial": "NO.06 \u2022 WINDING TIMER",
+      "serial": "NO.06 • WINDING TIMER",
       "description": "A local timed cue where the velvet curtains gradually close as elapsed time changes and the brass winding spool follows it. Start, pause, resume and reset without sound.",
       "assets": [
         "curtain",
@@ -90,39 +90,39 @@
         "crossbar"
       ],
       "example": "<tw-curtain-wind-timer name=\"timer\" duration=\"15\"></tw-curtain-wind-timer>",
-      "contract": "Integer duration 5\u201360 sec, elapsed readonly ms, running readonly, start/pause/reset explicit methods emit action events. Completion emits finish once; disconnect/disable silently freeze; no autoplay/sound. Form value elapsed whole seconds."
+      "contract": "Integer duration 5–60 sec, elapsed readonly ms, running readonly, start/pause/reset explicit methods emit action events. Completion emits finish once; disconnect/disable silently freeze; no autoplay/sound. Form value elapsed whole seconds."
     },
     {
       "slug": "bobbin-stepper",
       "tag": "tw-bobbin-stepper",
       "title": "Bobbin Stepper",
-      "serial": "NO.07 \u2022 SPOOL RACK",
+      "serial": "NO.07 • SPOOL RACK",
       "description": "Step a bounded count of decorative coils; a real stack grows around a carved bobbin, with separate increment and decrement controls.",
       "example": "<tw-bobbin-stepper name=\"bobbin\" value=\"3\"></tw-bobbin-stepper>",
       "assets": [
         "bobbin",
         "coil"
       ],
-      "contract": "Integer value 0\u201312 (round/clamp; invalid defaults to 3), disabled, threadwing-change {value,previous,action: wind|remove|reset}. Programmatic/initial writes silent; user step updates count and rendered ring nodes, Reset zero, form reset first connected initial. Buttons native keyboard/touch; disabled boundaries. Actual output is local count, not physical machinery."
+      "contract": "Integer value 0–12 (round/clamp; invalid defaults to 3), disabled, threadwing-change {value,previous,action: wind|remove|reset}. Programmatic/initial writes silent; user step updates count and rendered ring nodes, Reset zero, form reset first connected initial. Buttons native keyboard/touch; disabled boundaries. Actual output is local count, not physical machinery."
     },
     {
       "slug": "joint-window",
       "tag": "tw-joint-window",
       "title": "Joint Window",
-      "serial": "NO.08 \u2022 DUAL LIMIT TRACK",
+      "serial": "NO.08 • DUAL LIMIT TRACK",
       "description": "Select a noncrossing interval by moving two brass stop markers. Both actual values govern the open length between independent stage joints.",
       "example": "<tw-joint-window name=\"window\" low=\"20\" high=\"80\"></tw-joint-window>",
       "assets": [
         "track",
         "stop"
       ],
-      "contract": "Value pair [low,high] normalized 0\u2013100 sorted, fresh array; low/high setters clamp to peer. Native range input updates each endpoint, threadwing-input for intermediate, threadwing-change on commit with {value,previous,endpoint,span}. Programmatic writes silent; form JSON pair; reset initial. No real positioning/navigation."
+      "contract": "Value pair [low,high] normalized 0–100 sorted, fresh array; low/high setters clamp to peer. Native range input updates each endpoint, threadwing-input for intermediate, threadwing-change on commit with {value,previous,endpoint,span}. Programmatic writes silent; form JSON pair; reset initial. No real positioning/navigation."
     },
     {
       "slug": "pose-rack",
       "tag": "tw-pose-rack",
       "title": "Pose Rack",
-      "serial": "NO.09 \u2022 REHEARSAL PEGS",
+      "serial": "NO.09 • REHEARSAL PEGS",
       "description": "Choose up to two decorative puppet poses; each checked puppet physically rises in its own rack, unavailable options stay out of the actual multi-selection.",
       "example": "<tw-pose-rack name=\"poses\" value=\"bow\"></tw-pose-rack>",
       "assets": [
@@ -137,7 +137,7 @@
       "slug": "stage-hatch",
       "tag": "tw-stage-hatch",
       "title": "Stage Hatch",
-      "serial": "NO.10 \u2022 INSPECTION DOOR",
+      "serial": "NO.10 • INSPECTION DOOR",
       "description": "Open the carved inspection hatch to reveal actual host-owned content. The hatch moves independently and controls an accessible slotted disclosure panel.",
       "example": "<tw-stage-hatch><p>Local fictional scene note.</p><button type=\"button\">Inspect paper label</button></tw-stage-hatch>",
       "assets": [
@@ -150,7 +150,7 @@
       "slug": "cue-ribbon",
       "tag": "tw-cue-ribbon",
       "title": "Cue Ribbon",
-      "serial": "NO.11 \u2022 CUE STRIP",
+      "serial": "NO.11 • CUE STRIP",
       "description": "Build a short unique fictional cue sequence. Actual ribbon cards drop onto brass pegs as list entries are added; remove or undo individual edits.",
       "example": "<tw-cue-ribbon name=\"ribbon\" value=\"reveal\"></tw-cue-ribbon>",
       "assets": [
@@ -164,7 +164,7 @@
       "slug": "mask-archive",
       "tag": "tw-mask-archive",
       "title": "Mask Archive",
-      "serial": "NO.12 \u2022 PAINTED CABINET",
+      "serial": "NO.12 • PAINTED CABINET",
       "description": "Find hand-painted masks by the actual query and color family. Only matching props remain on the cabinet shelf; select one real identity.",
       "example": "<tw-mask-archive name=\"mask\"></tw-mask-archive>",
       "assets": [
@@ -179,46 +179,46 @@
       "slug": "cord-ledger",
       "tag": "tw-cord-ledger",
       "title": "Cord Ledger",
-      "serial": "NO.13 \u2022 TWIN DRAWERS",
+      "serial": "NO.13 • TWIN DRAWERS",
       "description": "Allocate a conserved pool of decorative thread loops between two drawers. A transfer moves one real item; total stays fixed, both counts remain visible.",
       "example": "<tw-cord-ledger name=\"cords\" value=\"6\" total=\"12\"></tw-cord-ledger>",
       "assets": [
         "drawer",
         "coil"
       ],
-      "contract": "Integer total 1\u201324, value left 0\u2013total (right derived); accepted transfer updates conserved state, action left/right/reset and previous left. Form JSON left/right/total; programmatic silent, reset equal floor; form reset exact first-connected. At most24 original coil images across drawer pairs. No real currency or resource transaction."
+      "contract": "Integer total 1–24, value left 0–total (right derived); accepted transfer updates conserved state, action left/right/reset and previous left. Form JSON left/right/total; programmatic silent, reset equal floor; form reset exact first-connected. At most24 original coil images across drawer pairs. No real currency or resource transaction."
     },
     {
       "slug": "script-scroll",
       "tag": "tw-script-scroll",
       "title": "Script Scroll",
-      "serial": "NO.14 \u2022 REHEARSAL TEXT",
+      "serial": "NO.14 • REHEARSAL TEXT",
       "description": "Edit a bounded fictional cue note. A parchment card physically unrolls as the actual local text grows; text length, preview and value remain native.",
       "example": "<tw-script-scroll name=\"script\" value=\"Quiet rehearsal\" limit=\"120\"></tw-script-scroll>",
       "assets": [
         "scroll",
         "pin"
       ],
-      "contract": "Bounded string value and limit integer 1\u2013200. Raw host input limited to 2048 UTF-16 units before segmentation; Intl.Segmenter grapheme fallback Array.from code points, not guaranteed graphemes. Native textarea input emits threadwing-input; commit or Clear emits threadwing-change {value,previous,count,limit}. Programmatic writes silent, form value local text; no files/network messages. Reset initial normalized value."
+      "contract": "Bounded string value and limit integer 1–200. Raw host input limited to 2048 UTF-16 units before segmentation; Intl.Segmenter grapheme fallback Array.from code points, not guaranteed graphemes. Native textarea input emits threadwing-input; commit or Clear emits threadwing-change {value,previous,count,limit}. Programmatic writes silent, form value local text; no files/network messages. Reset initial normalized value."
     },
     {
       "slug": "cue-timeline",
       "tag": "tw-cue-timeline",
       "title": "Cue Timeline",
-      "serial": "NO.15 \u2022 CUE RAIL",
+      "serial": "NO.15 • CUE RAIL",
       "description": "Scrub through five actual rehearsal checkpoints. The independent brass carriage travels along the marked theatre rail and the active cue label updates.",
       "example": "<tw-cue-timeline name=\"choice\"></tw-cue-timeline>",
       "assets": [
         "timeline",
         "carriage"
       ],
-      "contract": "Integer 0\u20134, clamps and rounds, invalid defaults 0. Native range input and previous/next buttons emit real checkpoint changes with action scrub/previous/next. Selection only, not playback; disabled boundaries, form value decimal string, first-connection reset."
+      "contract": "Integer 0–4, clamps and rounds, invalid defaults 0. Native range input and previous/next buttons emit real checkpoint changes with action scrub/previous/next. Selection only, not playback; disabled boundaries, form value decimal string, first-connection reset."
     },
     {
       "slug": "prop-cabinet",
       "tag": "tw-prop-cabinet",
       "title": "Prop Cabinet",
-      "serial": "NO.16 \u2022 DRAWER TABS",
+      "serial": "NO.16 • DRAWER TABS",
       "description": "Choose one of three actual host content chambers; the selected physical drawer moves out and the matching slotted panel becomes visible.",
       "example": "<tw-prop-cabinet name=\"choice\"><p slot=\"tools\">Local peg notes.</p><p slot=\"cloth\">Local cloth notes.</p><p slot=\"papers\">Local paper notes.</p></tw-prop-cabinet>",
       "assets": [
@@ -231,46 +231,46 @@
       "slug": "proof-checklist",
       "tag": "tw-proof-checklist",
       "title": "Proof Checklist",
-      "serial": "NO.17 \u2022 PUNCH PRESS",
+      "serial": "NO.17 • PUNCH PRESS",
       "description": "A three-stage dependency checklist. Completing earlier proofs unlocks later stages; undoing a prerequisite clears downstream checks. Paper holes and press handle follow actual progress.",
       "example": "<tw-proof-checklist name=\"choice\"></tw-proof-checklist>",
       "assets": [
         "press",
         "sheet"
       ],
-      "contract": "Integer prefix length 0\u20133, each stage checkbox genuinely dependent. Unchecking stage n clears n and all successors. Event complete/reopen, decimal form value, silent programmatic clamp. No external approval or actual certification."
+      "contract": "Integer prefix length 0–3, each stage checkbox genuinely dependent. Unchecking stage n clears n and all successors. Event complete/reopen, decimal form value, silent programmatic clamp. No external approval or actual certification."
     },
     {
       "slug": "counterweight-balance",
       "tag": "tw-counterweight-balance",
       "title": "Counterweight Balance",
-      "serial": "NO.18 \u2022 MASS BENCH",
+      "serial": "NO.18 • MASS BENCH",
       "description": "Configure independent decorative weights on two arms. The beam tilts by the signed moment difference; unlike cord transfer, no conserved total constrains the two independent inputs.",
       "example": "<tw-counterweight-balance name=\"choice\"></tw-counterweight-balance>",
       "assets": [
         "beam",
         "weight"
       ],
-      "contract": "Independent integer tuple [left,right] each0\u20136. Toy moment difference 2\u00d7left\u22123\u00d7right; visual signed rotation capped16 degrees. Match sets equal units, not equal moments. Native number change commits; programmatic silent, JSON form tuple. Not physical engineering."
+      "contract": "Independent integer tuple [left,right] each0–6. Toy moment difference 2×left−3×right; visual signed rotation capped16 degrees. Match sets equal units, not equal moments. Native number change commits; programmatic silent, JSON form tuple. Not physical engineering."
     },
     {
       "slug": "folio-index",
       "tag": "tw-folio-index",
       "title": "Folio Index",
-      "serial": "NO.19 \u2022 FOLDING INDEX",
+      "serial": "NO.19 • FOLDING INDEX",
       "description": "Navigate an actual local seven-page booklet. The fold changes angle while the visible page and current page links change; direct selection and jumps share the current page.",
       "example": "<tw-folio-index name=\"choice\"></tw-folio-index>",
       "assets": [
         "booklet",
         "pointer"
       ],
-      "contract": "Integer page index1\u20137 with true fixed local content, current page indicator, direct numbered buttons and bounded navigation. Form decimal string, no fetching or printing. Distinct from cue timeline: page content itself switches, direct page address and first/last."
+      "contract": "Integer page index1–7 with true fixed local content, current page indicator, direct numbered buttons and bounded navigation. Form decimal string, no fetching or printing. Distinct from cue timeline: page content itself switches, direct page address and first/last."
     },
     {
       "slug": "enamel-palette",
       "tag": "tw-enamel-palette",
       "title": "Enamel Palette",
-      "serial": "NO.20 \u2022 COLOR SELECTOR",
+      "serial": "NO.20 • COLOR SELECTOR",
       "description": "Rotate a physically rendered enamel color wheel by choosing a native radio swatch. A real selected hexadecimal color applies to host-owned CSS-variable preview.",
       "example": "<tw-enamel-palette name=\"choice\"></tw-enamel-palette>",
       "assets": [
@@ -282,20 +282,20 @@
       "slug": "cloth-comparator",
       "tag": "tw-cloth-comparator",
       "title": "Cloth Comparator",
-      "serial": "NO.21 \u2022 SAMPLE WIPE",
+      "serial": "NO.21 • SAMPLE WIPE",
       "description": "Compare two original painted cloth samples by physically sliding a reveal boundary. The selected proportion is real and can be adjusted by native slider or direct endpoints.",
       "example": "<tw-cloth-comparator name=\"choice\"></tw-cloth-comparator>",
       "assets": [
         "red-cloth",
         "sage-cloth"
       ],
-      "contract": "Integer reveal 0\u2013100, native slider input and endpoint buttons, visual clipping and divider are based on actual value. Events per distinct input, decimal form. Decorative comparison only, no image editing."
+      "contract": "Integer reveal 0–100, native slider input and endpoint buttons, visual clipping and divider are based on actual value. Events per distinct input, decimal form. Decorative comparison only, no image editing."
     },
     {
       "slug": "revision-tile",
       "tag": "tw-revision-tile",
       "title": "Revision Tile",
-      "serial": "NO.22 \u2022 REVISION PRESS",
+      "serial": "NO.22 • REVISION PRESS",
       "description": "Record reversible changes to an ornamental surface motif. The actual undo/redo cursor traverses a bounded history; a fresh edit after undo discards the future.",
       "example": "<tw-revision-tile name=\"choice\"></tw-revision-tile>",
       "assets": [
@@ -308,20 +308,20 @@
       "slug": "pegboard-layout",
       "tag": "tw-pegboard-layout",
       "title": "Pegboard Layout",
-      "serial": "NO.23 \u2022 POSITION BOARD",
-      "description": "Fill or clear real cells in a tiny 3\u00d73 workshop board. Each carved peg seats in its actual coordinate; the grid enforces a four-peg capacity.",
+      "serial": "NO.23 • POSITION BOARD",
+      "description": "Fill or clear real cells in a tiny 3×3 workshop board. Each carved peg seats in its actual coordinate; the grid enforces a four-peg capacity.",
       "example": "<tw-pegboard-layout name=\"choice\"></tw-pegboard-layout>",
       "assets": [
         "pegboard",
         "peg"
       ],
-      "contract": "Sorted unique coordinate set A1\u2013C3, maximum four; invalid keys ignored. Native checkboxes enforce capacity; diagonal assigns exact pattern, clear empties. JSON form list, no actual occupancy/reservation."
+      "contract": "Sorted unique coordinate set A1–C3, maximum four; invalid keys ignored. Native checkboxes enforce capacity; diagonal assigns exact pattern, clear empties. JSON form list, no actual occupancy/reservation."
     },
     {
       "slug": "shortcut-key",
       "tag": "tw-shortcut-key",
       "title": "Shortcut Key",
-      "serial": "NO.24 \u2022 KEYCAP CAPTURE",
+      "serial": "NO.24 • KEYCAP CAPTURE",
       "description": "Capture a single local synthetic keyboard shortcut. Ivory keycaps physically settle into the typewriter display as the actual modifier and key are recorded.",
       "example": "<tw-shortcut-key name=\"choice\"></tw-shortcut-key>",
       "assets": [
@@ -334,20 +334,20 @@
       "slug": "unit-gauge",
       "tag": "tw-unit-gauge",
       "title": "Unit Gauge",
-      "serial": "NO.25 \u2022 DECIMAL PROOF",
+      "serial": "NO.25 • DECIMAL PROOF",
       "description": "Enter a precise local model length in two units. The same canonical millimetre value is retained when units switch; the brass needle shows that actual value.",
       "example": "<tw-unit-gauge name=\"choice\"></tw-unit-gauge>",
       "assets": [
         "gauge",
         "needle"
       ],
-      "contract": "Canonical mm decimal in 0\u2013100 quantized to 0.1 mm; unit is display mm/cm. Native number input gives displayed amount with factor 10 in cm. Unit switch keeps canonical length exact; JSON form pair. Toy geometry only."
+      "contract": "Canonical mm decimal in 0–100 quantized to 0.1 mm; unit is display mm/cm. Native number input gives displayed amount with factor 10 in cm. Unit switch keeps canonical length exact; JSON form pair. Toy geometry only."
     },
     {
       "slug": "label-proof",
       "tag": "tw-label-proof",
       "title": "Label Proof",
-      "serial": "NO.26 \u2022 LOCAL LABEL PRESS",
+      "serial": "NO.26 • LOCAL LABEL PRESS",
       "description": "Validate a short synthetic label code. The paper tag receives an ink mark only when the current value conforms to the exact local format; invalid values fail native form constraint validation.",
       "example": "<tw-label-proof name=\"choice\"></tw-label-proof>",
       "assets": [
@@ -360,20 +360,20 @@
       "slug": "workshop-sort",
       "tag": "tw-workshop-sort",
       "title": "Workshop Sort",
-      "serial": "NO.27 \u2022 NESTED SORT BOX",
+      "serial": "NO.27 • NESTED SORT BOX",
       "description": "Choose a genuine two-level catalog branch. Changing the destination compartment resets its dependent prop choice to the first valid entry; the separate carved token seats in the matching box.",
       "example": "<tw-workshop-sort name=\"choice\"></tw-workshop-sort>",
       "assets": [
         "sortbox",
         "token"
       ],
-      "contract": "Whitelist pairs wood\u2192peg/spindle, cloth\u2192ribbon/drape, paper\u2192tag/folio. Group change resets to first item; item change restricted to group. Invalid pair normalizes. JSON form object; no stock or purchase."
+      "contract": "Whitelist pairs wood→peg/spindle, cloth→ribbon/drape, paper→tag/folio. Group change resets to first item; item change restricted to group. Invalid pair normalizes. JSON form object; no stock or purchase."
     },
     {
       "slug": "hanging-priority",
       "tag": "tw-hanging-priority",
       "title": "Hanging Priority",
-      "serial": "NO.28 \u2022 MOVABLE LABEL RACK",
+      "serial": "NO.28 • MOVABLE LABEL RACK",
       "description": "Order four fixed rehearsal labels by actual priority. Moving an item up or down swaps it with its adjacent neighbor; every tag physically changes position in the hanging rack.",
       "example": "<tw-hanging-priority name=\"choice\"></tw-hanging-priority>",
       "assets": [
@@ -386,7 +386,7 @@
       "slug": "branch-gate",
       "tag": "tw-branch-gate",
       "title": "Branch Gate",
-      "serial": "NO.29 \u2022 REHEARSAL ROUTING",
+      "serial": "NO.29 • REHEARSAL ROUTING",
       "description": "Follow a guarded three-stage local rehearsal sequence. Choose a scenery branch, explicitly acknowledge the review, then finish; backtracking resets the review guard and never accepts a skipped phase.",
       "example": "<tw-branch-gate name=\"choice\"></tw-branch-gate>",
       "assets": [
@@ -399,20 +399,20 @@
       "slug": "craft-rubric",
       "tag": "tw-craft-rubric",
       "title": "Craft Rubric",
-      "serial": "NO.30 \u2022 STAR PROOF",
+      "serial": "NO.30 • STAR PROOF",
       "description": "Score three independent fictional design criteria from zero to three. Each earned carved star physically appears and the normalized aggregate of all criteria is shown.",
       "example": "<tw-craft-rubric name=\"choice\"></tw-craft-rubric>",
       "assets": [
         "star",
         "base"
       ],
-      "contract": "Three independent integer ratings 0\u20133; total is real sum 0\u20139, visual stars and integer percentage derived. Native radio group selection and JSON form tuple. No actual personnel, product or performance rating."
+      "contract": "Three independent integer ratings 0–3; total is real sum 0–9, visual stars and integer percentage derived. Native radio group selection and JSON form tuple. No actual personnel, product or performance rating."
     },
     {
       "slug": "calendar-leaf",
       "title": "Calendar Leaf",
       "tag": "tw-calendar-leaf",
-      "serial": "NO.31 \u2022 DATE EASEL",
+      "serial": "NO.31 • DATE EASEL",
       "description": "Select an actual local Gregorian date from a fictional rehearsal calendar. The selected calendar cell is illuminated by the moving brass marker and the calendar changes across month boundaries.",
       "assets": [
         "calendar",
@@ -425,7 +425,7 @@
       "slug": "call-clock",
       "title": "Call Clock",
       "tag": "tw-call-clock",
-      "serial": "NO.32 \u2022 LOCAL TIME DIAL",
+      "serial": "NO.32 • LOCAL TIME DIAL",
       "description": "Set a local time-of-day label (not a timer). Two brass hands point at actual hour and minute values and carry correctly through a day boundary.",
       "assets": [
         "clock",
@@ -438,20 +438,20 @@
       "slug": "stage-coordinate",
       "title": "Stage Coordinate",
       "tag": "tw-stage-coordinate",
-      "serial": "NO.33 \u2022 BLOCKING BOARD",
+      "serial": "NO.33 • BLOCKING BOARD",
       "description": "Set a genuine two-dimensional point on a local theatrical blocking board. Drag the wooden puppet marker or independently set labeled native sliders; both coordinates control its physical position.",
       "assets": [
         "board",
         "puppet"
       ],
       "example": "<tw-stage-coordinate name=\"choice\"></tw-stage-coordinate>",
-      "contract": "Independent integer x/y0\u2013100, actual pointer-captured movement within local board, native slider alternatives, center action, JSON form tuple. Pointer cancellation stops updates without rolling back committed point. No real location or targeting."
+      "contract": "Independent integer x/y0–100, actual pointer-captured movement within local board, native slider alternatives, center action, JSON form tuple. Pointer cancellation stops updates without rolling back committed point. No real location or targeting."
     },
     {
       "slug": "bundle-check",
       "title": "Bundle Check",
       "tag": "tw-bundle-check",
-      "serial": "NO.34 \u2022 TRI-STATE DRAWERS",
+      "serial": "NO.34 • TRI-STATE DRAWERS",
       "description": "Select single materials or whole independent bundles. Parent checkboxes show a genuine mixed selection state while drawer latches reflect none, partial or full completion.",
       "assets": [
         "drawers",
@@ -464,33 +464,33 @@
       "slug": "pigment-blend",
       "title": "Pigment Blend",
       "tag": "tw-pigment-blend",
-      "serial": "NO.35 \u2022 PAINT BENCH",
+      "serial": "NO.35 • PAINT BENCH",
       "description": "Combine two independent fictional pigment amounts with a fixed cream base. The actual computed RGB color fills a stage swatch while both original pigment jars respond to their respective amounts.",
       "assets": [
         "redjar",
         "bluejar"
       ],
       "example": "<tw-pigment-blend name=\"choice\"></tw-pigment-blend>",
-      "contract": "Two independent integer pigment amounts0\u201310 with fixed cream base2. RGB channel arithmetic (cream [239,224,189], red [158,67,47], blue [43,82,120]); readonly computed hex. Model interpolation only, not chemistry. JSON form amounts."
+      "contract": "Two independent integer pigment amounts0–10 with fixed cream base2. RGB channel arithmetic (cream [239,224,189], red [158,67,47], blue [43,82,120]); readonly computed hex. Model interpolation only, not chemistry. JSON form amounts."
     },
     {
       "slug": "line-compositor",
       "title": "Line Compositor",
       "tag": "tw-line-compositor",
-      "serial": "NO.36 \u2022 TYPESETTING FRAME",
+      "serial": "NO.36 • TYPESETTING FRAME",
       "description": "Compose a bounded local string into actual lines at a chosen column width. Brass spacers move as the line measure changes and paper preview renders the exact wrapped line output.",
       "assets": [
         "frame",
         "spacer"
       ],
       "example": "<tw-line-compositor name=\"choice\"></tw-line-compositor>",
-      "contract": "Bounded text180 UTF-16 units and integer width8\u201332. Explicit newline segments preserved; spaces normalized between words; long words split by Unicode code point, not full graphemes. Readonly fresh lines array. JSON form object, actual literal text preview, no exports."
+      "contract": "Bounded text180 UTF-16 units and integer width8–32. Explicit newline segments preserved; spaces normalized between words; long words split by Unicode code point, not full graphemes. Readonly fresh lines array. JSON form object, actual literal text preview, no exports."
     },
     {
       "slug": "literal-proof",
       "title": "Literal Proof",
       "tag": "tw-literal-proof",
-      "serial": "NO.37 \u2022 PROOFREADING LOUPE",
+      "serial": "NO.37 • PROOFREADING LOUPE",
       "description": "Find and replace literal text in a bounded local paper proof. The loupe moves as matches are found; preview shows the exact proposed result and Commit updates the actual source text.",
       "assets": [
         "loupe",
@@ -503,7 +503,7 @@
       "slug": "outline-rack",
       "title": "Outline Rack",
       "tag": "tw-outline-rack",
-      "serial": "NO.38 \u2022 BRANCHING LABELS",
+      "serial": "NO.38 • BRANCHING LABELS",
       "description": "Explore a real local expandable hierarchy of workshop labels. Opening and collapsing a branch changes its actual visible children, and selecting a leaf stores its complete path without changing independent branch expansion.",
       "assets": [
         "tree",
@@ -516,33 +516,33 @@
       "slug": "aspect-jig",
       "title": "Aspect Jig",
       "tag": "tw-aspect-jig",
-      "serial": "NO.39 \u2022 LOCKED FRAME",
+      "serial": "NO.39 • LOCKED FRAME",
       "description": "Resize a real two-dimensional paper frame, with optional 2:1 aspect lock. The two dimensions remain independent when unlocked, and engaging the lock reconciles the pair.",
       "assets": [
         "frame",
         "arm"
       ],
       "example": "<tw-aspect-jig name=\"choice\"></tw-aspect-jig>",
-      "contract": "Integer width10\u2013100, height5\u2013100, default locked2:1. Locked width rounds to even and height=width/2; native height edit derives width, programmatic locked object uses width as authority. Unlock retains values, relock reconciles from width. JSON form; toy paper geometry only."
+      "contract": "Integer width10–100, height5–100, default locked2:1. Locked width rounds to even and height=width/2; native height edit derives width, programmatic locked object uses width as authority. Unlock retains values, relock reconciles from width. JSON form; toy paper geometry only."
     },
     {
       "slug": "fraction-wheel",
       "title": "Fraction Wheel",
       "tag": "tw-fraction-wheel",
-      "serial": "NO.40 \u2022 RATIONAL DIAL",
+      "serial": "NO.40 • RATIONAL DIAL",
       "description": "Edit a genuine fraction and simplify it using its greatest common divisor. A carved dial fills the actual proportion, and reducing the pair preserves that proportion exactly.",
       "assets": [
         "dial",
         "wedge"
       ],
       "example": "<tw-fraction-wheel name=\"choice\"></tw-fraction-wheel>",
-      "contract": "Proper integer fraction denominator1\u201312, numerator0\u2013denominator. Denominator reduction clamps numerator; readonly reduced pair computed using Euclidean gcd, zero reduces to0/1. Reduce action preserves ratio. The gold sector is an exact n/d sweep (0\u2013360 degrees) centered over the original carved dial; the small brass orbit marker points to the sector boundary and the separate readout displays fraction and percent. Zero has no gold area, full has no unfilled area. JSON form tuple."
+      "contract": "Proper integer fraction denominator1–12, numerator0–denominator. Denominator reduction clamps numerator; readonly reduced pair computed using Euclidean gcd, zero reduces to0/1. Reduce action preserves ratio. The gold sector is an exact n/d sweep (0–360 degrees) centered over the original carved dial; the small brass orbit marker points to the sector boundary and the separate readout displays fraction and percent. Zero has no gold area, full has no unfilled area. JSON form tuple."
     },
     {
       "slug": "tray-assignment",
       "title": "Tray Assignment",
       "tag": "tw-tray-assignment",
-      "serial": "NO.41 \u2022 UNIQUE SOCKETS",
+      "serial": "NO.41 • UNIQUE SOCKETS",
       "description": "Assign three distinct carved props to three actual tray sockets. Choosing an already used socket automatically swaps its old occupant into the previous socket; the mapping remains one-to-one.",
       "assets": [
         "tray",
@@ -555,46 +555,46 @@
       "slug": "snap-rail",
       "title": "Snap Rail",
       "tag": "tw-snap-rail",
-      "serial": "NO.42 \u2022 CALIBRATED SHOE",
+      "serial": "NO.42 • CALIBRATED SHOE",
       "description": "Choose a free position and a quantization increment. The brass shoe snaps to the nearest allowed division while the raw position remains separately visible and editable.",
       "assets": [
         "rail",
         "shoe"
       ],
       "example": "<tw-snap-rail name=\"choice\"></tw-snap-rail>",
-      "contract": "Raw integer0\u2013100 and step whitelist1/5/10/20/25, readonly nearest division via Math.round (half up). Step change preserves raw, explicit Commit assigns snapped raw. JSON form object; decorative numeric model."
+      "contract": "Raw integer0–100 and step whitelist1/5/10/20/25, readonly nearest division via Math.round (half up). Step change preserves raw, explicit Commit assigns snapped raw. JSON form object; decorative numeric model."
     },
     {
       "slug": "draw-cabinet",
       "title": "Draw Cabinet",
       "tag": "tw-draw-cabinet",
-      "serial": "NO.43 \u2022 REPRODUCIBLE CUE DECK",
+      "serial": "NO.43 • REPRODUCIBLE CUE DECK",
       "description": "Draw each of four fictional cue labels exactly once in a reproducible seeded order. The dispenser ejects the actual next label and retains a finite exhausted state.",
       "assets": [
         "dispenser",
         "cards"
       ],
       "example": "<tw-draw-cabinet name=\"choice\"></tw-draw-cabinet>",
-      "contract": "Seed integer0\u201399 and cursor0\u20134. Deterministic permutation using small seeded Fisher-Yates arithmetic (not cryptography), drawn getter fresh ordered prefix. Seed edit resets cursor; fourth draw exhausts. Restart same seed, same order. No gambling, payments or rewards. JSON form."
+      "contract": "Seed integer0–99 and cursor0–4. Deterministic permutation using small seeded Fisher-Yates arithmetic (not cryptography), drawn getter fresh ordered prefix. Seed edit resets cursor; fourth draw exhausts. Restart same seed, same order. No gambling, payments or rewards. JSON form."
     },
     {
       "slug": "expression-strip",
       "title": "Expression Strip",
       "tag": "tw-expression-strip",
-      "serial": "NO.44 \u2022 ARITHMETIC PROOF",
+      "serial": "NO.44 • ARITHMETIC PROOF",
       "description": "Enter a constrained local arithmetic expression. The paper receipt shows actual computed result or invalid state, with standard multiplication/division precedence and no eval or code execution.",
       "assets": [
         "adder",
         "receipt"
       ],
       "example": "<tw-expression-strip name=\"choice\"></tw-expression-strip>",
-      "contract": "Bounded string30 UTF-16 units; grammar one to six 1\u20133-digit unsigned integer operands with + - * /, whitespace ignored. Multiplication/division precedence, left associativity, divide by zero/nonfinite or absolute result above one billion invalid, readonly numeric result rounded to eight decimals. Native custom form validity; raw form string. No eval, functions, system commands or real financial calculations."
+      "contract": "Bounded string30 UTF-16 units; grammar one to six 1–3-digit unsigned integer operands with + - * /, whitespace ignored. Multiplication/division precedence, left associativity, divide by zero/nonfinite or absolute result above one billion invalid, readonly numeric result rounded to eight decimals. Native custom form validity; raw form string. No eval, functions, system commands or real financial calculations."
     },
     {
       "slug": "contrast-lens",
       "title": "Contrast Lens",
       "tag": "tw-contrast-lens",
-      "serial": "NO.45 \u2022 TWO-SWATCH OPTIC",
+      "serial": "NO.45 • TWO-SWATCH OPTIC",
       "description": "Compare two actual digital colors through a decorative optical viewer. Independent foreground/background swatch choices compute relative luminance contrast, displayed ratio and a sample.",
       "assets": [
         "viewer",
@@ -607,7 +607,7 @@
       "slug": "margin-diff",
       "title": "Margin Diff",
       "tag": "tw-margin-diff",
-      "serial": "NO.46 \u2022 PROOF FRAME",
+      "serial": "NO.46 • PROOF FRAME",
       "description": "Compare two bounded local strings with an actual contiguous-difference model. The dual paper frame highlights common prefix/suffix and the changed middle span as literal deletions and insertions.",
       "assets": [
         "dualframe",
@@ -620,46 +620,46 @@
       "slug": "hysteresis-gate",
       "title": "Hysteresis Gate",
       "tag": "tw-hysteresis-gate",
-      "serial": "NO.47 \u2022 MEMORY LATCH",
+      "serial": "NO.47 • MEMORY LATCH",
       "description": "Move an abstract local signal through two separate thresholds. The brass latch remembers its previous state inside the intervening band, then opens or closes at the corresponding boundary.",
       "assets": [
         "gate",
         "flap"
       ],
       "example": "<tw-hysteresis-gate name=\"choice\"></tw-hysteresis-gate>",
-      "contract": "Signal0\u2013100, low0\u201399, high clamped to low+1..100. Open at signal\u2265high, closed at signal\u2264low, retain supplied previous open state inside band. Native edits merge prior state, form JSON object; programmatic state inside band can explicitly select memory. Abstract local UI, no actual machine."
+      "contract": "Signal0–100, low0–99, high clamped to low+1..100. Open at signal≥high, closed at signal≤low, retain supplied previous open state inside band. Native edits merge prior state, form JSON object; programmatic state inside band can explicitly select memory. Abstract local UI, no actual machine."
     },
     {
       "slug": "response-cam",
       "title": "Response Cam",
       "tag": "tw-response-cam",
-      "serial": "NO.48 \u2022 NONLINEAR FOLLOWER",
+      "serial": "NO.48 • NONLINEAR FOLLOWER",
       "description": "Choose a curve and move an abstract input through it. A separate brass follower rises to the real computed output and the original cam rotates based on input.",
       "assets": [
         "cam",
         "follower"
       ],
       "example": "<tw-response-cam name=\"choice\"></tw-response-cam>",
-      "contract": "Input integer0\u2013100 and curve whitelist linear/square/root; readonly output is 100\u00d7f(input/100), continuous unrounded value. Curve choice keeps input fixed, form JSON input/mode. Pure abstract display, not actual machine or engineering."
+      "contract": "Input integer0–100 and curve whitelist linear/square/root; readonly output is 100×f(input/100), continuous unrounded value. Curve choice keeps input fixed, form JSON input/mode. Pure abstract display, not actual machine or engineering."
     },
     {
       "slug": "sample-bins",
       "title": "Sample Bins",
       "tag": "tw-sample-bins",
-      "serial": "NO.49 \u2022 DISTRIBUTION SHELF",
+      "serial": "NO.49 • DISTRIBUTION SHELF",
       "description": "Collect up to twelve small numeric rehearsal samples. Each bead enters its real two-unit bin, and the histogram counts and arithmetic mean update on append, removal or clear.",
       "assets": [
         "bins",
         "bead"
       ],
       "example": "<tw-sample-bins name=\"choice\"></tw-sample-bins>",
-      "contract": "Ordered samples 0\u20139, integer rounded/clamped, max12, duplicates allowed. Readonly fresh five-bin counts [0\u20131,2\u20133,4\u20135,6\u20137,8\u20139], mean null if empty. Append staging number, remove last, clear; JSON form array. No personal or actual measurement data."
+      "contract": "Ordered samples 0–9, integer rounded/clamped, max12, duplicates allowed. Readonly fresh five-bin counts [0–1,2–3,4–5,6–7,8–9], mean null if empty. Append staging number, remove last, clear; JSON form array. No personal or actual measurement data."
     },
     {
       "slug": "path-puzzle",
       "title": "Path Puzzle",
       "tag": "tw-path-puzzle",
-      "serial": "NO.50 \u2022 ADJACENT BOARD",
+      "serial": "NO.50 • ADJACENT BOARD",
       "description": "Extend a local paper-puzzle path one orthogonal neighbor at a time. The painted token moves to the actual path endpoint, visited positions are retained, and one-step backtracking removes the latest cell.",
       "assets": [
         "board",
@@ -672,7 +672,7 @@
       "slug": "logic-lantern",
       "title": "Logic Lantern",
       "tag": "tw-logic-lantern",
-      "serial": "NO.51 \u2022 BOOLEAN MARQUEE",
+      "serial": "NO.51 • BOOLEAN MARQUEE",
       "description": "Choose three independent Boolean inputs and a logic operation. The corresponding stage lantern glows only when the actual AND, OR or odd-parity XOR expression evaluates true.",
       "assets": [
         "proscenium",
@@ -685,20 +685,20 @@
       "slug": "overlap-rail",
       "title": "Overlap Rail",
       "tag": "tw-overlap-rail",
-      "serial": "NO.52 \u2022 INTERSECTION TRACK",
+      "serial": "NO.52 • INTERSECTION TRACK",
       "description": "Compare two independent bounded intervals on a fictional cue rail. The two cloth strips physically span their own ranges, and the highlighted region is the actual intersection length.",
       "assets": [
         "rail",
         "strip"
       ],
       "example": "<tw-overlap-rail name=\"choice\"></tw-overlap-rail>",
-      "contract": "Independent integer intervals0\u2013100; host setter sorts each pair, native endpoint edit clamps to its peer. Overlap=max(0,min(endA,endB)-max(startA,startB)); touching has zero. Readonly overlap; JSON form. Abstract toy ranges only."
+      "contract": "Independent integer intervals0–100; host setter sorts each pair, native endpoint edit clamps to its peer. Overlap=max(0,min(endA,endB)-max(startA,startB)); touching has zero. Readonly overlap; JSON form. Abstract toy ranges only."
     },
     {
       "slug": "set-loom",
       "title": "Set Loom",
       "tag": "tw-set-loom",
-      "serial": "NO.53 \u2022 SET INTERLACING",
+      "serial": "NO.53 • SET INTERLACING",
       "description": "Work with two independent sets of four symbolic loop labels. A real set operation produces the resulting interlaced loops on the loom, with duplicates removed.",
       "assets": [
         "loom",
@@ -711,7 +711,7 @@
       "slug": "sort-shelf",
       "title": "Sort Shelf",
       "tag": "tw-sort-shelf",
-      "serial": "NO.54 \u2022 ORDERED CATALOG",
+      "serial": "NO.54 • ORDERED CATALOG",
       "description": "Choose a real sorting key and direction for four fixed fictional prop records. The parchment labels physically rearrange into stable computed order, including source-order tie handling.",
       "assets": [
         "shelf",
@@ -724,33 +724,33 @@
       "slug": "matrix-slate",
       "title": "Matrix Slate",
       "tag": "tw-matrix-slate",
-      "serial": "NO.55 \u2022 TRANSPOSE FRAME",
+      "serial": "NO.55 • TRANSPOSE FRAME",
       "description": "Edit six actual numeric cells in a two-by-three matrix, then transpose the displayed matrix into a three-by-two orientation. Each displayed cell remains mapped to the same canonical value.",
       "assets": [
         "slate",
         "hinge"
       ],
       "example": "<tw-matrix-slate name=\"choice\"></tw-matrix-slate>",
-      "contract": "Canonical six integer cells0\u20139, transpose Boolean. Actual visual/display matrix 2\u00d73 or3\u00d72; native editing maps to canonical index, transpose reorders real DOM nodes. Readonly fresh nested matrix; restore only numbers, JSON form object."
+      "contract": "Canonical six integer cells0–9, transpose Boolean. Actual visual/display matrix 2×3 or3×2; native editing maps to canonical index, transpose reorders real DOM nodes. Readonly fresh nested matrix; restore only numbers, JSON form object."
     },
     {
       "slug": "union-spool",
       "title": "Union Spool",
       "tag": "tw-union-spool",
-      "serial": "NO.56 \u2022 MERGED TRACKS",
+      "serial": "NO.56 • MERGED TRACKS",
       "description": "Combine three actual local intervals into their normalized continuous union. Original canvas strips display each range and a bottom track shows disjoint merged spans and total coverage.",
       "assets": [
         "rack",
         "strip"
       ],
       "example": "<tw-union-spool name=\"choice\"></tw-union-spool>",
-      "contract": "Three independent integer pairs0\u2013100, host assignment sorts each; native endpoints clamp to peer. Union ignores zero-span intervals, merges nonempty touching/overlapping intervals, returns fresh sorted disjoint ranges; coverage sum of lengths. JSON form. Abstract range arithmetic only."
+      "contract": "Three independent integer pairs0–100, host assignment sorts each; native endpoints clamp to peer. Union ignores zero-span intervals, merges nonempty touching/overlapping intervals, returns fresh sorted disjoint ranges; coverage sum of lengths. JSON form. Abstract range arithmetic only."
     },
     {
       "slug": "index-drawer",
       "title": "Index Drawer",
       "tag": "tw-index-drawer",
-      "serial": "NO.57 \u2022 KEYBOARD LOOKUP",
+      "serial": "NO.57 • KEYBOARD LOOKUP",
       "description": "Type a local lookup query and choose an actual suggested prop label. The archive card slides when selected; native text editing, arrow navigation, Enter, Escape and pointer choice share one selection model.",
       "assets": [
         "cabinet",
@@ -763,7 +763,7 @@
       "slug": "page-slicer",
       "title": "Page Slicer",
       "tag": "tw-page-slicer",
-      "serial": "NO.58 \u2022 VARIABLE FOLIO",
+      "serial": "NO.58 • VARIABLE FOLIO",
       "description": "Navigate a fixed local twelve-item collection in actual page slices of three, four or six items. Changing page size keeps the old first item within the new page rather than jumping to the beginning.",
       "assets": [
         "booklet",
@@ -776,53 +776,157 @@
       "slug": "radix-press",
       "title": "Radix Press",
       "tag": "tw-radix-press",
-      "serial": "NO.59 \u2022 NUMBER PROOF",
+      "serial": "NO.59 • NUMBER PROOF",
       "description": "Convert a canonical bounded integer to binary, octal, decimal or hexadecimal and reverse-edit a valid numeral in the chosen radix. The paper receipt shows the real converted numeral.",
       "assets": [
         "press",
         "receipt"
       ],
       "example": "<tw-radix-press name=\"choice\"></tw-radix-press>",
-      "contract": "Canonical integer0\u20134095, radix2/8/10/16, readonly uppercase numeral. Decimal edit clamps, radix changes representation only. Reverse numeral native change validates all digits in radix, range\u22644095; invalid draft is retained with aria-invalid and does not change form value or emit change. Subsequent valid edit or programmatic/reset clears draft error. JSON committed number/radix."
+      "contract": "Canonical integer0–4095, radix2/8/10/16, readonly uppercase numeral. Decimal edit clamps, radix changes representation only. Reverse numeral native change validates all digits in radix, range≤4095; invalid draft is retained with aria-invalid and does not change form value or emit change. Subsequent valid edit or programmatic/reset clears draft error. JSON committed number/radix."
     },
     {
       "slug": "draft-seal",
       "title": "Draft Seal",
       "tag": "tw-draft-seal",
-      "serial": "NO.60 \u2022 STAGING PRESS",
+      "serial": "NO.60 • STAGING PRESS",
       "description": "Edit three local draft choices separately from the committed value. Apply transfers all changes atomically and lowers the brass seal; Cancel discards every uncommitted edit.",
       "assets": [
         "seal",
         "ticket"
       ],
       "example": "<tw-draft-seal name=\"choice\"></tw-draft-seal>",
-      "contract": "Committed value separate from transient draft; tone amber/sage/slate, weight1\u20135, align left/center/right. Native field edits update draft only (no committed change event/form update); Apply atomically commits if different; Cancel silently restores. Host value and native form reset replace draft with committed. JSON committed form value."
+      "contract": "Committed value separate from transient draft; tone amber/sage/slate, weight1–5, align left/center/right. Native field edits update draft only (no committed change event/form update); Apply atomically commits if different; Cancel silently restores. Host value and native form reset replace draft with committed. JSON committed form value."
     },
     {
       "slug": "curve-string",
       "title": "Curve String",
       "tag": "tw-curve-string",
-      "serial": "NO.61 \u2022 EDITABLE CORD ARC",
+      "serial": "NO.61 • EDITABLE CORD ARC",
       "description": "Adjust two cubic control ordinates and a local progress value. An actual plotted cubic curve changes shape, and the brass marker tracks the evaluated point on that curve.",
       "assets": [
         "plotboard",
         "bead"
       ],
       "example": "<tw-curve-string name=\"choice\"></tw-curve-string>",
-      "contract": "Integer ordinates and progress0\u2013100. Cubic y=3(1-t)^2t*y1+3(1-t)t\u00b2*y2+100t\u00b3 (t normalized0..1); x controls 1/3,2/3 yield x\u2248t. Actual SVG path and marker coordinates with independent native sliders. JSON form object, abstract UI interpolation only."
+      "contract": "Integer ordinates and progress0–100. Cubic y=3(1-t)^2t*y1+3(1-t)t²*y2+100t³ (t normalized0..1); x controls 1/3,2/3 yield x≈t. Actual SVG path and marker coordinates with independent native sliders. JSON form object, abstract UI interpolation only."
     },
     {
       "slug": "date-span",
       "title": "Date Span",
       "tag": "tw-date-span",
-      "serial": "NO.62 \u2022 INCLUSIVE LEAVES",
+      "serial": "NO.62 • INCLUSIVE LEAVES",
       "description": "Choose two actual local Gregorian dates and count inclusive calendar days and weekdays. Two separate calendar leaves present the boundaries and a brass marker moves by the resulting span.",
       "assets": [
         "calendar",
         "pin"
       ],
       "example": "<tw-date-span name=\"choice\"></tw-date-span>",
-      "contract": "Valid ISO dates within fictional leap year2028; host assignment sorts bounds, native endpoint edit clamps to peer. Days inclusive UTC date arithmetic; weekdays count Monday\u2013Friday, no holidays. Readonly days/weekdays; JSON form object. No actual scheduling/reservations."
+      "contract": "Valid ISO dates within fictional leap year2028; host assignment sorts bounds, native endpoint edit clamps to peer. Days inclusive UTC date arithmetic; weekdays count Monday–Friday, no holidays. Readonly days/weekdays; JSON form object. No actual scheduling/reservations."
+    },
+    {
+      "slug": "priority-dispenser",
+      "title": "Priority Dispenser",
+      "tag": "tw-priority-dispenser",
+      "serial": "NO.63 • STABLE HIGH-FIRST QUEUE",
+      "description": "Place original local prop tickets in a real stable priority queue. The carved rack presents highest-first order and its brass dispenser releases that exact ticket.",
+      "assets": [
+        "priority-dispenser-frame",
+        "priority-dispenser-mechanism"
+      ],
+      "example": "<tw-priority-dispenser name=\"choice\"></tw-priority-dispenser>",
+      "contract": "At most six synthetic tickets with labels in a fixed local vocabulary, priorities 1–5 and immutable increasing IDs. An enqueue adds a ticket; highest priority is dequeued first, FIFO among equal priorities. Host assignment is normalized; form serializes queue and next ID. No external jobs."
+    },
+    {
+      "slug": "run-ribbon",
+      "title": "Run Ribbon",
+      "tag": "tw-run-ribbon",
+      "serial": "NO.64 • REVERSIBLE RUNS",
+      "description": "Encode real consecutive Unicode code-point runs into a compact list, then reverse a valid structured run list into the original string. The red thread spool follows actual run count.",
+      "assets": [
+        "run-ribbon-frame",
+        "run-ribbon-mechanism"
+      ],
+      "example": "<tw-run-ribbon name=\"choice\"></tw-run-ribbon>",
+      "contract": "Source capped 64 Unicode code points. Runs are [single code point,count] pairs. Decoder accepts JSON array, positive counts and total <=64; invalid text retained as a draft without changing committed source. Lossless including spaces and emoji."
+    },
+    {
+      "slug": "check-punch",
+      "title": "Check Punch",
+      "tag": "tw-check-punch",
+      "serial": "NO.65 • SYNTHETIC MOD-10",
+      "description": "Calculate a simple educational weighted check digit and validate six local fictional digits. The brass punch confirms or retracts based on actual native form validity.",
+      "assets": [
+        "check-punch-frame",
+        "check-punch-mechanism"
+      ],
+      "example": "<tw-check-punch name=\"choice\"></tw-check-punch>",
+      "contract": "First five ASCII digits use weights [1,3,1,3,1]. Expected check digit=(10−weighted sum mod 10) mod 10. Exactly six ASCII digits required. Educational model, not identity, authentication, banking, card or credential validation."
+    },
+    {
+      "slug": "lap-spool",
+      "title": "Lap Spool",
+      "tag": "tw-lap-spool",
+      "serial": "NO.66 • MONOTONIC LAPS",
+      "description": "Run a genuine local monotonic stopwatch, pause/resume, and record up to eight cumulative lap splits. The independent brass needle rotates with measured elapsed seconds.",
+      "assets": [
+        "lap-spool-frame",
+        "lap-spool-mechanism"
+      ],
+      "example": "<tw-lap-spool name=\"choice\"></tw-lap-spool>",
+      "contract": "Elapsed milliseconds derived from performance.now, no wall-clock dependence. Starts with zero, pause snapshots, resume uses new monotonic epoch. Lap is an explicit cumulative snapshot; eight maximum. Reset stops. Form JSON local elapsedMs/laps/running. No scientific precision or actual timing claim."
+    },
+    {
+      "slug": "segment-tray",
+      "title": "Segment Tray",
+      "tag": "tw-segment-tray",
+      "serial": "NO.67 • CONSTRAINED ALLOCATION",
+      "description": "Distribute 100 actual units across three independently editable tray lanes and a derived fourth remainder. A carved brass divider moves as allocation changes.",
+      "assets": [
+        "segment-tray-frame",
+        "segment-tray-mechanism"
+      ],
+      "example": "<tw-segment-tray name=\"choice\"></tw-segment-tray>",
+      "contract": "Three integer parts 0–100; native edits cap the changed part at 100 minus others, host assignment clamps in array order; remainder 100−sum. Form value three parts, derived remainder readonly; no quantities of real materials."
+    },
+    {
+      "slug": "angle-stage",
+      "title": "Angle Stage",
+      "tag": "tw-angle-stage",
+      "serial": "NO.68 • CIRCULAR POINTER",
+      "description": "Set an actual local integer angle from zero through 359 degrees with a circular direct pointer or native keyboard range. A separately painted brass hand rotates to the selected angle.",
+      "assets": [
+        "angle-stage-frame",
+        "angle-stage-mechanism"
+      ],
+      "example": "<tw-angle-stage name=\"choice\"></tw-angle-stage>",
+      "contract": "Canonical angle integer 0–359. Circular hit surface converts actual pointer coordinates top=0, clockwise increasing, normalized to 0..359; center press does not change. Pointer capture supports drag; native range provides keyboard and touch alternative. No navigational guidance."
+    },
+    {
+      "slug": "word-index",
+      "title": "Word Index",
+      "tag": "tw-word-index",
+      "serial": "NO.69 • UNICODE WORD FREQUENCY",
+      "description": "Type actual local text and see deterministic Unicode token frequencies, plus literal case-insensitive highlighting in a rendered slate panel. The brass bookmark follows matching coverage.",
+      "assets": [
+        "word-index-frame",
+        "word-index-mechanism"
+      ],
+      "example": "<tw-word-index name=\"choice\"></tw-word-index>",
+      "contract": "Text capped 180 Unicode code points; tokens are runs of letters, combining marks and numeric code points with optional interior apostrophe; lower-case NFC normalized, frequency desc with first-occurrence ties. Query capped32 code points; literal exact substring of the original text under case folding, not regex. No external lookup."
+    },
+    {
+      "slug": "match-thread",
+      "title": "Match Thread",
+      "tag": "tw-match-thread",
+      "serial": "NO.70 • LONGEST COMMON SUBSEQUENCE",
+      "description": "Edit two short local sequences and compute a deterministic longest common subsequence. Actual matching links stretch between the corresponding peg positions in the loom.",
+      "assets": [
+        "match-thread-frame",
+        "match-thread-mechanism"
+      ],
+      "example": "<tw-match-thread name=\"choice\"></tw-match-thread>",
+      "contract": "Each sequence limited 16 Unicode code points. Exact code-point case-sensitive LCS dynamic programming. For ties, skip a left-string character first; result pairs preserve ascending indices. Form stores both strings only. No fuzzy inference/real-world matching."
     }
   ]
 }
