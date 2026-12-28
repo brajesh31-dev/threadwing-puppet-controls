@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 46,
+  "implemented": 54,
   "live": 46,
   "components": [
     {
@@ -615,6 +615,110 @@
       ],
       "example": "<tw-margin-diff name=\"choice\"></tw-margin-diff>",
       "contract": "Both local strings capped100 UTF-16 units. Fresh diff object via longest common prefix/suffix measured in Unicode code points, nonoverlapping; middle span removed/added in literal text. Swap reverses sides. Not full sequence diff, no files or external data. JSON form."
+    },
+    {
+      "slug": "hysteresis-gate",
+      "title": "Hysteresis Gate",
+      "tag": "tw-hysteresis-gate",
+      "serial": "NO.47 \u2022 MEMORY LATCH",
+      "description": "Move an abstract local signal through two separate thresholds. The brass latch remembers its previous state inside the intervening band, then opens or closes at the corresponding boundary.",
+      "assets": [
+        "gate",
+        "flap"
+      ],
+      "example": "<tw-hysteresis-gate name=\"choice\"></tw-hysteresis-gate>",
+      "contract": "Signal0\u2013100, low0\u201399, high clamped to low+1..100. Open at signal\u2265high, closed at signal\u2264low, retain supplied previous open state inside band. Native edits merge prior state, form JSON object; programmatic state inside band can explicitly select memory. Abstract local UI, no actual machine."
+    },
+    {
+      "slug": "response-cam",
+      "title": "Response Cam",
+      "tag": "tw-response-cam",
+      "serial": "NO.48 \u2022 NONLINEAR FOLLOWER",
+      "description": "Choose a curve and move an abstract input through it. A separate brass follower rises to the real computed output and the original cam rotates based on input.",
+      "assets": [
+        "cam",
+        "follower"
+      ],
+      "example": "<tw-response-cam name=\"choice\"></tw-response-cam>",
+      "contract": "Input integer0\u2013100 and curve whitelist linear/square/root; readonly output is 100\u00d7f(input/100), continuous unrounded value. Curve choice keeps input fixed, form JSON input/mode. Pure abstract display, not actual machine or engineering."
+    },
+    {
+      "slug": "sample-bins",
+      "title": "Sample Bins",
+      "tag": "tw-sample-bins",
+      "serial": "NO.49 \u2022 DISTRIBUTION SHELF",
+      "description": "Collect up to twelve small numeric rehearsal samples. Each bead enters its real two-unit bin, and the histogram counts and arithmetic mean update on append, removal or clear.",
+      "assets": [
+        "bins",
+        "bead"
+      ],
+      "example": "<tw-sample-bins name=\"choice\"></tw-sample-bins>",
+      "contract": "Ordered samples 0\u20139, integer rounded/clamped, max12, duplicates allowed. Readonly fresh five-bin counts [0\u20131,2\u20133,4\u20135,6\u20137,8\u20139], mean null if empty. Append staging number, remove last, clear; JSON form array. No personal or actual measurement data."
+    },
+    {
+      "slug": "path-puzzle",
+      "title": "Path Puzzle",
+      "tag": "tw-path-puzzle",
+      "serial": "NO.50 \u2022 ADJACENT BOARD",
+      "description": "Extend a local paper-puzzle path one orthogonal neighbor at a time. The painted token moves to the actual path endpoint, visited positions are retained, and one-step backtracking removes the latest cell.",
+      "assets": [
+        "board",
+        "marker"
+      ],
+      "example": "<tw-path-puzzle name=\"choice\"></tw-path-puzzle>",
+      "contract": "Unique orthogonally adjacent path starting A1, maximum9; invalid supplied path terminates at first illegal step. Only unvisited adjacent cells enabled, Back removes one, Reset A1. JSON ordered array. Abstract paper puzzle, not geographic/targeting/physical routing."
+    },
+    {
+      "slug": "logic-lantern",
+      "title": "Logic Lantern",
+      "tag": "tw-logic-lantern",
+      "serial": "NO.51 \u2022 BOOLEAN MARQUEE",
+      "description": "Choose three independent Boolean inputs and a logic operation. The corresponding stage lantern glows only when the actual AND, OR or odd-parity XOR expression evaluates true.",
+      "assets": [
+        "proscenium",
+        "lantern"
+      ],
+      "example": "<tw-logic-lantern name=\"choice\"></tw-logic-lantern>",
+      "contract": "Three strict Boolean inputs and operator whitelist and/or/xor. AND all true, OR any true, XOR odd parity. Readonly result; JSON form bits/op. Synthetic logic only, no real electrical systems."
+    },
+    {
+      "slug": "overlap-rail",
+      "title": "Overlap Rail",
+      "tag": "tw-overlap-rail",
+      "serial": "NO.52 \u2022 INTERSECTION TRACK",
+      "description": "Compare two independent bounded intervals on a fictional cue rail. The two cloth strips physically span their own ranges, and the highlighted region is the actual intersection length.",
+      "assets": [
+        "rail",
+        "strip"
+      ],
+      "example": "<tw-overlap-rail name=\"choice\"></tw-overlap-rail>",
+      "contract": "Independent integer intervals0\u2013100; host setter sorts each pair, native endpoint edit clamps to its peer. Overlap=max(0,min(endA,endB)-max(startA,startB)); touching has zero. Readonly overlap; JSON form. Abstract toy ranges only."
+    },
+    {
+      "slug": "set-loom",
+      "title": "Set Loom",
+      "tag": "tw-set-loom",
+      "serial": "NO.53 \u2022 SET INTERLACING",
+      "description": "Work with two independent sets of four symbolic loop labels. A real set operation produces the resulting interlaced loops on the loom, with duplicates removed.",
+      "assets": [
+        "loom",
+        "loop"
+      ],
+      "example": "<tw-set-loom name=\"choice\"></tw-set-loom>",
+      "contract": "Sets A/B independently filtered to four symbolic keys in canonical order; duplicates ignored. Union, intersection or directional difference A minus B, fresh readonly result list. JSON form inputs/operator. No actual stock or resource allocation."
+    },
+    {
+      "slug": "sort-shelf",
+      "title": "Sort Shelf",
+      "tag": "tw-sort-shelf",
+      "serial": "NO.54 \u2022 ORDERED CATALOG",
+      "description": "Choose a real sorting key and direction for four fixed fictional prop records. The parchment labels physically rearrange into stable computed order, including source-order tie handling.",
+      "assets": [
+        "shelf",
+        "card"
+      ],
+      "example": "<tw-sort-shelf name=\"choice\"></tw-sort-shelf>",
+      "contract": "Fixed fictional records source moon2,bird1,leaf2,star3; source/label/weight sort key and descending Boolean. Stable tie uses source index regardless of direction. Readonly new sorted order and actual DOM moves, JSON form sort configuration. No real inventory."
     }
   ]
 }
