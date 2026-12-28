@@ -24,5 +24,5 @@ Artwork is original generated candidate material, not an assertion of public dis
 A new original 1536 × 1024 transparent ImageGen atlas was independently authored after a workspace reset. Sixteen disjoint inspected regions are reproduced with lossless exact WebP RGBA byte equality; see [lineage](../art/provenance-i.json) and [design](folio-i/DESIGN.md). No claim of restoring the lost I art. Hosted decode, actual geometry and direct visual motion checks passed.
 
 
-## Folio J candidate
+## Folio J verified live
 Original transparent 1536×1024 atlas has 16 separate inspected independent wood, brass, enamel, ivory and theatrical material silhouettes. All crops are exact RGBA lossless WebP. See [provenance](../art/provenance-j.json).
