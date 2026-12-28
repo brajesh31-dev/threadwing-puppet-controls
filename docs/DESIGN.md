@@ -16,3 +16,7 @@ User-owned [CelRift UI](https://github.com/brajesh31-dev/CelRift-UI) actual publ
 User-owned [Mintcoil Arcade Controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) local actual source README and motion catalogue separate object layer travel, independent motion and cancellation tied to genuine input instead of static art. No reused code/art. RelicKit, ColossusKit, StencilKit exact owner/name README lookups returned 404; availability and contents not established. User's earlier Mica Assembly/Silvergrain Lab references establish material craft and motion integration, no assumption of precise parity.
 
 Actual real browser visual inspection/comparison pending; not a visual-equivalence claim. Editorial hero, two-column wide workbench stations, single-column narrow layout with real mechanisms and wrapped native controls. Inspect actual device layout, alpha edges, alignment, texture and movement before quality claims.
+
+
+## Folio J candidate
+Original carved workshop objects are material-rendered independent alpha sprites, not generic dashboard cards. Native state is linked to visible geometry. See [design](folio-j/DESIGN.md).
