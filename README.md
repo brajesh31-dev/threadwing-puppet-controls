@@ -2,7 +2,7 @@
 
 Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; fourteen implemented objects carry fourteen different local state contracts.
 
-**Roadmap target: 219. Implemented: 14. Previously verified live: 6. Registry releases/packages: 0.** The target was selected once. The first six are a verified foundation; the eight additional Folio B controls await their exact hosted checks, not a claim that the target is already built.
+**Roadmap target: 219. Implemented and verified live: 14. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -20,7 +20,7 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Curtain Wind Timer | monotonic local duration/start/pause/resume/reset and completion | winding spool and curtains follow actual elapsed | [Demo](controls/curtain-wind-timer/demo.html), [API](controls/curtain-wind-timer/README.md) |
 
 
-### Folio B: new workshop mechanisms (hosted gate pending)
+### Folio B: eight additional verified live workshop mechanisms
 
 | Control | Functional contract | Standalone preview |
 |---|---|---|
@@ -58,7 +58,7 @@ Static source checks passed: six standalone module syntax checks, exact embedded
 
 [Hosted verification and Pages deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988583) passed at commit `1581519101bd3b696eee2f516481f2b0d87615d7`: 36 independent control scenarios (6 controls × 3 viewport widths × 2 motion preferences), gallery rendering/overflow, asset decode, real native input and form interactions, and zero external requests/page errors. Deployment succeeded on attempt 2 after enabling GitHub Pages. All seven canonical routes in the published sitemap returned HTTP 200 with their expected canonical URLs. [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988549) passed; malware, dependency, code-scanning and secret-scanning lists had no open findings at the checkpoint. Local Chromium was unavailable; the browser evidence above is hosted, not a claimed local run. Type declarations have not been independently compiled.
 
-For Folio B, root static verification covers eight distinct additional modules, 16 new original alpha WebP layers and 24 exact embedded references. The separate 48-case hosted native harness is prepared; prior six-control tests are preserved and include gallery filter/reset checks. See [Folio B contracts](docs/folio-b/CONTRACTS.md), [art provenance](art/provenance-b.json), [Folio B testing](docs/folio-b/TESTING.md).
+For Folio B, root static verification covers eight distinct additional modules, 16 new original alpha WebP layers and 24 exact embedded references. [Folio B hosted verification and deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245694) succeeded at commit `71828983d4ea2370785121005155b304514ecf6b`: 36 preserved first-batch and 48 Folio B native scenarios (84 total), actual gallery filter/reset, native controls, image decode, reduced motion and narrow widths. A terminal-addition Cue Ribbon focus defect was corrected using exact dataset comparison and a focused regression assertion; the fresh browser run passed. All 15 canonical production URLs returned HTTP 200. [Exact CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245731) passed, with zero open findings across all four security categories. The original six control and artwork files remain byte-for-byte unchanged. See [Folio B contracts](docs/folio-b/CONTRACTS.md), [art provenance](art/provenance-b.json), [Folio B testing](docs/folio-b/TESTING.md).
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
