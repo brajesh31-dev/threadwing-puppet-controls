@@ -1,6 +1,6 @@
 # Folio L · native runtime contracts
 
-Eight new independent form-associated controls, all local and dependency-free. The previously verified count is 86 until these hosted checks pass. Every effect is derived from canonical state; programmatic writes are silent.
+Eight new independent form-associated controls, all local and dependency-free. The eight Folio L controls are verified live, bringing the total to 94 after hosted browser and Pages gates. Every effect is derived from canonical state; programmatic writes are silent.
 
 ## Carry Rack
 
