@@ -34,3 +34,7 @@ Original 1536×1024 transparent atlas has sixteen inspected lossless RGBA materi
 
 ## Folio L verified live
 Original transparent 1536×1024 atlas has sixteen inspected exact lossless RGBA material layers. Blank stationary frames include paper, slate, felt, linen, dark wood, and independent moveable parts registered in exact raster coordinates. See [provenance](../art/provenance-l.json).
+
+
+## Folio M candidate
+Original 1536×1024 transparent atlas has 16 inspected exact RGBA material layers: felt, wood, slate, linen, brass, enamel and separate movable tools. See [provenance](../art/provenance-m.json).
