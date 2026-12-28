@@ -1,6 +1,6 @@
 # Next distinct controls
 
-Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen first verified live; eight Folio C controls are now verified live as well, twenty-two verified live, followed by eight verified Folio D controls for thirty verified live. Folio E adds eight verified live original controls (38 total). Folio F adds eight verified live original controls (46 total). Folio G adds eight verified live original controls (54 total). Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
+Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen first verified live; eight Folio C controls are now verified live as well, twenty-two verified live, followed by eight verified Folio D controls for thirty verified live. Folio E adds eight verified live original controls (38 total). Folio F adds eight verified live original controls (46 total). Folio G adds eight verified live original controls (54 total). Folio H adds eight implemented original candidates (62 total) pending hosted verification. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
 Bobbin Stepper, Joint Window, Pose Rack, Stage Hatch, Cue Ribbon, Mask Archive, Cord Ledger and Script Scroll. Each is a native control with a different local state contract.
 
 ### Folio C implemented and verified live
@@ -17,6 +17,9 @@ Aspect Jig, Fraction Wheel, Tray Assignment, Snap Rail, Draw Cabinet, Expression
 
 ### Folio G implemented and verified live
 Hysteresis Gate, Response Cam, Sample Bins, Path Puzzle, Logic Lantern, Overlap Rail, Set Loom and Sort Shelf. See [contracts](folio-g/CONTRACTS.md) and [testing](folio-g/TESTING.md).
+
+### Folio H local candidate (hosted verification pending)
+Matrix Slate, Union Spool, Index Drawer, Page Slicer, Radix Press, Draft Seal, Curve String and Date Span. See [contracts](folio-h/CONTRACTS.md) and [testing](folio-h/TESTING.md).
 
 ### Subsequent candidates (not implemented)
 - Curtain Interval — bounded editable start/end timing, with crossing prohibited.
