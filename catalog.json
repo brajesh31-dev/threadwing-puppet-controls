@@ -536,7 +536,7 @@
         "wedge"
       ],
       "example": "<tw-fraction-wheel name=\"choice\"></tw-fraction-wheel>",
-      "contract": "Proper integer fraction denominator1\u201312, numerator0\u2013denominator. Denominator reduction clamps numerator; readonly reduced pair computed using Euclidean gcd, zero reduces to0/1. Reduce action preserves ratio. JSON form tuple."
+      "contract": "Proper integer fraction denominator1\u201312, numerator0\u2013denominator. Denominator reduction clamps numerator; readonly reduced pair computed using Euclidean gcd, zero reduces to0/1. Reduce action preserves ratio. The gold sector is an exact n/d sweep (0\u2013360 degrees) centered over the original carved dial; the small brass orbit marker points to the sector boundary and the separate readout displays fraction and percent. Zero has no gold area, full has no unfilled area. JSON form tuple."
     },
     {
       "slug": "tray-assignment",
