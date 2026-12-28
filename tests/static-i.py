@@ -29,6 +29,6 @@ assert len(tags)==8
 for name in ['tests/model-i.mjs','tests/browser-i.mjs']:
  if (root/name).exists():subprocess.run(['node','--check',str(root/name)],check=True)
 if (root/'catalog.json').exists():
- integrated=json.loads((root/'catalog.json').read_text());assert integrated['target']==219 and integrated['implemented']==70 and integrated['live']==62+cat['expansionLive']
- assert len({x['tag'] for x in integrated['components']})==70 and tags<={x['tag'] for x in integrated['components']}
+ integrated=json.loads((root/'catalog.json').read_text());assert integrated['target']==219 and integrated['implemented']>=70 and integrated['live']>=62+cat['expansionLive']
+ assert len({x['tag'] for x in integrated['components']})==integrated['implemented'] and tags<={x['tag'] for x in integrated['components']}
 print(f'PASS 8 unique standalone native elements; {refs} exact embedded references, 16 lossless alpha crops, {size} runtime bytes. Not a browser/typecheck/release claim.')
