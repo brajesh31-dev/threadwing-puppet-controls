@@ -9,4 +9,4 @@
 - Cord Ledger two labeled transfer directions, totals in text, disabled empty source boundary and focus fallback.
 - Script Scroll native textarea and Clear, real status count, literal text, no actual file/messages.
 
-Decorative imagery blank alt, no reliance on color, motion or audio. 930/390/320 and both motion preferences defined in harness; actual tests and assistive-technology/manual visual verification pending. Verify zoom/reflow, keyboard, touch, focus after DOM changes and independent state in exact hosted run; no conformance certification.
+Decorative imagery blank alt, no reliance on color, motion or audio. 930/390/320 and both motion preferences defined in harness; actual hosted native tests passed, with narrow-width and reduced-motion checks. Assistive-technology and broader manual visual verification remain recommended. Verify zoom/reflow, keyboard, touch, focus after DOM changes and independent state in exact hosted run; no conformance certification.
