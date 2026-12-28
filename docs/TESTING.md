@@ -75,4 +75,4 @@ Folio M includes a 137,748-case independent model suite and 48 passing actual na
 
 
 ## Folio N verified live
-Folio N includes a 64,639-case independent model suite and 48 passing actual native browser cases; frame/anchor geometry, native form state and two-instance checks are included. All 660 accumulated native cases passed at corrected source commit `b23c4e543d4b2aa9344c4356687ecec5e0149cc5`. Independent manual live visual review remains pending. See [testing](folio-n/TESTING.md).
+Folio N includes a 64,639-case independent model suite and 48 passing actual native browser cases; frame/anchor geometry, native form state and two-instance checks are included. All 660 accumulated native cases passed at corrected source commit `b23c4e543d4b2aa9344c4356687ecec5e0149cc5`. Independent manual live review of Determinant Slate and Layer Laminate subsequently verified actual state, physical motion and companion isolation. See [testing](folio-n/TESTING.md).
