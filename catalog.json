@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 78,
+  "implemented": 86,
   "live": 78,
   "components": [
     {
@@ -1039,6 +1039,118 @@
       "example": "<tw-gear-coupler name=\"choice\"></tw-gear-coupler>",
       "api": "Driver and driven tooth counts 12–60; driver angle 0–359 degrees. Ideal external gear ratio driver/driven; driven angle is negative driver angle times ratio modulo 360. Educational phase model, not mechanical clearance or physical gear design.",
       "versionKey": "8bb2533a7bb4"
+    },
+    {
+      "slug": "bracket-nest",
+      "tag": "tw-bracket-nest",
+      "title": "Bracket Nest",
+      "serial": "NO.79 • NESTED EXPRESSION PROOF",
+      "description": "Enter a local symbolic bracket expression; an actual stack checks nesting and the brass clip seats at the first mismatch or end.",
+      "keys": [
+        "bracket-nest-frame",
+        "bracket-nest-mechanism"
+      ],
+      "example": "<tw-bracket-nest name=\"choice\"></tw-bracket-nest>",
+      "api": "Up to 24 characters, only ()[]{} are retained. Returns first mismatch zero-based, expected closer or null, maximum nesting depth and validity. An unfinished opening sequence reports index equal to length. Empty is valid. The parser never evaluates code. Unbalanced or mismatched expressions set native custom validity; balanced restores it.",
+      "versionKey": "7729abe57a0d"
+    },
+    {
+      "slug": "triangle-brace",
+      "tag": "tw-triangle-brace",
+      "title": "Triangle Brace",
+      "serial": "NO.80 • THREE-SIDE CONSTRUCTION",
+      "description": "Set three actual abstract side lengths. A triangle is constructed from their exact proportions only when the triangle inequality holds; a brass jaw tracks the apex.",
+      "keys": [
+        "triangle-brace-frame",
+        "triangle-brace-mechanism"
+      ],
+      "example": "<tw-triangle-brace name=\"choice\"></tw-triangle-brace>",
+      "api": "Three integer sides 1–12. Valid only when every two sum to greater than the third. Heron area, perimeter and true geometric vertices are computed for valid sides. Impossible sides set native custom validity. The local illustration is educational, not structural or engineering advice.",
+      "versionKey": "3ed53c970052"
+    },
+    {
+      "slug": "stencil-fill",
+      "tag": "tw-stencil-fill",
+      "title": "Stencil Fill",
+      "serial": "NO.81 • ORTHOGONAL REGION FILL",
+      "description": "Toggle actual barriers and choose a seed on a four-by-four stencil. The paintbrush follows the seed and only reachable four-neighbor cells receive pigment.",
+      "keys": [
+        "stencil-fill-frame",
+        "stencil-fill-mechanism"
+      ],
+      "example": "<tw-stencil-fill name=\"choice\"></tw-stencil-fill>",
+      "api": "Sixteen cells indexed row-first 0–15; mask encodes barriers, seed 0–15. Flood traversal excludes blocked and diagonal cells. The filled region is a sorted list derived from state. Native select and labeled barrier buttons.",
+      "versionKey": "971bfefaaabb"
+    },
+    {
+      "slug": "pairing-shuttle",
+      "tag": "tw-pairing-shuttle",
+      "title": "Pairing Shuttle",
+      "serial": "NO.82 • MAXIMUM BIPARTITE MATCHING",
+      "description": "Permit or forbid actual pairings between three left and three right workshop labels. The shuttle traces a deterministic maximum one-to-one matching.",
+      "keys": [
+        "pairing-shuttle-frame",
+        "pairing-shuttle-mechanism"
+      ],
+      "example": "<tw-pairing-shuttle name=\"choice\"></tw-pairing-shuttle>",
+      "api": "Nine edges in row-first left A/B/C to right X/Y/Z; bitmask 0–511. Exhaustive bounded search chooses the maximum cardinality and lexicographically smallest ordered pair list on ties. Matches are one-to-one; unused permitted edges are faint, chosen edges are solid.",
+      "versionKey": "7f85bf34571c"
+    },
+    {
+      "slug": "prefix-ledger",
+      "tag": "tw-prefix-ledger",
+      "title": "Prefix Ledger",
+      "serial": "NO.83 • PREFIX-SUM RANGE PROOF",
+      "description": "Edit five signed amounts and select an inclusive range. The actual cumulative totals and exact range sum appear in the original paper ledger, with the slider moving over the end column.",
+      "keys": [
+        "prefix-ledger-frame",
+        "prefix-ledger-mechanism"
+      ],
+      "example": "<tw-prefix-ledger name=\"choice\"></tw-prefix-ledger>",
+      "api": "Five signed integers -9 through 9; start/end zero-based 0–4, normalize orders them. Prefix includes initial zero; sum is prefix[end+1]-prefix[start]. Endpoint edits reconcile the opposite end if crossed.",
+      "versionKey": "4cb87e361050"
+    },
+    {
+      "slug": "remainder-wheel",
+      "tag": "tw-remainder-wheel",
+      "title": "Remainder Wheel",
+      "serial": "NO.84 • LINEAR CONGRUENCE",
+      "description": "Choose coefficient, remainder and modulus. The dark wood wheel marks every exact local solution of a·x ≡ b mod m; the brass pointer turns toward the first solution.",
+      "keys": [
+        "remainder-wheel-frame",
+        "remainder-wheel-mechanism"
+      ],
+      "example": "<tw-remainder-wheel name=\"choice\"></tw-remainder-wheel>",
+      "api": "Coefficient 0–24, remainder 0–24, modulus 2–12. Returns all x from 0 through m−1 satisfying (a*x)%m===b%m. The zero coefficient and impossible cases are handled. Educational arithmetic only, not authentication or cryptography.",
+      "versionKey": "9cce408914a1"
+    },
+    {
+      "slug": "search-caliper",
+      "tag": "tw-search-caliper",
+      "title": "Search Caliper",
+      "serial": "NO.85 • BINARY LOWER BOUND",
+      "description": "Choose a lookup value; the sliding brass loupe follows the final insertion boundary of a real binary search over a fixed sorted collection, with the probe trace visible.",
+      "keys": [
+        "search-caliper-frame",
+        "search-caliper-mechanism"
+      ],
+      "example": "<tw-search-caliper name=\"choice\"></tw-search-caliper>",
+      "api": "Target integer 0–30. Fixed sorted set [2,5,5,9,14,18,24,24]. Standard half-open binary lower bound returns first index with item ≥ target or 8 if absent, with actual visited midpoints. Exact match is separate from insertion index.",
+      "versionKey": "03e6f0eca473"
+    },
+    {
+      "slug": "kernel-press",
+      "tag": "tw-kernel-press",
+      "title": "Kernel Press",
+      "serial": "NO.86 • WEIGHTED STENCIL SUM",
+      "description": "Edit nine actual small values and choose a fixed three-by-three coefficient stencil. The brass press tracks the signed weighted sum, and the signed weighted sum is computed locally.",
+      "keys": [
+        "kernel-press-frame",
+        "kernel-press-mechanism"
+      ],
+      "example": "<tw-kernel-press name=\"choice\"></tw-kernel-press>",
+      "api": "Nine integers −3 through 3 in row-major order; kernel identity(center), cross (center plus four neighbors), horizontal edge (left−1/right+1), or sharpen (center5, orthogonal −1). Output is the exact dot product of nine values with weights, no external image processing.",
+      "versionKey": "b185d6df5bbd"
     }
   ]
 }
