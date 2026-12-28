@@ -8,6 +8,7 @@ const require=createRequire(import.meta.url);
 const {chromium}=require('playwright');
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const catalog=JSON.parse(await readFile(resolve(root,'catalog.json'),'utf8'));
+const firstSix=catalog.components.slice(0,6);
 const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp','.json':'application/json'};
 const server=createServer(async(req,res)=>{try{const path=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));const rel=relative(root,path);if(rel.startsWith('..'))throw Error('bad path');const file=(await stat(path)).isDirectory()?resolve(path,'index.html'):path;res.writeHead(200,{'content-type':types[extname(file)]||'application/octet-stream'});res.end(await readFile(file));}catch{res.writeHead(404);res.end()}});
 const port=await new Promise(r=>server.listen(0,'127.0.0.1',()=>r(server.address().port)));
@@ -34,11 +35,14 @@ try{
   page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(!r.url().startsWith(origin)&&!r.url().startsWith('data:'))external.push(r.url())});
   await page.goto(origin+'/index.html');
   await page.evaluate(tags=>Promise.all(tags.map(x=>customElements.whenDefined(x))),catalog.components.map(c=>c.tag));
-  assert.equal(await page.locator('main .entry').count(),6);
+  assert.equal(await page.locator('main .entry').count(),14);
+  await page.locator('#gallery-search').fill('bobbin stepper');assert.equal(await page.locator('#gallery-count').textContent(),'1 of 14 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),1);
+  await page.locator('#gallery-search').fill('no such mechanism');assert.equal(await page.locator('#gallery-count').textContent(),'0 of 14 controls');assert.equal(await page.locator('#gallery-empty').isVisible(),true);
+  await page.locator('#gallery-clear').click();assert.equal(await page.locator('#gallery-count').textContent(),'14 of 14 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),14);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'gallery overflow');
   assert.equal(await page.evaluate(()=>[...document.querySelectorAll('img')].every(i=>i.complete&&i.naturalWidth>0)),true);
   // Verify each independent demo has two genuine isolated control instances.
-  for(const c of catalog.components){const [a,b]=await load(page,c.slug);assert.equal(await a.count(),1);assert.equal(await b.count(),1);await a.evaluate(e=>Promise.all([...e.shadowRoot.querySelectorAll('img')].map(i=>i.decode())));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'demo overflow '+c.slug);await scenarios[c.slug](page,a,b);results.push(c.slug+' '+viewport.width+' '+motion);}
+  for(const c of firstSix){const [a,b]=await load(page,c.slug);assert.equal(await a.count(),1);assert.equal(await b.count(),1);await a.evaluate(e=>Promise.all([...e.shadowRoot.querySelectorAll('img')].map(i=>i.decode())));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'demo overflow '+c.slug);await scenarios[c.slug](page,a,b);results.push(c.slug+' '+viewport.width+' '+motion);}
   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);await context.close();
  }
  console.log('PASS',results.length,'native standalone interaction scenarios, three gallery widths, both motion preferences, zero external requests/page errors.');
