@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-date-span",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Choose two actual local Gregorian dates and count inclusive calendar days and weekdays. Two separate calendar leaves present the boundaries and a brass marker moves by the resulting span."
+}
