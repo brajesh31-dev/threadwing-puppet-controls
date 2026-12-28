@@ -1,6 +1,6 @@
 # Folio O · native runtime contracts
 
-Eight newly implemented native form-associated controls, independent and dependency-free. The previously verified count remains 110 until hosted gates pass. Every visual effect derives from actual state; local point/label choices are illustrative.
+Eight newly implemented native form-associated controls, independent and dependency-free. All eight Folio O controls passed hosted native browser and Pages gates, bringing the verified live total to 118. Independent live Hanoi Stand and Byte Rail review confirmed actual state and motion. Every visual effect derives from actual state; local point/label choices are illustrative.
 
 ## Hull Frame
 
