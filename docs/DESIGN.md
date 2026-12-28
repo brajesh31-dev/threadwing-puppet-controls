@@ -32,3 +32,7 @@ Separate carved physical objects and blank registration frames prevent duplicate
 
 ## Folio M verified live
 Original separate physical alpha layers and blank frames use shared frame-pixel coordinate plane, with real point, cell, and route markers and independent moving brass pivots, not prepainted duplicate hardware. See [design](folio-m/DESIGN.md).
+
+
+## Folio N candidate
+New independent original physical raster layers are registered to actual frame pixels through the shared SVG plane. Blank interiors prevent duplicate hardware or floating markers. See [design](folio-n/DESIGN.md).
