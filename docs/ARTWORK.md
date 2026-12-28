@@ -16,4 +16,6 @@ Folio F adds a sixth original generated atlas art/original-atlas-f.png, sixteen 
 
 Folio G adds a seventh original generated atlas art/original-atlas-g.png, sixteen independently hashed alpha WebP crops in art/layers-g and exact crop hashes in art/provenance-g.json. Twenty-three inline references match these bytes. [Folio G design](folio-g/DESIGN.md) describes the analytic stage mechanisms. The selected source atlas uses an abstract geometric marker; no earlier unused atlas included. Hosted decode and geometric interactions passed; the Response Cam moving follower was independently visually verified on the live preview.
 
+Folio H adds an eighth original generated atlas art/original-atlas-h.png, sixteen independently hashed alpha WebP crops in art/layers-h and exact crop/hash lineage in art/provenance-h.json. Nineteen inline references match these bytes. [Folio H design](folio-h/DESIGN.md) documents practical stage fittings. Hosted decode, geometric interactions and direct visual verification remain pending.
+
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
