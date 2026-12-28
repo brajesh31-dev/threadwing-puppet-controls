@@ -11,4 +11,4 @@ Folio L: 94 implemented and verified live, 564 passing native scenarios; actual 
 
 Folio M: 102 implemented and verified live after hosted native browser, Pages and CodeQL; actual Route Stage rerouting and Life Stencil evolution verified live. Current target remains 219.
 
-Folio N: 110 implemented and verified deployed/native, 660 native browser cases, 123 direct resource matches; independent manual N visual review and About verification pending. Current target remains 219.
+Folio N: 110 implemented and verified deployed/native, 660 native browser cases, 123 direct resource matches; manual live review of Determinant Slate and Layer Laminate and About count verified. Current target remains 219.
