@@ -40,3 +40,7 @@ New independent original physical raster layers are registered to actual frame p
 
 ## Folio O verified live
 Separate original physical alpha objects use shared frame-pixel registration; the Hanoi disc crop is reused only as four independently moving size-scaled physical images. No data geometry is prepainted on blank frames. See [design](folio-o/DESIGN.md).
+
+
+## Folio P candidate
+New independent physical raster layers share the exact art-coordinate plane. Stationary frames contain no prepainted state; computed marks and independently movable points/lens use actual raster coordinates. See [design](folio-p/DESIGN.md).
