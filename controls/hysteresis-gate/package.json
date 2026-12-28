@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-hysteresis-gate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Move an abstract local signal through two separate thresholds. The brass latch remembers its previous state inside the intervening band, then opens or closes at the corresponding boundary."
+}
