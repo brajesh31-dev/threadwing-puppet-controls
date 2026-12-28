@@ -27,11 +27,13 @@ jobs:
           python3 tests/static-b.py
           python3 tests/static-c.py
           python3 tests/static-d.py
+          python3 tests/static-e.py
           node --check gallery-search.js
           node --check tests/browser.mjs
           node --check tests/browser-b.mjs
           node --check tests/browser-c.mjs
           node --check tests/browser-d.mjs
+          node --check tests/browser-e.mjs
       - run: npm install --no-save --ignore-scripts --package-lock=false --no-audit --no-fund playwright@1.62.1
       - name: Verify using existing hosted Chrome
         run: |
@@ -42,6 +44,7 @@ jobs:
           CHROMIUM_PATH="$browser" node tests/browser-b.mjs
           CHROMIUM_PATH="$browser" node tests/browser-c.mjs
           CHROMIUM_PATH="$browser" node tests/browser-d.mjs
+          CHROMIUM_PATH="$browser" node tests/browser-e.mjs
       - run: python3 tools/build-pages.py
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
