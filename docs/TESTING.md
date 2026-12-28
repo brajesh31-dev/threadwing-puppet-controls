@@ -70,5 +70,5 @@ Folio K includes a 24,542-case independent model suite and 48 passing actual bro
 Folio L includes an 18,218-case independent model suite and 48 passing actual native browser cases; actual frame/anchor geometry, valid native form behavior and two-instance checks are included. All 564 accumulated native scenarios passed at exact source commit `29641be33bea86e13b25e06180c0877a99b397e8`. See [testing](folio-l/TESTING.md).
 
 
-## Folio M candidate
-Folio M includes a 137,748-case independent model suite and 48 prepared actual native browser cases; actual frame/anchor geometry, valid native form behavior and two-instance checks are included. See [testing](folio-m/TESTING.md).
+## Folio M verified live
+Folio M includes a 137,748-case independent model suite and 48 passing actual native browser cases; actual frame/anchor geometry, valid native form behavior and two-instance checks are included. The complete hosted verification passed at exact source commit `b5b3c36acf0e65f6e6c92d1b99b1b0d2e44c53e9`. See [testing](folio-m/TESTING.md).
