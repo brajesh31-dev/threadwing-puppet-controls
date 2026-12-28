@@ -22,4 +22,6 @@ Candidate declarations supplied but not compiled. See component-specific README 
 
 ## Expansion contracts
 
-[Folio B](folio-b/CONTRACTS.md) · [Folio C](folio-c/CONTRACTS.md) · [Folio D](folio-d/CONTRACTS.md) are verified live. [Folio E](folio-e/CONTRACTS.md) adds eight local candidate state contracts awaiting hosted browser verification. Per-control guides and declarations remain the exact source reference.
+[Folio B](folio-b/CONTRACTS.md) · [Folio C](folio-c/CONTRACTS.md) · [Folio D](folio-d/CONTRACTS.md) are verified live. [Folio E](folio-e/CONTRACTS.md) adds eight verified live state contracts. Per-control guides and declarations remain the exact source reference.
+
+[Folio F](folio-f/CONTRACTS.md) adds eight local candidate state contracts awaiting hosted browser verification.
