@@ -1,6 +1,6 @@
 # Folio P · native runtime contracts
 
-Eight newly implemented native form-associated controls, independent and dependency-free. The previously verified collection count is 118 until these hosted gates pass. Every visual effect derives from actual state.
+Eight newly implemented native form-associated controls, independent and dependency-free. The verified live collection count is 126 following the successful hosted checks. Every visual effect derives from actual state.
 
 ## Delimited Folio
 
