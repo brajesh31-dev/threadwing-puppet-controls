@@ -19,6 +19,9 @@ for c in cat['components']:
  layer=next(l for l in p['layers'] if l['slug']==c['slug'] and l['role']=='frame')
  assert f'viewBox="0 0 {layer["width"]} {layer["height"]}" preserveAspectRatio="xMidYMid meet"' in template
  assert '<image class="mechanism"' in template and 'object-fit:contain' in template and '.plot{left:2%;top:4%;width:96%;height:92%' in template
+ # Preserve the gallery's public .entry namespace: Playwright locators pierce open shadow roots.
+ assert '.plot .entry' not in template and not re.search(r"class(?:Name)?\s*[:=]\s*['\"]entry['\"]",s),c['slug']+' shadow gallery-class collision'
+ if c['slug']=='determinant-slate':assert '.plot .matrix-value' in template and "class:'matrix-value'" in s
  assert {hashlib.sha256(base64.b64decode(x)).hexdigest() for x in art}=={l['sha256'] for l in p['layers'] if l['slug']==c['slug']}
  clean=re.sub(r'data:image/webp;base64,[A-Za-z0-9+/=]+','',s)
  assert not re.search(r'(?m)^\s*import\b|\bimport\s*\(|\b(fetch|AudioContext|XMLHttpRequest|WebSocket)\s*\(',clean)
