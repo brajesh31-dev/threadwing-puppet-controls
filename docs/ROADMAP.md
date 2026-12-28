@@ -51,5 +51,5 @@ The fixed 219 target remains; 102 implemented and verified live. Folio M adds ei
 The fixed 219 target remains; 110 implemented and verified live. Folio N adds eight controls verified by hosted native Chrome, Pages, CodeQL and exact public responses. Independent manual live visual review of Determinant Slate and Layer Laminate and the repository About count were subsequently verified. 109 distinct controls remain on the roadmap.
 
 
-## Folio O candidate
-The fixed 219 target remains; 118 implemented, 110 verified live. Folio O adds eight candidates; the verified count changes only after hosted browser and Pages gates.
+## Folio O verified live
+The fixed 219 target remains; 118 implemented and verified live. Folio O adds eight controls verified by native Chrome, Pages, CodeQL, direct exact public responses and independent live Hanoi Stand and Byte Rail review. 101 controls remain on the roadmap.
