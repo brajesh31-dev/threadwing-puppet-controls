@@ -28,3 +28,7 @@ Original walnut, linen, slate and brass objects have no prepainted duplicate nod
 
 ## Folio L verified live
 Separate carved physical objects and blank registration frames prevent duplicate ghost hardware; stage material pivots are fitted to the original decoded raster geometry, with actual model marks in the same plane. See [design](folio-l/DESIGN.md).
+
+
+## Folio M candidate
+Original separate physical alpha layers and blank frames use shared frame-pixel coordinate plane, with real point, cell, and route markers and independent moving brass pivots, not prepainted duplicate hardware. See [design](folio-m/DESIGN.md).
