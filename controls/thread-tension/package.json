@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-thread-tension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "A native percentage range that winds the rope onto a brass wheel and lifts a carved counterweight. Actual optical stage height follows the chosen value.",
+  "types": "./index.d.ts"
+}
