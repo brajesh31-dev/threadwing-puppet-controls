@@ -5,7 +5,7 @@ from xml.etree.ElementTree import Element,SubElement,tostring
 root=Path(__file__).resolve().parents[1];out=root/'_site';base='https://brajesh31-dev.github.io/threadwing-puppet-controls/'
 assert not out.exists()
 out.mkdir()
-for name in ('gallery.css','gallery-search.js','catalog.json','catalog-expansion-b.json','catalog-expansion-c.json','catalog-expansion-d.json','catalog-expansion-e.json','catalog-expansion-f.json','catalog-expansion-g.json','catalog-expansion-h.json','catalog-expansion-i.json','catalog-expansion-j.json','catalog-expansion-k.json','catalog-expansion-l.json','catalog-expansion-m.json','catalog-expansion-n.json','catalog-expansion-o.json','README.md','NOTICE.md'):
+for name in ('gallery.css','gallery-search.js','catalog.json','catalog-expansion-b.json','catalog-expansion-c.json','catalog-expansion-d.json','catalog-expansion-e.json','catalog-expansion-f.json','catalog-expansion-g.json','catalog-expansion-h.json','catalog-expansion-i.json','catalog-expansion-j.json','catalog-expansion-k.json','catalog-expansion-l.json','catalog-expansion-m.json','catalog-expansion-n.json','catalog-expansion-o.json','catalog-expansion-p.json','README.md','NOTICE.md'):
     shutil.copyfile(root/name,out/name)
 for name in ('docs','controls'):
     shutil.copytree(root/name,out/name)
@@ -23,7 +23,8 @@ shutil.copytree(root/'art/layers-l',out/'art/layers-l')
 shutil.copytree(root/'art/layers-m',out/'art/layers-m')
 shutil.copytree(root/'art/layers-n',out/'art/layers-n')
 shutil.copytree(root/'art/layers-o',out/'art/layers-o')
-for name in ('provenance.json','provenance-b.json','provenance-c.json','provenance-d.json','provenance-e.json','provenance-f.json','provenance-g.json','provenance-h.json','provenance-i.json','provenance-j.json','provenance-k.json','provenance-l.json','provenance-m.json','provenance-n.json','provenance-o.json'):
+shutil.copytree(root/'art/layers-p',out/'art/layers-p')
+for name in ('provenance.json','provenance-b.json','provenance-c.json','provenance-d.json','provenance-e.json','provenance-f.json','provenance-g.json','provenance-h.json','provenance-i.json','provenance-j.json','provenance-k.json','provenance-l.json','provenance-m.json','provenance-n.json','provenance-o.json','provenance-p.json'):
     shutil.copyfile(root/'art'/name,out/'art'/name)
 catalog=json.loads((root/'catalog.json').read_text());assert len(catalog['components'])==catalog['implemented']
 def meta(src,title,desc,url):
