@@ -48,5 +48,5 @@ Original transparent 1536×1024 atlas has 16 inspected lossless RGBA material la
 Original transparent 1536×1024 atlas has sixteen inspected lossless RGBA material layers: carved frames, brass nib, tray, thread shuttle, maple/brass disc, engraving punch, enamel pointer, ivory keycap and slider. A first matte atlas was rejected; all used artwork is isolated alpha. See [provenance](../art/provenance-o.json).
 
 
-## Folio P candidate
+## Folio P verified live
 Original transparent 1536×1024 atlas has sixteen inspected exact RGBA material layers. Blank carved frames pair with opener, enamel label carrier, brass/copper nibs, shuttle, spool, jeweled indicator and magnifier. See [provenance](../art/provenance-p.json).
