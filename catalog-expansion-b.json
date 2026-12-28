@@ -2,7 +2,7 @@
   "target": 219,
   "priorLive": 6,
   "expansionImplemented": 8,
-  "expansionLive": 0,
+  "expansionLive": 8,
   "components": [
     {
       "slug": "bobbin-stepper",
