@@ -1,6 +1,6 @@
 # Next distinct controls
 
-Target 219 selected once. Six verified live in the first workshop batch; eight additional Folio B mechanisms implemented and awaiting exact hosted verification, for fourteen implemented total. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented in Folio B (verification pending)
+Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen total. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
 Bobbin Stepper, Joint Window, Pose Rack, Stage Hatch, Cue Ribbon, Mask Archive, Cord Ledger and Script Scroll. Each is a native control with a different local state contract.
 
 ### Subsequent candidates (not implemented)
