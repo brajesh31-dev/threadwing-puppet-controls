@@ -1,2 +1,2 @@
 Threadwing Puppet Controls
-Target: 219 original independent controls; selected once. Current source candidate: 118 implemented, 110 verified live across Folios A–N, eight Folio O pending hosted verification. No registry publication or new distribution grant.
+Target: 219 original independent controls; selected once. Current verified preview: 118 implemented and verified live across Folios A–O, 101 remaining on the roadmap. No registry publication or new distribution grant.
