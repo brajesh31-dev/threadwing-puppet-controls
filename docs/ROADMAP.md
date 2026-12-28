@@ -29,3 +29,7 @@ Each needs standalone module, original art provenance, functional keyboard/touch
 
 ## Folio I verified live
 Current collection 70 implemented and verified live, fixed 219 target. Eight reconstructed controls passed hosted native/Pages and visual gates.
+
+
+## Folio J candidate
+The fixed 219 target remains; 78 implemented, 70 verified live. Folio J adds eight candidates, but the verified count does not change until the hosted browser and Pages gates pass.
