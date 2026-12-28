@@ -84,3 +84,7 @@ Folio O includes a 140,522-case independent model suite and 48 passing actual na
 
 ## Folio P verified live
 Folio P includes a 114,785-case independent model suite and 48 actual native browser cases in the successful hosted suite; frame/anchor geometry, native form validity and two-instance checks. See [testing](folio-p/TESTING.md).
+
+
+## Folio Q candidate
+Folio Q passes 19,844 independent model cases and prepares 48 actual native browser scenarios at three widths and both motion modes; actual geometry, native form and two-instance checks. See [testing](folio-q/TESTING.md).
