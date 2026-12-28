@@ -26,3 +26,7 @@ Folio M uses named native fields/buttons, aria-pressed and textual computation, 
 
 ## Folio N verified live
 Folio N uses native labeled inputs/selects/buttons, pressed states, textual computed results and native validity for impossible segmentation, disabled omission and reduced motion. Dot Cell is a basic training pattern, not an assistive-device or translation claim. See [accessibility](folio-n/ACCESSIBILITY.md).
+
+
+## Folio O candidate
+Folio O uses native labeled fields/buttons, pressed states, textual results, native Nonogram and Key Rack validity, local keyboard preview only, disabled form omission and reduced motion. See [accessibility](folio-o/ACCESSIBILITY.md).
