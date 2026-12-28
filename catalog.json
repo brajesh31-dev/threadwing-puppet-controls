@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 22,
+  "implemented": 30,
   "live": 22,
   "components": [
     {
@@ -303,6 +303,110 @@
         "projector"
       ],
       "contract": "Three allowed motifs; bounded independent history of20. Commit distinct value, undo/redo move cursor, later commit truncates forward revisions. Silent programmatic value/reset reinitializes revision history. Form current motif; local decoration only."
+    },
+    {
+      "slug": "pegboard-layout",
+      "tag": "tw-pegboard-layout",
+      "title": "Pegboard Layout",
+      "serial": "NO.23 \u2022 POSITION BOARD",
+      "description": "Fill or clear real cells in a tiny 3\u00d73 workshop board. Each carved peg seats in its actual coordinate; the grid enforces a four-peg capacity.",
+      "example": "<tw-pegboard-layout name=\"choice\"></tw-pegboard-layout>",
+      "assets": [
+        "pegboard",
+        "peg"
+      ],
+      "contract": "Sorted unique coordinate set A1\u2013C3, maximum four; invalid keys ignored. Native checkboxes enforce capacity; diagonal assigns exact pattern, clear empties. JSON form list, no actual occupancy/reservation."
+    },
+    {
+      "slug": "shortcut-key",
+      "tag": "tw-shortcut-key",
+      "title": "Shortcut Key",
+      "serial": "NO.24 \u2022 KEYCAP CAPTURE",
+      "description": "Capture a single local synthetic keyboard shortcut. Ivory keycaps physically settle into the typewriter display as the actual modifier and key are recorded.",
+      "example": "<tw-shortcut-key name=\"choice\"></tw-shortcut-key>",
+      "assets": [
+        "keyboard",
+        "keycap"
+      ],
+      "contract": "Canonical local shortcut label: optional Ctrl, Alt, Shift in fixed order plus one ASCII letter/digit, or empty. Capture only while focused on the explicit record button; Escape/blur/disable cancels, meta and unsupported key ignored. No actual command binding or execution. Touch users can use sample/clear; full arbitrary capture requires keyboard. Form string."
+    },
+    {
+      "slug": "unit-gauge",
+      "tag": "tw-unit-gauge",
+      "title": "Unit Gauge",
+      "serial": "NO.25 \u2022 DECIMAL PROOF",
+      "description": "Enter a precise local model length in two units. The same canonical millimetre value is retained when units switch; the brass needle shows that actual value.",
+      "example": "<tw-unit-gauge name=\"choice\"></tw-unit-gauge>",
+      "assets": [
+        "gauge",
+        "needle"
+      ],
+      "contract": "Canonical mm decimal in 0\u2013100 quantized to 0.1 mm; unit is display mm/cm. Native number input gives displayed amount with factor 10 in cm. Unit switch keeps canonical length exact; JSON form pair. Toy geometry only."
+    },
+    {
+      "slug": "label-proof",
+      "tag": "tw-label-proof",
+      "title": "Label Proof",
+      "serial": "NO.26 \u2022 LOCAL LABEL PRESS",
+      "description": "Validate a short synthetic label code. The paper tag receives an ink mark only when the current value conforms to the exact local format; invalid values fail native form constraint validation.",
+      "example": "<tw-label-proof name=\"choice\"></tw-label-proof>",
+      "assets": [
+        "stamp",
+        "tag"
+      ],
+      "contract": "String capped at 12 UTF-16 units. Valid iff uppercase ASCII two letters + hyphen + three digits, not a credential. Invalid form constraint via ElementInternals, form value still raw bounded text (FormData construction alone does not validate). No markup injection: literal textContent. Native input events commit as edits. Disabled clears validation constraint."
+    },
+    {
+      "slug": "workshop-sort",
+      "tag": "tw-workshop-sort",
+      "title": "Workshop Sort",
+      "serial": "NO.27 \u2022 NESTED SORT BOX",
+      "description": "Choose a genuine two-level catalog branch. Changing the destination compartment resets its dependent prop choice to the first valid entry; the separate carved token seats in the matching box.",
+      "example": "<tw-workshop-sort name=\"choice\"></tw-workshop-sort>",
+      "assets": [
+        "sortbox",
+        "token"
+      ],
+      "contract": "Whitelist pairs wood\u2192peg/spindle, cloth\u2192ribbon/drape, paper\u2192tag/folio. Group change resets to first item; item change restricted to group. Invalid pair normalizes. JSON form object; no stock or purchase."
+    },
+    {
+      "slug": "hanging-priority",
+      "tag": "tw-hanging-priority",
+      "title": "Hanging Priority",
+      "serial": "NO.28 \u2022 MOVABLE LABEL RACK",
+      "description": "Order four fixed rehearsal labels by actual priority. Moving an item up or down swaps it with its adjacent neighbor; every tag physically changes position in the hanging rack.",
+      "example": "<tw-hanging-priority name=\"choice\"></tw-hanging-priority>",
+      "assets": [
+        "rack",
+        "label"
+      ],
+      "contract": "Always complete permutation of props/cloth/paper/light: invalid entries ignored, duplicates removed, missing fixed items appended. Native per-row swaps, real DOM order, focus restored to a usable button of moved row. Restore default; JSON form. Different from Cue Ribbon: fixed complete permutation, no additions/removal."
+    },
+    {
+      "slug": "branch-gate",
+      "tag": "tw-branch-gate",
+      "title": "Branch Gate",
+      "serial": "NO.29 \u2022 REHEARSAL ROUTING",
+      "description": "Follow a guarded three-stage local rehearsal sequence. Choose a scenery branch, explicitly acknowledge the review, then finish; backtracking resets the review guard and never accepts a skipped phase.",
+      "example": "<tw-branch-gate name=\"choice\"></tw-branch-gate>",
+      "assets": [
+        "gate",
+        "scene"
+      ],
+      "contract": "Phase 0 choose,1 review,2 finish; only grove/room. Native advancement guarded by branch/review, back resets guard, programmatically invalid phase normalized to reachable state. JSON form object. Unlike checklist, only current phase displayed; explicit transitions and branch choice. No real approval or communication."
+    },
+    {
+      "slug": "craft-rubric",
+      "tag": "tw-craft-rubric",
+      "title": "Craft Rubric",
+      "serial": "NO.30 \u2022 STAR PROOF",
+      "description": "Score three independent fictional design criteria from zero to three. Each earned carved star physically appears and the normalized aggregate of all criteria is shown.",
+      "example": "<tw-craft-rubric name=\"choice\"></tw-craft-rubric>",
+      "assets": [
+        "star",
+        "base"
+      ],
+      "contract": "Three independent integer ratings 0\u20133; total is real sum 0\u20139, visual stars and integer percentage derived. Native radio group selection and JSON form tuple. No actual personnel, product or performance rating."
     }
   ]
 }
