@@ -30,3 +30,7 @@ Glaze clip follows top layer; cutter follows actual word break; marker follows m
 
 ## Folio O verified live
 Hull nib follows actual vertex; tray follows selected count; shuttle follows leading probability state; each physical disc independently moves; engraving punch follows first run mismatch; pointed nib follows actual product cell; ivory key follows local preview/conflict; brass slider follows byte order.
+
+
+## Folio P candidate
+Opener follows actual separator; rack marker follows newest label; nearest nib follows actual nearest point; root compass follows first visible real root; traversal shuttle follows final visited label; flow spool follows maximum total; binary16 slider follows exponent; lens follows first matched grid cell.
