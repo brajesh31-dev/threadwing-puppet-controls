@@ -30,3 +30,7 @@ Original transparent 1536×1024 atlas has 16 separate inspected independent wood
 
 ## Folio K verified live
 Original 1536×1024 transparent atlas has sixteen inspected lossless RGBA material layers, blank stationary frames and separate movable original parts. Actual stage overlays share each measured frame pixel plane and centered contain registration. See [provenance](../art/provenance-k.json).
+
+
+## Folio L candidate
+Original transparent 1536×1024 atlas has sixteen inspected exact lossless RGBA material layers. Blank stationary frames include paper, slate, felt, linen, dark wood, and independent moveable parts registered in exact raster coordinates. See [provenance](../art/provenance-l.json).
