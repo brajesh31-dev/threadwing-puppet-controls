@@ -1,0 +1,5 @@
+# Folio O · accessible native state and forms
+
+Frame has empty alt and decorative material SVG is aria-hidden; meaningful data appears in visible labeled native controls and live textual output. The eligible prop and row-cell toggles expose aria-pressed. Native Nonogram and Key Rack validity anchors the first relevant button or duplicate field. Hanoi origin/destination use native selects and the move button is disabled when the actual move is illegal. Key Rack permits native selection or an unmodified A–Z key only in the focused local try selector; it previews a fictional action, never a global shortcut or destructive operation. No modifier activation is intercepted.
+
+JSON form state is canonical, disabled controls omit it, reset restores initial value silently, and reduced motion retains the physical outcome. Color is not the only indicator: geometry coordinates, scores, fractions, stack order, runs, matrix values, conflicts and byte values are textual. No external data or services. Actual accessibility across all assistive technologies requires independent assessment.
