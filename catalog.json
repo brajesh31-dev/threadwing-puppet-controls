@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 6,
+  "implemented": 14,
   "live": 6,
   "components": [
     {
@@ -91,6 +91,115 @@
       ],
       "example": "<tw-curtain-wind-timer name=\"timer\" duration=\"15\"></tw-curtain-wind-timer>",
       "contract": "Integer duration 5\u201360 sec, elapsed readonly ms, running readonly, start/pause/reset explicit methods emit action events. Completion emits finish once; disconnect/disable silently freeze; no autoplay/sound. Form value elapsed whole seconds."
+    },
+    {
+      "slug": "bobbin-stepper",
+      "tag": "tw-bobbin-stepper",
+      "title": "Bobbin Stepper",
+      "serial": "NO.07 \u2022 SPOOL RACK",
+      "description": "Step a bounded count of decorative coils; a real stack grows around a carved bobbin, with separate increment and decrement controls.",
+      "example": "<tw-bobbin-stepper name=\"bobbin\" value=\"3\"></tw-bobbin-stepper>",
+      "assets": [
+        "bobbin",
+        "coil"
+      ],
+      "contract": "Integer value 0\u201312 (round/clamp; invalid defaults to 3), disabled, threadwing-change {value,previous,action: wind|remove|reset}. Programmatic/initial writes silent; user step updates count and rendered ring nodes, Reset zero, form reset first connected initial. Buttons native keyboard/touch; disabled boundaries. Actual output is local count, not physical machinery."
+    },
+    {
+      "slug": "joint-window",
+      "tag": "tw-joint-window",
+      "title": "Joint Window",
+      "serial": "NO.08 \u2022 DUAL LIMIT TRACK",
+      "description": "Select a noncrossing interval by moving two brass stop markers. Both actual values govern the open length between independent stage joints.",
+      "example": "<tw-joint-window name=\"window\" low=\"20\" high=\"80\"></tw-joint-window>",
+      "assets": [
+        "track",
+        "stop"
+      ],
+      "contract": "Value pair [low,high] normalized 0\u2013100 sorted, fresh array; low/high setters clamp to peer. Native range input updates each endpoint, threadwing-input for intermediate, threadwing-change on commit with {value,previous,endpoint,span}. Programmatic writes silent; form JSON pair; reset initial. No real positioning/navigation."
+    },
+    {
+      "slug": "pose-rack",
+      "tag": "tw-pose-rack",
+      "title": "Pose Rack",
+      "serial": "NO.09 \u2022 REHEARSAL PEGS",
+      "description": "Choose up to two decorative puppet poses; each checked puppet physically rises in its own rack, unavailable options stay out of the actual multi-selection.",
+      "example": "<tw-pose-rack name=\"poses\" value=\"bow\"></tw-pose-rack>",
+      "assets": [
+        "bow",
+        "wide",
+        "seated",
+        "rack"
+      ],
+      "contract": "Unique ordered choices bow/wide/seated, max2; unavailable array/attribute removes options; disabled native checkboxes; programmatic writes silent, form JSON array. Selection and clear emit cloned previous/value. Clear returns focus to first enabled checkbox. Initial defaults bow; reset first connection value."
+    },
+    {
+      "slug": "stage-hatch",
+      "tag": "tw-stage-hatch",
+      "title": "Stage Hatch",
+      "serial": "NO.10 \u2022 INSPECTION DOOR",
+      "description": "Open the carved inspection hatch to reveal actual host-owned content. The hatch moves independently and controls an accessible slotted disclosure panel.",
+      "example": "<tw-stage-hatch><p>Local fictional scene note.</p><button type=\"button\">Inspect paper label</button></tw-stage-hatch>",
+      "assets": [
+        "hatch",
+        "drawer"
+      ],
+      "contract": "Boolean open property/attribute and value, disabled. User activation emits threadwing-change {value:boolean,previous:boolean}. Real hidden slotted panel; when collapsing while focus is inside slotted content, move focus to labeled toggle. No form association because a disclosure is not a successful form control. No access-control claim."
+    },
+    {
+      "slug": "cue-ribbon",
+      "tag": "tw-cue-ribbon",
+      "title": "Cue Ribbon",
+      "serial": "NO.11 \u2022 CUE STRIP",
+      "description": "Build a short unique fictional cue sequence. Actual ribbon cards drop onto brass pegs as list entries are added; remove or undo individual edits.",
+      "example": "<tw-cue-ribbon name=\"ribbon\" value=\"reveal\"></tw-cue-ribbon>",
+      "assets": [
+        "ribbon",
+        "pin",
+        "rack"
+      ],
+      "contract": "Ordered unique list reveal/salute/shift/dim, at most four, add via select, remove and clear, capped 30 accepted snapshots for Undo; programmatic value clears history. User event {value,previous,action,id}, clones both arrays; form JSON. Empty/full/duplicate controls disabled, remove/undo focus recovery."
+    },
+    {
+      "slug": "mask-archive",
+      "tag": "tw-mask-archive",
+      "title": "Mask Archive",
+      "serial": "NO.12 \u2022 PAINTED CABINET",
+      "description": "Find hand-painted masks by the actual query and color family. Only matching props remain on the cabinet shelf; select one real identity.",
+      "example": "<tw-mask-archive name=\"mask\"></tw-mask-archive>",
+      "assets": [
+        "sage-mask",
+        "rust-mask",
+        "blue-mask",
+        "drawer"
+      ],
+      "contract": "Value grove/ember/twilight or empty, query capped80 characters, tone all/sage/rust/slate, matches readonly array. Filters preserve selection when hidden. User choice event threadwing-change {value,previous}; filter event threadwing-filter {query,tone,matches}; programmatic setters silent. Form selected ID or omitted; reset initial choice and clear filters."
+    },
+    {
+      "slug": "cord-ledger",
+      "tag": "tw-cord-ledger",
+      "title": "Cord Ledger",
+      "serial": "NO.13 \u2022 TWIN DRAWERS",
+      "description": "Allocate a conserved pool of decorative thread loops between two drawers. A transfer moves one real item; total stays fixed, both counts remain visible.",
+      "example": "<tw-cord-ledger name=\"cords\" value=\"6\" total=\"12\"></tw-cord-ledger>",
+      "assets": [
+        "drawer",
+        "coil"
+      ],
+      "contract": "Integer total 1\u201324, value left 0\u2013total (right derived); accepted transfer updates conserved state, action left/right/reset and previous left. Form JSON left/right/total; programmatic silent, reset equal floor; form reset exact first-connected. At most24 original coil images across drawer pairs. No real currency or resource transaction."
+    },
+    {
+      "slug": "script-scroll",
+      "tag": "tw-script-scroll",
+      "title": "Script Scroll",
+      "serial": "NO.14 \u2022 REHEARSAL TEXT",
+      "description": "Edit a bounded fictional cue note. A parchment card physically unrolls as the actual local text grows; text length, preview and value remain native.",
+      "example": "<tw-script-scroll name=\"script\" value=\"Quiet rehearsal\" limit=\"120\"></tw-script-scroll>",
+      "assets": [
+        "scroll",
+        "pin"
+      ],
+      "contract": "Bounded string value and limit integer 1\u2013200. Raw host input limited to 2048 UTF-16 units before segmentation; Intl.Segmenter grapheme fallback Array.from code points, not guaranteed graphemes. Native textarea input emits threadwing-input; commit or Clear emits threadwing-change {value,previous,count,limit}. Programmatic writes silent, form value local text; no files/network messages. Reset initial normalized value."
     }
   ]
 }
