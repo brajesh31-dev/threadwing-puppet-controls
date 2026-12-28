@@ -25,7 +25,31 @@ const scenarios={
  await capture(a);await a.locator('#width').fill('73');await a.locator('#width').press('Tab');assert.deepEqual(await state(a),{width:74,height:37,locked:true});assert.deepEqual(await state(b),{width:60,height:30,locked:true});assert.deepEqual(JSON.parse(await form(a)),{width:74,height:37,locked:true});await a.locator('#height').fill('90');await a.locator('#height').press('Tab');assert.deepEqual(await state(a),{width:100,height:50,locked:true});await activate(page,a.getByRole('checkbox',{name:'Lock 2:1 ratio'}));await a.locator('#height').fill('83');await a.locator('#height').press('Tab');assert.deepEqual(await state(a),{width:100,height:83,locked:false});await a.getByRole('checkbox',{name:'Lock 2:1 ratio'}).focus();await page.keyboard.press('Space');assert.deepEqual(await state(a),{width:100,height:50,locked:true});assert.equal(await a.locator('.dimensions').textContent(),'100 × 50');assert.equal((await eventList(a)).length,5);
 },
 'fraction-wheel':async(page,a,b)=>{
- await capture(a);assert.deepEqual(await state(a,'reduced'),[3,4]);await activate(page,a.getByRole('button',{name:'Reduce fraction'}));assert.deepEqual(await state(a),[3,4]);assert.deepEqual(await state(b),[6,8]);assert.equal(await form(a),'[3,4]');assert.ok(await a.getByRole('button',{name:'Reduce fraction'}).isDisabled());assert.equal(await a.evaluate(e=>e.shadowRoot.activeElement?.id),'n');await a.locator('#d').fill('2');await a.locator('#d').press('Tab');assert.deepEqual(await state(a),[2,2]);await a.locator('#n').fill('0');await a.locator('#n').press('Tab');assert.deepEqual(await state(a,'reduced'),[0,1]);await a.getByRole('button',{name:'Reduce fraction'}).focus();await page.keyboard.press('Enter');assert.deepEqual(await state(a),[0,1]);await a.evaluate(e=>e.value=[99,0]);assert.deepEqual(await state(a),[1,1]);assert.equal((await eventList(a)).length,4);
+ // Actual painted sector regression: every quarter including empty/full; verify the
+ // browser-resolved color stop angles, concentric square geometry and topmost hits.
+ const assertSector=async(n,d)=>{
+  await a.evaluate((e,v)=>e.value=v,[n,d]);await a.locator('.stage').scrollIntoViewIfNeeded();
+  const visual=await a.evaluate(e=>{const s=e.shadowRoot,fill=s.querySelector('.fill'),dial=s.querySelector('.dial'),orbit=s.querySelector('.pointer-orbit'),read=s.querySelector('.readout'),stage=s.querySelector('.stage');const f=fill.getBoundingClientRect(),b=dial.getBoundingClientRect(),r=read.getBoundingClientRect();const css=getComputedStyle(fill),point=(rect)=>s.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2);return {gradient:css.backgroundImage,sweep:getComputedStyle(stage).getPropertyValue('--sweep').trim(),borderRadius:css.borderRadius,zFill:Number(css.zIndex),zDial:Number(getComputedStyle(dial).zIndex),zOrbit:Number(getComputedStyle(orbit).zIndex),zRead:Number(getComputedStyle(read).zIndex),fill:[f.x,f.y,f.width,f.height],dial:[b.x,b.y,b.width,b.height],read:[r.x,r.y,r.width,r.height],fillTop:point(f)===fill,readTop:point(r)===read,readout:read.textContent}});
+  const sweep=360*n/d;
+  assert.match(visual.gradient,/^conic-gradient/);
+  const stops=[...visual.gradient.matchAll(/(rgba?\([^)]*\))\s*(-?[\d.]+)(deg|%)/g)].map(m=>({color:m[1],angle:Number(m[2])*(m[3]==='%'?3.6:1)}));
+  assert.equal(stops.length,4,visual.gradient);
+  assert.deepEqual(stops.map(x=>x.angle),[0,sweep,sweep,360]);
+  assert.equal(stops[0].color,stops[1].color);assert.equal(stops[2].color,stops[3].color);assert.notEqual(stops[0].color,stops[2].color);
+  assert.equal(visual.sweep,sweep+'deg');assert.equal(visual.borderRadius,'50%');
+  assert.ok(visual.zDial<visual.zFill&&visual.zFill<visual.zOrbit&&visual.zOrbit<visual.zRead);
+  const [x,y,w,h]=visual.fill,[dx,dy,dw,dh]=visual.dial,[rx,ry,rw,rh]=visual.read;
+  assert.ok(w>0&&Math.abs(w-h)<1.5&&Math.abs(dw-dh)<1.5,'face and sector must be circular');
+  assert.ok(Math.abs(w/dw-.64)<.02&&Math.abs(x+w/2-(dx+dw/2))<1.5&&Math.abs(y+h/2-(dy+dh/2))<1.5,'sector must be centered and inside original carved face');
+  assert.ok(ry>=dy+dh-1&&rw>0&&rh>0,'readout must sit below dial');
+  assert.ok(visual.fillTop&&visual.readTop,'actual hit-tested sector and readable label must not be occluded');
+  assert.equal(visual.readout,n+' / '+d+' · '+(100*n/d).toFixed(1)+'%');
+  assert.equal(await form(a),JSON.stringify([n,d]));
+ };
+ await capture(a);for(const n of [0,1,2,3,4])await assertSector(n,4);
+ assert.equal((await eventList(a)).length,0,'silent host updates');
+ await a.evaluate(e=>e.value=[6,8]);
+ assert.deepEqual(await state(a,'reduced'),[3,4]);await activate(page,a.getByRole('button',{name:'Reduce fraction'}));assert.deepEqual(await state(a),[3,4]);assert.deepEqual(await state(b),[6,8]);assert.equal(await form(a),'[3,4]');assert.ok(await a.getByRole('button',{name:'Reduce fraction'}).isDisabled());assert.equal(await a.evaluate(e=>e.shadowRoot.activeElement?.id),'n');await a.locator('#d').fill('2');await a.locator('#d').press('Tab');assert.deepEqual(await state(a),[2,2]);await a.locator('#n').fill('0');await a.locator('#n').press('Tab');assert.deepEqual(await state(a,'reduced'),[0,1]);await a.getByRole('button',{name:'Reduce fraction'}).focus();await page.keyboard.press('Enter');assert.deepEqual(await state(a),[0,1]);await a.evaluate(e=>e.value=[99,0]);assert.deepEqual(await state(a),[1,1]);assert.equal((await eventList(a)).length,4);
 },
 'tray-assignment':async(page,a,b)=>{
  await capture(a);await a.getByRole('combobox',{name:'Prop A'}).selectOption('2');assert.deepEqual(await state(a),[2,1,3]);assert.deepEqual(await state(b),[1,2,3]);assert.equal(await form(a),'[2,1,3]');assert.equal(await a.locator('b[data-prop="1"]').evaluate(e=>e.style.getPropertyValue('--slot')),'1');await a.getByRole('combobox',{name:'Prop C'}).selectOption('2');assert.deepEqual(await state(a),[3,1,2]);await activate(page,a.getByRole('button',{name:'Restore sockets'}));assert.deepEqual(await state(a),[1,2,3]);await a.evaluate(e=>e.value=[2,2,3]);assert.deepEqual(await state(a),[1,2,3]);assert.equal((await eventList(a)).length,3);
