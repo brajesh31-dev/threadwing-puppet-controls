@@ -1,0 +1,1 @@
+Original Threadwing candidate module, generated original embedded raster layers with provenance at repository art/provenance.json. This is private development material; registry and redistribution remain held pending review of code and embedded artwork rights. No external sources, franchise artwork, trademarks or audio are included.
