@@ -1,7 +1,7 @@
 {
   "target": 219,
   "implemented": 110,
-  "live": 102,
+  "live": 110,
   "components": [
     {
       "slug": "puppet-salute",
