@@ -22,3 +22,7 @@ Initial value: `21`. Set a different value with the native element's `value` pro
 Original generated transparent wood/brass atlas crops are embedded in the standalone source. The decorative frame does not receive pointer events; actual state indicators sit in an explicit higher paint layer and use normal native inputs. Motion is a local visualization, not a physical measurement or service. Reduced motion reduces decorative transitions to near zero. Keyboard controls retain focus and each input has a visible label and live textual state.
 
 No runtime dependencies, network calls, audio, real external service, private data, or registry availability. This is a newly authored source candidate; hosted tests and publication must be independently verified before calling it live. No license grant is asserted.
+
+## Material registration
+
+The independently painted walnut board is exactly 354 × 243 pixels. The SVG native coordinate plane shares its centered contain-fit box. Cord endpoints are registered to the four actual brass grommet centers (64, 73), (288, 73), (64, 173), (288, 173), while small thread knots sit inside occupied holes and etched labels sit to the outer side. Empty holes remain visibly inactive. The shuttle travels below the lower pegs so it never obscures the graph. Browser verification compares the decoded artwork and actual endpoint/label hit geometry at each test viewport.
