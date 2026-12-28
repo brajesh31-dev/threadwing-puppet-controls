@@ -29,3 +29,6 @@ Candidate declarations supplied but not compiled. See component-specific README 
 [Folio G](folio-g/CONTRACTS.md) adds eight verified live state contracts.
 
 [Folio H](folio-h/CONTRACTS.md) adds eight verified live state contracts.
+
+## Folio I candidate
+Eight new form-associated custom elements cover stable priority, lossless run encoding, synthetic check digits, monotonic stopwatch/laps, constrained allocation, circular pointer angle, Unicode token indexing, and deterministic LCS. All have cloned value assignments, form state and native event contracts; see [actual APIs](folio-i/CONTRACTS.md).
