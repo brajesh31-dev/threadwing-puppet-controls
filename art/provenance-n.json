@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-n.png",
+  "sha256": "fe478efe7508052994e4eafeb02f42b7a7efb5e4d0f6a82e6d2828a2a74ab6f3",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio N. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. Newly authored Folio N source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-n.py",
+  "layers": [
+    {
+      "file": "art/layers-n/layer-laminate-frame.webp",
+      "slug": "layer-laminate",
+      "role": "frame",
+      "sha256": "fd5dc564815eb244622e3ea60cc6bfcae18db688ebd28150da33e6dc270a1f5c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 424,
+      "height": 238,
+      "atlasBox": [
+        17,
+        11,
+        441,
+        249
+      ]
+    },
+    {
+      "file": "art/layers-n/layer-laminate-mechanism.webp",
+      "slug": "layer-laminate",
+      "role": "mechanism",
+      "sha256": "1b475274230c102727d39100f76f91e1ea6c501492fbaa0f39ff6164140fa895",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 198,
+      "height": 238,
+      "atlasBox": [
+        483,
+        6,
+        681,
+        244
+      ]
+    },
+    {
+      "file": "art/layers-n/token-segmentation-frame.webp",
+      "slug": "token-segmentation",
+      "role": "frame",
+      "sha256": "e7215c8b00b9799472d53106f69429994b2f1f1d3f2ffd930b662502c83511e4",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 404,
+      "height": 239,
+      "atlasBox": [
+        734,
+        11,
+        1138,
+        250
+      ]
+    },
+    {
+      "file": "art/layers-n/token-segmentation-mechanism.webp",
+      "slug": "token-segmentation",
+      "role": "mechanism",
+      "sha256": "1d44858e422631ce94925705710990aaf4b731a9869592c510966e111a8cb810",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 391,
+      "height": 137,
+      "atlasBox": [
+        1140,
+        64,
+        1531,
+        201
+      ]
+    },
+    {
+      "file": "art/layers-n/group-ledger-frame.webp",
+      "slug": "group-ledger",
+      "role": "frame",
+      "sha256": "299177d1d9df0e9af7cd4cb8df1ab49c24b860540612533b58d17067f314b8aa",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 444,
+      "height": 206,
+      "atlasBox": [
+        8,
+        278,
+        452,
+        484
+      ]
+    },
+    {
+      "file": "art/layers-n/group-ledger-mechanism.webp",
+      "slug": "group-ledger",
+      "role": "mechanism",
+      "sha256": "f314ed205253ddca5729777a52ff01463236f70519f7885fde0fd40de36a968d",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 258,
+      "height": 204,
+      "atlasBox": [
+        469,
+        269,
+        727,
+        473
+      ]
+    },
+    {
+      "file": "art/layers-n/track-allocator-frame.webp",
+      "slug": "track-allocator",
+      "role": "frame",
+      "sha256": "f04a3359485fa8de68c1f4034277a68a04be77ddf0d71f2cd0701abd4f57eacb",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 454,
+      "height": 227,
+      "atlasBox": [
+        738,
+        259,
+        1192,
+        486
+      ]
+    },
+    {
+      "file": "art/layers-n/track-allocator-mechanism.webp",
+      "slug": "track-allocator",
+      "role": "mechanism",
+      "sha256": "ca4df86c8edc3f1b2b2927201f84fb6cf9f09108ecdcf2c2b5ba004d731be30c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 285,
+      "height": 208,
+      "atlasBox": [
+        1220,
+        278,
+        1505,
+        486
+      ]
+    },
+    {
+      "file": "art/layers-n/scene-choice-frame.webp",
+      "slug": "scene-choice",
+      "role": "frame",
+      "sha256": "b64afccfeae2ceb64e5e6697e8203b8f796aa01601c85746260f7b6622fb03c8",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 464,
+      "height": 227,
+      "atlasBox": [
+        10,
+        518,
+        474,
+        745
+      ]
+    },
+    {
+      "file": "art/layers-n/scene-choice-mechanism.webp",
+      "slug": "scene-choice",
+      "role": "mechanism",
+      "sha256": "a73f0584e578a39c94905422b64c176a149ab5aa8cd7f96adeffc348bf7a4219",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 150,
+      "height": 251,
+      "atlasBox": [
+        550,
+        500,
+        700,
+        751
+      ]
+    },
+    {
+      "file": "art/layers-n/dot-cell-frame.webp",
+      "slug": "dot-cell",
+      "role": "frame",
+      "sha256": "b35573c92d1ae201a55effb9df751768cf5880284fba65425f7117a361d46d69",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 282,
+      "height": 261,
+      "atlasBox": [
+        799,
+        495,
+        1081,
+        756
+      ]
+    },
+    {
+      "file": "art/layers-n/dot-cell-mechanism.webp",
+      "slug": "dot-cell",
+      "role": "mechanism",
+      "sha256": "1c16352852de74cbdc5ce16ea2b8a772ab365d65d9f315302c8f4a986c3d375b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 169,
+      "height": 262,
+      "atlasBox": [
+        1210,
+        497,
+        1379,
+        759
+      ]
+    },
+    {
+      "file": "art/layers-n/determinant-slate-frame.webp",
+      "slug": "determinant-slate",
+      "role": "frame",
+      "sha256": "7c6929117284d4e27d21d51d3f6e4a34e8f43ed97e49136474a1e1c0a1ef227c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 286,
+      "height": 256,
+      "atlasBox": [
+        93,
+        760,
+        379,
+        1016
+      ]
+    },
+    {
+      "file": "art/layers-n/determinant-slate-mechanism.webp",
+      "slug": "determinant-slate",
+      "role": "mechanism",
+      "sha256": "745dde6f7a1f2f0e1c940f96e09629c3f8c462faa3680f4c92ba36914580362a",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 234,
+      "height": 232,
+      "atlasBox": [
+        478,
+        774,
+        712,
+        1006
+      ]
+    },
+    {
+      "file": "art/layers-n/complex-plane-frame.webp",
+      "slug": "complex-plane",
+      "role": "frame",
+      "sha256": "3bce3e3cf8c4eb6890750ce26bfd540b8e1a4d0f2c32b06a45c0622be0b8b8f0",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 284,
+      "height": 255,
+      "atlasBox": [
+        770,
+        764,
+        1054,
+        1019
+      ]
+    },
+    {
+      "file": "art/layers-n/complex-plane-mechanism.webp",
+      "slug": "complex-plane",
+      "role": "mechanism",
+      "sha256": "60ae6ad1c20b9ea20065591e7436fdb44d439933a8acacd698ca6cb87138b36a",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 422,
+      "height": 120,
+      "atlasBox": [
+        1097,
+        825,
+        1519,
+        945
+      ]
+    }
+  ]
+}
