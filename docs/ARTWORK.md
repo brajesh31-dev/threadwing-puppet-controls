@@ -6,6 +6,6 @@ Prompt specification: stylized-concept product sprites for artisan marionette wo
 
 Folio B uses a second independent original transparent sheet (art/original-atlas-b.png), with sixteen additional alpha WebP layers and crop coordinates in art/provenance-b.json. It is separately described in [Folio B artwork](folio-b/ARTWORK.md); its hosted browser gate passed responsive image decoding and functional interactions.
 
-Folio C uses a third original generated sheet art/original-atlas-c.png, sixteen images isolated in art/layers-c and exact source/crop records in art/provenance-c.json. Nonuniform alpha is preserved; no full-alpha claim or reused layers. See [Folio C design](folio-c/DESIGN.md).
+Folio C uses a third original generated sheet art/original-atlas-c.png, sixteen images isolated in art/layers-c and exact source/crop records in art/provenance-c.json. Nonuniform alpha is preserved; no full-alpha claim or reused layers. The complete Folio C hosted browser gate passed image decode and responsive behavior; the rendered Counterweight Balance demo was visually inspected. See [Folio C design](folio-c/DESIGN.md).
 
 Artwork is original generated candidate material, not an assertion of public distribution rights. The public preview confers no license or permission to redistribute the code or art.
