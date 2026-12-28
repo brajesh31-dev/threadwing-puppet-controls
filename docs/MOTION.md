@@ -20,5 +20,5 @@ Bracket clip tracks first error or entry end; caliper jaw tracks triangle apex; 
 Carry pointer follows highest carried column; mirror lens follows mismatch; hook carriage follows resolved dependency count; bobbin follows tree leaf count; drafting shoe tip follows transformed vertex; jeweled slider follows median; stamp follows first conflict row; copper pivot winding arm follows circular write head.
 
 
-## Folio M candidate
+## Folio M verified live
 Route wheel tracks real path length; dibber follows next birth or removal; prime punch moves on true inspection rail; shuttle follows actual consumed output; best-span slider follows span midpoint; path tag follows count; centroid pin follows the real mean; carousel pointer follows next label.
