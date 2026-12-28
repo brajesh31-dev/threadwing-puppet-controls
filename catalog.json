@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 54,
+  "implemented": 62,
   "live": 54,
   "components": [
     {
@@ -719,6 +719,110 @@
       ],
       "example": "<tw-sort-shelf name=\"choice\"></tw-sort-shelf>",
       "contract": "Fixed fictional records source moon2,bird1,leaf2,star3; source/label/weight sort key and descending Boolean. Stable tie uses source index regardless of direction. Readonly new sorted order and actual DOM moves, JSON form sort configuration. No real inventory."
+    },
+    {
+      "slug": "matrix-slate",
+      "title": "Matrix Slate",
+      "tag": "tw-matrix-slate",
+      "serial": "NO.55 \u2022 TRANSPOSE FRAME",
+      "description": "Edit six actual numeric cells in a two-by-three matrix, then transpose the displayed matrix into a three-by-two orientation. Each displayed cell remains mapped to the same canonical value.",
+      "assets": [
+        "slate",
+        "hinge"
+      ],
+      "example": "<tw-matrix-slate name=\"choice\"></tw-matrix-slate>",
+      "contract": "Canonical six integer cells0\u20139, transpose Boolean. Actual visual/display matrix 2\u00d73 or3\u00d72; native editing maps to canonical index, transpose reorders real DOM nodes. Readonly fresh nested matrix; restore only numbers, JSON form object."
+    },
+    {
+      "slug": "union-spool",
+      "title": "Union Spool",
+      "tag": "tw-union-spool",
+      "serial": "NO.56 \u2022 MERGED TRACKS",
+      "description": "Combine three actual local intervals into their normalized continuous union. Original canvas strips display each range and a bottom track shows disjoint merged spans and total coverage.",
+      "assets": [
+        "rack",
+        "strip"
+      ],
+      "example": "<tw-union-spool name=\"choice\"></tw-union-spool>",
+      "contract": "Three independent integer pairs0\u2013100, host assignment sorts each; native endpoints clamp to peer. Union ignores zero-span intervals, merges nonempty touching/overlapping intervals, returns fresh sorted disjoint ranges; coverage sum of lengths. JSON form. Abstract range arithmetic only."
+    },
+    {
+      "slug": "index-drawer",
+      "title": "Index Drawer",
+      "tag": "tw-index-drawer",
+      "serial": "NO.57 \u2022 KEYBOARD LOOKUP",
+      "description": "Type a local lookup query and choose an actual suggested prop label. The archive card slides when selected; native text editing, arrow navigation, Enter, Escape and pointer choice share one selection model.",
+      "assets": [
+        "cabinet",
+        "card"
+      ],
+      "example": "<tw-index-drawer name=\"choice\"></tw-index-drawer>",
+      "contract": "Query capped40 UTF-16 units; fixed six labels, case-insensitive substring matches. Editing query clears selected, choosing sets both query/selected to label; Escape hides suggestion list. Keyboard focus on native combobox, aria-activedescendant, pointer/touch selection. JSON form. No external lookup."
+    },
+    {
+      "slug": "page-slicer",
+      "title": "Page Slicer",
+      "tag": "tw-page-slicer",
+      "serial": "NO.58 \u2022 VARIABLE FOLIO",
+      "description": "Navigate a fixed local twelve-item collection in actual page slices of three, four or six items. Changing page size keeps the old first item within the new page rather than jumping to the beginning.",
+      "assets": [
+        "booklet",
+        "pointer"
+      ],
+      "example": "<tw-page-slicer name=\"choice\"></tw-page-slicer>",
+      "contract": "Page size3/4/6, page clamped1..12/size; native resize maps old first item index into new page, actual collection slice. Readonly fresh items array, JSON form configuration. Fixed synthetic labels, no external fetch."
+    },
+    {
+      "slug": "radix-press",
+      "title": "Radix Press",
+      "tag": "tw-radix-press",
+      "serial": "NO.59 \u2022 NUMBER PROOF",
+      "description": "Convert a canonical bounded integer to binary, octal, decimal or hexadecimal and reverse-edit a valid numeral in the chosen radix. The paper receipt shows the real converted numeral.",
+      "assets": [
+        "press",
+        "receipt"
+      ],
+      "example": "<tw-radix-press name=\"choice\"></tw-radix-press>",
+      "contract": "Canonical integer0\u20134095, radix2/8/10/16, readonly uppercase numeral. Decimal edit clamps, radix changes representation only. Reverse numeral native change validates all digits in radix, range\u22644095; invalid draft is retained with aria-invalid and does not change form value or emit change. Subsequent valid edit or programmatic/reset clears draft error. JSON committed number/radix."
+    },
+    {
+      "slug": "draft-seal",
+      "title": "Draft Seal",
+      "tag": "tw-draft-seal",
+      "serial": "NO.60 \u2022 STAGING PRESS",
+      "description": "Edit three local draft choices separately from the committed value. Apply transfers all changes atomically and lowers the brass seal; Cancel discards every uncommitted edit.",
+      "assets": [
+        "seal",
+        "ticket"
+      ],
+      "example": "<tw-draft-seal name=\"choice\"></tw-draft-seal>",
+      "contract": "Committed value separate from transient draft; tone amber/sage/slate, weight1\u20135, align left/center/right. Native field edits update draft only (no committed change event/form update); Apply atomically commits if different; Cancel silently restores. Host value and native form reset replace draft with committed. JSON committed form value."
+    },
+    {
+      "slug": "curve-string",
+      "title": "Curve String",
+      "tag": "tw-curve-string",
+      "serial": "NO.61 \u2022 EDITABLE CORD ARC",
+      "description": "Adjust two cubic control ordinates and a local progress value. An actual plotted cubic curve changes shape, and the brass marker tracks the evaluated point on that curve.",
+      "assets": [
+        "plotboard",
+        "bead"
+      ],
+      "example": "<tw-curve-string name=\"choice\"></tw-curve-string>",
+      "contract": "Integer ordinates and progress0\u2013100. Cubic y=3(1-t)^2t*y1+3(1-t)t\u00b2*y2+100t\u00b3 (t normalized0..1); x controls 1/3,2/3 yield x\u2248t. Actual SVG path and marker coordinates with independent native sliders. JSON form object, abstract UI interpolation only."
+    },
+    {
+      "slug": "date-span",
+      "title": "Date Span",
+      "tag": "tw-date-span",
+      "serial": "NO.62 \u2022 INCLUSIVE LEAVES",
+      "description": "Choose two actual local Gregorian dates and count inclusive calendar days and weekdays. Two separate calendar leaves present the boundaries and a brass marker moves by the resulting span.",
+      "assets": [
+        "calendar",
+        "pin"
+      ],
+      "example": "<tw-date-span name=\"choice\"></tw-date-span>",
+      "contract": "Valid ISO dates within fictional leap year2028; host assignment sorts bounds, native endpoint edit clamps to peer. Days inclusive UTC date arithmetic; weekdays count Monday\u2013Friday, no holidays. Readonly days/weekdays; JSON form object. No actual scheduling/reservations."
     }
   ]
 }
