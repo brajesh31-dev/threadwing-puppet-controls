@@ -10,6 +10,10 @@ The first six original native controls passed static and hosted browser verifica
 - Seven canonical routes in the actual public sitemap (homepage plus six standalone control demos), robots.txt and sitemap.xml returned HTTP 200; each canonical page included its expected URL.
 - [CodeQL analysis](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52202988549) passed. All four actual security lists (malware, Dependabot, code scanning, secret scanning) had zero open alerts at this checkpoint.
 
+## Folio B candidate evidence
+
+Eight additional components pass a separate static suite: 16 new alpha WebP layers, 24 matching embedded references, eight independent runtime declarations and private manifests. Root gallery now includes a local search/filter/reset and both browser suites retain the original six-control tests, for an intended 84 native control scenarios across three viewport widths and two motion modes. The new 48-case Folio B gate must pass before declaring the expanded count live. Authoring-only regeneration reproduced all eight runtime bytes exactly.
+
 ## What this does not prove
 
 The 219-control target is not yet fulfilled. No public package, release or independent type compilation is claimed. No licensing permission is granted by publication of the preview. Each future control needs its own contract checks, original artwork provenance and actual hosted browser verification before expanding the live count.
