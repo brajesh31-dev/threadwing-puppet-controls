@@ -1,0 +1,21 @@
+# Public local control contracts
+
+Six dependency-free ES modules, distinct custom-element tags, inline templates/styles/art, independent instances and form-associated native state. Modern ElementInternals-capable browsers expected; host owns actual external application action.
+
+| Tag | State and API | Composed change detail |
+|---|---|---|
+| tw-puppet-salute | checked, value on/off, disabled | value, checked, previous |
+| tw-thread-tension | integer value 0–100, disabled | value, previous; distinct threadwing-input and threadwing-change |
+| tw-scene-cradle | value bird/moon/mask, disabled | value, previous |
+| tw-cue-clamp | checked, value set/released, disabled | value, checked, previous |
+| tw-prop-rail | value distinct four-element array, disabled | value, previous cloned arrays |
+| tw-curtain-wind-timer | duration 5–60 seconds, elapsed readonly ms, running readonly, value elapsed whole seconds, start/pause/reset/disabled | action start/pause/reset/finish/duration, elapsed/running/duration/value |
+
+All change events bubble and are composed. Programmatic property writes generally silent, timer explicit transition methods emit events. Form values on/off, numeric string, scene slug, set/released, JSON order, elapsed whole seconds. Disabled host/fieldset disables controls and omits form values. Reset restores initial first-connected state.
+
+- Invalid range/duration/option normalizes to bounded default.
+- Hold progress not committed checked state. Early release, moving away, focus/capture loss/Escape, disabled or disconnect cancel. Confirm after actual 850 ms; explicit release reverses.
+- Rail getter cloned, event arrays cloned. Boundary moves disabled. Alt+arrow keyboard moves selected prop.
+- Timer monotonic performance.now; disconnect/disable silently freeze and stop frame scheduling. Reconnect does not restart. Completion once; reset clears elapsed.
+
+Candidate declarations supplied but not compiled. See component-specific README and actual browser fixture; do not claim unsupported runtime or installed versions.
