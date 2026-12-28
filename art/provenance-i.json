@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-i.png",
+  "sha256": "cb974d8b09af0cbda7a5b04eca47812830a2f8bdc23ba2dcbc4ad16ec4a8e16c",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the reconstructed Folio I. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. This is newly authored source, not restored lost local bytes. Procedural material study preceded this final atlas and is retained separately in the private checkpoint.",
+  "generator": "tools/extract-folio-i.py",
+  "layers": [
+    {
+      "file": "art/layers-i/priority-dispenser-frame.webp",
+      "slug": "priority-dispenser",
+      "role": "frame",
+      "sha256": "f35f901ad09d3f58574aae47fe93c407d3bd0821f2fc71c2f47563f322c534a6",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 390,
+      "height": 218,
+      "atlasBox": [
+        1,
+        5,
+        391,
+        223
+      ]
+    },
+    {
+      "file": "art/layers-i/priority-dispenser-mechanism.webp",
+      "slug": "priority-dispenser",
+      "role": "mechanism",
+      "sha256": "ee4dad2cbbeef88480eb54d3d8b47c5e616314089cbca8b9c47f1ff8dea1b67f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 292,
+      "height": 220,
+      "atlasBox": [
+        435,
+        11,
+        727,
+        231
+      ]
+    },
+    {
+      "file": "art/layers-i/run-ribbon-frame.webp",
+      "slug": "run-ribbon",
+      "role": "frame",
+      "sha256": "329e3812abb82e2c2d4b4c9be92ce9491bd6413506fcf6a1433e08175090e1ff",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 380,
+      "height": 222,
+      "atlasBox": [
+        777,
+        5,
+        1157,
+        227
+      ]
+    },
+    {
+      "file": "art/layers-i/run-ribbon-mechanism.webp",
+      "slug": "run-ribbon",
+      "role": "mechanism",
+      "sha256": "654c7f6fe41fb12cd720ea166ad5cf494ebe64bb789b8bd07700aab12a5be08c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 268,
+      "height": 227,
+      "atlasBox": [
+        1253,
+        9,
+        1521,
+        236
+      ]
+    },
+    {
+      "file": "art/layers-i/check-punch-frame.webp",
+      "slug": "check-punch",
+      "role": "frame",
+      "sha256": "3c8cd75c0cfa895cb9fc576cec7dcd870136d7167a300783dd1ad7c815a7da64",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 350,
+      "height": 268,
+      "atlasBox": [
+        21,
+        257,
+        371,
+        525
+      ]
+    },
+    {
+      "file": "art/layers-i/check-punch-mechanism.webp",
+      "slug": "check-punch",
+      "role": "mechanism",
+      "sha256": "ba7dc3bb6a34a9f1c476c369bb86106ee7ad996c48d511af045fdfcde51e5ce5",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 102,
+      "height": 275,
+      "atlasBox": [
+        527,
+        256,
+        629,
+        531
+      ]
+    },
+    {
+      "file": "art/layers-i/lap-spool-frame.webp",
+      "slug": "lap-spool",
+      "role": "frame",
+      "sha256": "e45388d90821a7f031ca169ad786b13991ff012c7a0adfecd1d5d2e8c449fc8c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 244,
+      "height": 287,
+      "atlasBox": [
+        838,
+        246,
+        1082,
+        533
+      ]
+    },
+    {
+      "file": "art/layers-i/lap-spool-mechanism.webp",
+      "slug": "lap-spool",
+      "role": "mechanism",
+      "sha256": "5966a8f676b3a8e2c0daec233b2719003d8f76095920561f6d39b86423264526",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 52,
+      "height": 259,
+      "atlasBox": [
+        1318,
+        262,
+        1370,
+        521
+      ]
+    },
+    {
+      "file": "art/layers-i/segment-tray-frame.webp",
+      "slug": "segment-tray",
+      "role": "frame",
+      "sha256": "3d3486f1f43b731018630ccd7d4d1c6c4b8a3963a44476f8d4f52e7e602e04a8",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 365,
+      "height": 220,
+      "atlasBox": [
+        12,
+        555,
+        377,
+        775
+      ]
+    },
+    {
+      "file": "art/layers-i/segment-tray-mechanism.webp",
+      "slug": "segment-tray",
+      "role": "mechanism",
+      "sha256": "cb9488058bcdd502c76800af43e2d4c12410e9f9a409048957db19a19b33aa41",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 62,
+      "height": 211,
+      "atlasBox": [
+        546,
+        562,
+        608,
+        773
+      ]
+    },
+    {
+      "file": "art/layers-i/angle-stage-frame.webp",
+      "slug": "angle-stage",
+      "role": "frame",
+      "sha256": "5682375cf998a306316979b91cfed580e5396f12f116ee5326f2c23ba761bfe1",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 266,
+      "height": 266,
+      "atlasBox": [
+        823,
+        534,
+        1089,
+        800
+      ]
+    },
+    {
+      "file": "art/layers-i/angle-stage-mechanism.webp",
+      "slug": "angle-stage",
+      "role": "mechanism",
+      "sha256": "35c4b9d9f5461295b9299dd1698743ff504ecea6ac7627ad5620481dad025d18",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 74,
+      "height": 263,
+      "atlasBox": [
+        1309,
+        536,
+        1383,
+        799
+      ]
+    },
+    {
+      "file": "art/layers-i/word-index-frame.webp",
+      "slug": "word-index",
+      "role": "frame",
+      "sha256": "5265ad4eb0f5d0ab2a417c9f31c364055fe6a25cebd1cc1d6e7c61601d476ee6",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 389,
+      "height": 217,
+      "atlasBox": [
+        1,
+        799,
+        390,
+        1016
+      ]
+    },
+    {
+      "file": "art/layers-i/word-index-mechanism.webp",
+      "slug": "word-index",
+      "role": "mechanism",
+      "sha256": "0f73b2380653cb40d4668b12be626b0aec1af567ad5a0d31d69e4ec09bc62885",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 91,
+      "height": 222,
+      "atlasBox": [
+        530,
+        798,
+        621,
+        1020
+      ]
+    },
+    {
+      "file": "art/layers-i/match-thread-frame.webp",
+      "slug": "match-thread",
+      "role": "frame",
+      "sha256": "c97909467bbf56d734b0a3e039cf5f1156e84e000e9359b2d3455b419b1f9b93",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 386,
+      "height": 193,
+      "atlasBox": [
+        761,
+        816,
+        1147,
+        1009
+      ]
+    },
+    {
+      "file": "art/layers-i/match-thread-mechanism.webp",
+      "slug": "match-thread",
+      "role": "mechanism",
+      "sha256": "c76c4b93a960fe81c321baa5b62c159a19dacd56d0751124c081d2729b5a19c6",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 145,
+      "height": 145,
+      "atlasBox": [
+        1272,
+        836,
+        1417,
+        981
+      ]
+    }
+  ]
+}
