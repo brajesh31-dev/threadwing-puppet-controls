@@ -1,0 +1,7 @@
+# Evidence
+
+Static test validates eight distinct new tags disjoint from the prior thirty-eight verified controls, original atlas SHA-256, exact sixteen derived alpha WebP layer hashes, inline references, private manifests and runtime/type/demo paths, Node syntax, no imports/network/audio calls. Two exact regenerations should reproduce identical source. These checks do not certify browser or TypeScript compilation.
+
+Browser harness includes eight actual controls ×930/390/320 CSS pixels ×normal/reduced motion: 48 scenarios plus six gallery profiles. Native tests cover locked/unlocked aspect reconciliation, zero-numerator and gcd fraction edge, true assignment occupant swaps, raw/snapped separation, deterministic draw exhaustion/restart, arithmetic precedence and divide-by-zero validity, actual contrast ratio and symmetric swaps, literal contiguous diff, companion independence, form serialization/reset/disabled omission, composed events, reconnect and reduced motion, image decode, overflow and zero unexpected requests/errors. All interactions are synthetic and local, no gambling or real service.
+
+The native browser scenarios are written and syntax-checked but not executed here due unavailable functioning local Chromium. Hosted verification and visual/manual accessibility review remain pending. Folio E hosted evidence is recorded separately in the root testing guide; Folio F still awaits its own gate.
