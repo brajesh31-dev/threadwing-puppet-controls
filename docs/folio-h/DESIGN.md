@@ -1,0 +1,9 @@
+# Folio H · practical stage fittings
+
+The new original atlas includes a six-cell slate and brass hinge, four-track rack with stitched strip, lookup cabinet and index card, folded miniature booklet and page pointer, numeric press and receipt, stamp seal and blank ticket, plotting board and marker, and double calendar leaf. Workbench continuity comes from carved beech, brass and paper rather than identical cards.
+
+![Original archive lookup cabinet](../../art/layers-h/cabinet.webp)
+
+Matrix Slate rotates the six-cell frame into the transposed orientation and actually reorders native numeric inputs. Each displayed coordinate maps to the original canonical cell. Union Spool is continuous interval union (rather than G's two-range intersection), with independent strip positions and actual merged spans; it tests rendered merged-region width. Index Drawer supports real editable combobox behavior with suggestions, keyboard active option and committed selection, unlike earlier mask filter or fixed tab choices. Page Slicer uses a fixed list and configurable page size; retains previous first-item anchor within new slice, unlike fixed seven-page navigation.
+
+Radix Press accepts both canonical decimal and valid reverse radix representation; invalid drafts are rejected without committing and the actual receipt changes base. Draft Seal distinguishes draft and committed values and emits only on Apply; Cancel restores full committed state without changing form. Curve String edits actual cubic SVG ordinates and a progress marker evaluated on that curve, unlike selecting from predefined response modes. Date Span counts actual Gregorian date arithmetic including leap days and weekday subset rather than only selecting one date or numeric overlap. The visual layers follow the functional output. Actual hosted visual acceptance remains separate from static checks.
