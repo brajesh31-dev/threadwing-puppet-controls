@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-radix-press",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Convert a canonical bounded integer to binary, octal, decimal or hexadecimal and reverse-edit a valid numeral in the chosen radix. The paper receipt shows the real converted numeral."
+}
