@@ -36,5 +36,5 @@ Hull nib follows actual vertex; tray follows selected count; shuttle follows lea
 Opener follows actual separator; rack marker follows newest label; nearest nib follows actual nearest point; root compass follows first visible real root; traversal shuttle follows final visited label; flow spool follows maximum total; binary16 slider follows exponent; lens follows first matched grid cell.
 
 
-## Folio Q candidate
+## Folio Q verified live
 Folio Q moves nib, window lens, fabric carriage, crosshair, ruby slider, brass pointer, stamp and shuttle according to actual state. See [motion](folio-q/MOTION.md).
