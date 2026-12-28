@@ -1,12 +1,12 @@
 # Next distinct controls
 
-Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen first verified live; eight Folio C controls are now verified live as well, twenty-two verified live, with eight new Folio D candidates for thirty implemented. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
+Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen first verified live; eight Folio C controls are now verified live as well, twenty-two verified live, followed by eight verified Folio D controls for thirty verified live. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
 Bobbin Stepper, Joint Window, Pose Rack, Stage Hatch, Cue Ribbon, Mask Archive, Cord Ledger and Script Scroll. Each is a native control with a different local state contract.
 
 ### Folio C implemented and verified live
 Cue Timeline, Prop Cabinet, Proof Checklist, Counterweight Balance, Folio Index, Enamel Palette, Cloth Comparator and Revision Tile.
 
-### Folio D implemented (hosted verification pending)
+### Folio D implemented and verified live
 Pegboard Layout, Shortcut Key, Unit Gauge, Label Proof, Workshop Sort, Hanging Priority, Branch Gate and Craft Rubric.
 
 ### Subsequent candidates (not implemented)
