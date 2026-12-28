@@ -1,0 +1,7 @@
+# Accessible mechanisms
+
+Every illustration has empty alt text because real controls and status communicate state separately. Calendar and clock use labeled native date/time inputs as well as bounded/wrapping buttons; visual dates and hands are not required to interpret the result. The calendar chart is decorative and aria-hidden, with actual chosen ISO string in status. Stage Coordinate provides two native labeled range controls for keyboard/click/touch in addition to the pointer-captured surface. Abstract coordinate display is text. The surface is not presented as a keyboard-only control.
+
+Bundle Check uses real parent and child checkboxes, with indeterminate derived for partial groups. Native Space, focus and disabled states remain available. Pigment Blend has two labeled ranges and gives actual hex color text, not color-only communication. Line Compositor and Literal Proof use labeled fields and literal text previews; status includes lines or match count. Explicit commit is a normal button disabled on no-op. Outline Rack uses native nested lists, buttons with aria-expanded, actual hidden lists and aria-current on selected leaf; Tab and normal activation are the keyboard path. It does not claim a full roving ARIA tree pattern.
+
+Motion is decorative and respects reduced-motion preference. Browser tests exercise native events and statuses; manual screen reader and contrast checks remain distinct. No blanket accessibility conformance claim.
