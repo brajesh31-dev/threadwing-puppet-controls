@@ -1,2 +1,2 @@
 Threadwing Puppet Controls
-Target: 219 original independent controls; selected once. Current verified preview: 110 implemented and verified live across Folios A–N by hosted browser/Pages/direct response checks; independent manual live review of Determinant Slate and Layer Laminate and About count verified. 109 remaining on the roadmap. No registry publication or new distribution grant.
+Target: 219 original independent controls; selected once. Current source candidate: 118 implemented, 110 verified live across Folios A–N, eight Folio O pending hosted verification. No registry publication or new distribution grant.
