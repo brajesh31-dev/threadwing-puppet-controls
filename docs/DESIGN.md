@@ -18,5 +18,5 @@ User-owned [Mintcoil Arcade Controls](https://github.com/brajesh31-dev/mintcoil-
 Actual real browser visual inspection/comparison pending; not a visual-equivalence claim. Editorial hero, two-column wide workbench stations, single-column narrow layout with real mechanisms and wrapped native controls. Inspect actual device layout, alpha edges, alignment, texture and movement before quality claims.
 
 
-## Folio J candidate
+## Folio J verified live
 Original carved workshop objects are material-rendered independent alpha sprites, not generic dashboard cards. Native state is linked to visible geometry. See [design](folio-j/DESIGN.md).
