@@ -1,0 +1,296 @@
+{
+  "original": "art/original-atlas-k.png",
+  "sha256": "1d03553a2254e69e362c6bd9722d5803b71aeb14450226d4bfd60c25e83a3757",
+  "method": "Original transparent ImageGen sprite atlas generated expressly for the new Folio K. Each layer is an exact, lossless pixel crop of a disjoint inspected region; no referenced or third-party images. Newly authored Folio K source. Each independent material silhouette is generated expressly for the associated control.",
+  "generator": "tools/extract-folio-k.py",
+  "layers": [
+    {
+      "file": "art/layers-k/bracket-nest-frame.webp",
+      "slug": "bracket-nest",
+      "role": "frame",
+      "sha256": "8499635ef041c0ce260c16daa371b921f4edcc35b1e9732c8ca17e90e63c4697",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 473,
+      "height": 172,
+      "atlasBox": [
+        3,
+        62,
+        476,
+        234
+      ]
+    },
+    {
+      "file": "art/layers-k/bracket-nest-mechanism.webp",
+      "slug": "bracket-nest",
+      "role": "mechanism",
+      "sha256": "8bf3fe8258fa02e43ae50a64e6d8fea4aef8d244636417232fe2ffc5f999c94f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 198,
+      "height": 162,
+      "atlasBox": [
+        527,
+        67,
+        725,
+        229
+      ]
+    },
+    {
+      "file": "art/layers-k/triangle-brace-frame.webp",
+      "slug": "triangle-brace",
+      "role": "frame",
+      "sha256": "956e19d499d971b9ed0b51d55487d3b9a413c4260795ba96b398dd3e4e146a89",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 307,
+      "height": 259,
+      "atlasBox": [
+        810,
+        1,
+        1117,
+        260
+      ]
+    },
+    {
+      "file": "art/layers-k/triangle-brace-mechanism.webp",
+      "slug": "triangle-brace",
+      "role": "mechanism",
+      "sha256": "99171c608f3791249b4b4edaa2b480743742b3404cf123dd10aada2a5988ce9e",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 315,
+      "height": 203,
+      "atlasBox": [
+        1188,
+        28,
+        1503,
+        231
+      ]
+    },
+    {
+      "file": "art/layers-k/stencil-fill-frame.webp",
+      "slug": "stencil-fill",
+      "role": "frame",
+      "sha256": "61f1a22c274d6eb5ba87be31a6e575a4fea7225591ed97689c1d89d3845b01ea",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 309,
+      "height": 258,
+      "atlasBox": [
+        80,
+        261,
+        389,
+        519
+      ]
+    },
+    {
+      "file": "art/layers-k/stencil-fill-mechanism.webp",
+      "slug": "stencil-fill",
+      "role": "mechanism",
+      "sha256": "d7e3ae91cc3fcb4fb304ca8464db5d7d83dfc88b3ef02093e897f7bdbe5cbb31",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 341,
+      "height": 98,
+      "atlasBox": [
+        415,
+        350,
+        756,
+        448
+      ]
+    },
+    {
+      "file": "art/layers-k/pairing-shuttle-frame.webp",
+      "slug": "pairing-shuttle",
+      "role": "frame",
+      "sha256": "a778179bb9c190f28fce58c51d272d44ca2378de53acfb0bc1c2efb16b5ac52b",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 404,
+      "height": 234,
+      "atlasBox": [
+        757,
+        279,
+        1161,
+        513
+      ]
+    },
+    {
+      "file": "art/layers-k/pairing-shuttle-mechanism.webp",
+      "slug": "pairing-shuttle",
+      "role": "mechanism",
+      "sha256": "d141ed5af3e115ed4185a53473bfe4a5241c1e27e98dff458a276389b096ee0f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 348,
+      "height": 94,
+      "atlasBox": [
+        1174,
+        353,
+        1522,
+        447
+      ]
+    },
+    {
+      "file": "art/layers-k/prefix-ledger-frame.webp",
+      "slug": "prefix-ledger",
+      "role": "frame",
+      "sha256": "faaf80161238c873d8399a77249e3e48c2a089c1e1da4c486b13dabe77f66e46",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 419,
+      "height": 241,
+      "atlasBox": [
+        19,
+        534,
+        438,
+        775
+      ]
+    },
+    {
+      "file": "art/layers-k/prefix-ledger-mechanism.webp",
+      "slug": "prefix-ledger",
+      "role": "mechanism",
+      "sha256": "82173c45123ae068fe1fa45331abe594ba63d8e074d3b674cbcf57774f8d8fd7",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 344,
+      "height": 129,
+      "atlasBox": [
+        445,
+        575,
+        789,
+        704
+      ]
+    },
+    {
+      "file": "art/layers-k/remainder-wheel-frame.webp",
+      "slug": "remainder-wheel",
+      "role": "frame",
+      "sha256": "aec2b026a5294eced28032889214b292c7bf55cb6e34cbf5c74f0db399f2c906",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 281,
+      "height": 277,
+      "atlasBox": [
+        819,
+        505,
+        1100,
+        782
+      ]
+    },
+    {
+      "file": "art/layers-k/remainder-wheel-mechanism.webp",
+      "slug": "remainder-wheel",
+      "role": "mechanism",
+      "sha256": "9755643cfa6f3f73c491895063c128d03257763651f43ba4e129a15e9589e087",
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "width": 360,
+      "height": 70,
+      "atlasBox": [
+        1155,
+        609,
+        1515,
+        679
+      ]
+    },
+    {
+      "file": "art/layers-k/search-caliper-frame.webp",
+      "slug": "search-caliper",
+      "role": "frame",
+      "sha256": "d88f1a0b91948983cd80d82c0ea11e93cd8cee686bf2715a836a6b184b2b007a",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 471,
+      "height": 189,
+      "atlasBox": [
+        3,
+        812,
+        474,
+        1001
+      ]
+    },
+    {
+      "file": "art/layers-k/search-caliper-mechanism.webp",
+      "slug": "search-caliper",
+      "role": "mechanism",
+      "sha256": "94a599764311af14fc720a672bdc9dce46ff9e9850e8a5670b9f2305a73541a9",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 325,
+      "height": 107,
+      "atlasBox": [
+        474,
+        851,
+        799,
+        958
+      ]
+    },
+    {
+      "file": "art/layers-k/kernel-press-frame.webp",
+      "slug": "kernel-press",
+      "role": "frame",
+      "sha256": "15fa501857d01427ee43ed57ca1738f3ecd314578eb9605a8c80c5e4cc39dceb",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 295,
+      "height": 243,
+      "atlasBox": [
+        815,
+        780,
+        1110,
+        1023
+      ]
+    },
+    {
+      "file": "art/layers-k/kernel-press-mechanism.webp",
+      "slug": "kernel-press",
+      "role": "mechanism",
+      "sha256": "d735e111ebdba66332220b5576a262951c50d71339bd123bf85aacbce6b64c9f",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "width": 352,
+      "height": 210,
+      "atlasBox": [
+        1164,
+        783,
+        1516,
+        993
+      ]
+    }
+  ]
+}
