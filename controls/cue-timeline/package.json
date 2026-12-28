@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-cue-timeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "Scrub through five actual rehearsal checkpoints. The independent brass carriage travels along the marked theatre rail and the active cue label updates."
+}
