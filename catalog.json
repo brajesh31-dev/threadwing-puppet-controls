@@ -1,6 +1,6 @@
 {
   "target": 219,
-  "implemented": 118,
+  "implemented": 126,
   "live": 118,
   "components": [
     {
@@ -1599,6 +1599,118 @@
       "example": "<tw-byte-rail name=\"choice\"></tw-byte-rail>",
       "api": "Canonical unsigned integer 0–65535 and order big/little. Big displays high byte then low; little displays low then high. Byte edits 0–255 update the canonical number based on displayed significance. No network or security operation.",
       "versionKey": "8726b15d772d"
+    },
+    {
+      "slug": "delimited-folio",
+      "tag": "tw-delimited-folio",
+      "title": "Delimited Folio",
+      "serial": "NO.119 • QUOTED FIELD PARSING",
+      "description": "Edit a bounded local record and select its separator. The actual parsed fields appear on paper, with a brass opener aligned to the first real separator.",
+      "keys": [
+        "delimited-folio-frame",
+        "delimited-folio-mechanism"
+      ],
+      "example": "<tw-delimited-folio name=\"choice\"></tw-delimited-folio>",
+      "api": "One local delimited record, maximum 40 Unicode code points; separator comma, semicolon or vertical bar. Unquoted fields may not contain quote; quoted fields use double quotes and doubled quote escapes, after closing quote only separator/end is valid. CR/LF invalid. Empty fields retained. Invalid record sets native custom validity.",
+      "versionKey": "1ecb13cec8ea"
+    },
+    {
+      "slug": "recency-rack",
+      "tag": "tw-recency-rack",
+      "title": "Recency Rack",
+      "serial": "NO.120 • LEAST-RECENTLY-USED RETENTION",
+      "description": "Choose a local cache capacity and touch fictional labels. The rack retains only the most recently touched labels, actually promotes reused entries, and evicts the least recent when full.",
+      "keys": [
+        "recency-rack-frame",
+        "recency-rack-mechanism"
+      ],
+      "example": "<tw-recency-rack name=\"choice\"></tw-recency-rack>",
+      "api": "Capacity 1–4; unique labels A–F ordered newest to oldest. Touch existing label moves it to front; touching fresh inserts at front and truncates tail to capacity. Capacity reduction drops oldest. No network, storage service or private data.",
+      "versionKey": "6654b8f3e92c"
+    },
+    {
+      "slug": "nearest-beacon",
+      "tag": "tw-nearest-beacon",
+      "title": "Nearest Beacon",
+      "serial": "NO.121 • NEAREST POINT UNDER TWO METRICS",
+      "description": "Edit four paired points and a target, then select a distance metric. Real distances determine the nearest point, highlighted by a connecting line and a separately painted brass nib.",
+      "keys": [
+        "nearest-beacon-frame",
+        "nearest-beacon-mechanism"
+      ],
+      "example": "<tw-nearest-beacon name=\"choice\"></tw-nearest-beacon>",
+      "api": "Four local integer coordinate pairs 0–10, target same bound. Euclidean squared distance or Manhattan distance; exact ties select lower input index. Displays actual distances (Euclidean square-root, Manhattan integer). Not real-world navigation or measurement.",
+      "versionKey": "99485ecb247f"
+    },
+    {
+      "slug": "quadratic-press",
+      "tag": "tw-quadratic-press",
+      "title": "Quadratic Press",
+      "serial": "NO.122 • REAL ROOTS AND CURVE PLOT",
+      "description": "Edit three local polynomial coefficients. The slate draws the actual curve and real roots where they enter its window; a brass point follows the first real root or parks when no root lies in view.",
+      "keys": [
+        "quadratic-press-frame",
+        "quadratic-press-mechanism"
+      ],
+      "example": "<tw-quadratic-press name=\"choice\"></tw-quadratic-press>",
+      "api": "Integer coefficients a,b,c −3..3. If a≠0 use discriminant b²−4ac and real roots sorted ascending; a=0 gives linear/constant cases. Null roots means all real numbers, [] means none. Plot x −3 through 3, y dynamically fitted symmetric scale, descriptive educational math.",
+      "versionKey": "a4523308e871"
+    },
+    {
+      "slug": "traversal-stand",
+      "tag": "tw-traversal-stand",
+      "title": "Traversal Stand",
+      "serial": "NO.123 • CONNECTED BINARY TREE ORDER",
+      "description": "Enable or disable actual child links in a seven-node local binary tree and choose a traversal. The real visit order updates, with the shuttle following the final visited node on the lower rail.",
+      "keys": [
+        "traversal-stand-frame",
+        "traversal-stand-mechanism"
+      ],
+      "example": "<tw-traversal-stand name=\"choice\"></tw-traversal-stand>",
+      "api": "Root A; fixed edges AB, AC, BD, BE, CF, CG in that bit order. Descendant nodes are included only when their parent remains reachable from root. Preorder, inorder, postorder and level order traverse enabled children with left before right. No real external filesystem or hierarchy.",
+      "versionKey": "a37b52115ece"
+    },
+    {
+      "slug": "flow-loom",
+      "tag": "tw-flow-loom",
+      "title": "Flow Loom",
+      "serial": "NO.124 • BOUNDED MAXIMUM FLOW",
+      "description": "Adjust capacities on a fictional five-node path network. Real augmenting paths compute the exact maximum local flow and the source-side cut; cords show actual used/capacity values.",
+      "keys": [
+        "flow-loom-frame",
+        "flow-loom-mechanism"
+      ],
+      "example": "<tw-flow-loom name=\"choice\"></tw-flow-loom>",
+      "api": "Directed acyclic graph SA, SB, AB, AC, BC, BT, CT with integer capacities 0–5. Edmonds-Karp residual breadth-first augmentations; returns maximum integral value, original edges’ used flow and residual reachable source-side cut. Pure educational graph model, no real network control.",
+      "versionKey": "2db46b0a9f26"
+    },
+    {
+      "slug": "half-float-rail",
+      "tag": "tw-half-float-rail",
+      "title": "Half Float Rail",
+      "serial": "NO.125 • BINARY16 FIELD DECODING",
+      "description": "Edit the actual sixteen-bit half-precision word or its sign, exponent and fraction fields. The paper rail highlights the three bit groups and reports the exact decoded classification and finite value.",
+      "keys": [
+        "half-float-rail-frame",
+        "half-float-rail-mechanism"
+      ],
+      "example": "<tw-half-float-rail name=\"choice\"></tw-half-float-rail>",
+      "api": "Unsigned word 0–65535; bit15 sign, bits10–14 exponent, bits0–9 fraction. IEEE-754 binary16: exp0 fraction0 signed zero; exp0 nonzero subnormal ±fraction·2^−24; exp31 infinity/NaN classification; otherwise ±(1+fraction/1024)·2^(exp−15). Nonfinite cases use null numeric value. Educational local representation.",
+      "versionKey": "4393c4fd4a0b"
+    },
+    {
+      "slug": "word-grid",
+      "tag": "tw-word-grid",
+      "title": "Word Grid",
+      "serial": "NO.126 • DIRECTIONAL LOCAL WORD MATCHES",
+      "description": "Enter a bounded local word and the actual four-by-four letter grid reveals every match in eight straight directions. The brass lens moves to the first matching start cell.",
+      "keys": [
+        "word-grid-frame",
+        "word-grid-mechanism"
+      ],
+      "example": "<tw-word-grid name=\"choice\"></tw-word-grid>",
+      "api": "Fixed rows CORD / MAPE / PINL / LEAF. Query uppercase A–Z only, max four characters. Every matching straight line in eight directions without wrapping is returned as ordered cell indices; one-character query counts each matching cell once. Empty query has no matches. No external lookup.",
+      "versionKey": "520ff368d98b"
     }
   ]
 }
