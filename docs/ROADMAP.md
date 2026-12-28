@@ -1,14 +1,13 @@
 # Next distinct controls
 
-Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen total. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
+Target 219 selected once. Six first-batch and eight Folio B mechanisms are all verified live, fourteen verified live; eight Folio C candidates make twenty-two implemented. Preserve the native interactions, material language, mobile and reduced-motion contracts as the collection expands. ### Implemented and verified in Folio B
 Bobbin Stepper, Joint Window, Pose Rack, Stage Hatch, Cue Ribbon, Mask Archive, Cord Ledger and Script Scroll. Each is a native control with a different local state contract.
 
+### Folio C implemented (hosted gate pending)
+Cue Timeline, Prop Cabinet, Proof Checklist, Counterweight Balance, Folio Index, Enamel Palette, Cloth Comparator and Revision Tile.
+
 ### Subsequent candidates (not implemented)
-- Rehearsal Scrubber — discrete cue position and reversible scene marker.
 - Curtain Interval — bounded editable start/end timing, with crossing prohibited.
-- Pin Board Progress — completion-driven, independently labeled checklist.
-- Costume Palette — actual color selection across available cloth swatches.
-- Paper Stage Paginator — focus-preserving local page state and book hinge choreography.
 - Scene Note Divider — a genuine adjustable two-pane ratio within local bounds.
 
 Each needs standalone module, original art provenance, functional keyboard/touch/cancellation/lifecycle and actual browser verification before count expansion. No repeated skin padding or real machinery, weapon guidance, external interactions, uploads, financial activity or audio.
