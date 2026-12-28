@@ -35,9 +35,9 @@ try{
   page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(!r.url().startsWith(origin)&&!r.url().startsWith('data:'))external.push(r.url())});
   await page.goto(origin+'/index.html');
   await page.evaluate(tags=>Promise.all(tags.map(x=>customElements.whenDefined(x))),catalog.components.map(c=>c.tag));
-  assert.equal(await page.locator('main .entry').count(),38);
-  await page.locator('#gallery-search').fill('bobbin stepper');assert.equal(await page.locator('#gallery-count').textContent(),'1 of 38 controls');assert.equal(await page.locator('.entry:not([hidden])').count(),1);
-  await page.locator('#gallery-search').fill('no such mechanism');assert.equal(await page.locator('#gallery-count').textContent(),'0 of 38 controls');assert.equal(await page.locator('#gallery-empty').isVisible(),true);
+  assert.equal(await page.locator('main .entry').count(),catalog.implemented);assert.equal(await page.locator('.stats [data-count=implemented]').textContent(),String(catalog.implemented));assert.equal(await page.locator('.stats [data-count=live]').textContent(),String(catalog.live));
+  await page.locator('#gallery-search').fill('bobbin stepper');assert.equal(await page.locator('#gallery-count').textContent(),'1 of '+catalog.implemented+' controls');assert.equal(await page.locator('.entry:not([hidden])').count(),1);
+  await page.locator('#gallery-search').fill('no such mechanism');assert.equal(await page.locator('#gallery-count').textContent(),'0 of '+catalog.implemented+' controls');assert.equal(await page.locator('#gallery-empty').isVisible(),true);
   await page.locator('#gallery-clear').click();assert.equal(await page.locator('#gallery-count').textContent(),catalog.implemented+' of '+catalog.implemented+' controls');assert.equal(await page.locator('.entry:not([hidden])').count(),catalog.implemented);assert.match(await page.locator('.stats').textContent(),new RegExp(catalog.live+'\\s*VERIFIED LIVE'));
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'gallery overflow');
   assert.equal(await page.evaluate(()=>[...document.querySelectorAll('img')].every(i=>i.complete&&i.naturalWidth>0)),true);
