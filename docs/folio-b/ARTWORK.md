@@ -1,0 +1,7 @@
+# Original artwork provenance
+
+Built-in image generation produced one new original transparent 4×4 product sprite atlas, retained as art/original-atlas-b.png. Generated original artisan carved beech, brass pins and thread objects, fully clothed puppet poses, decorative ornaments, painted masks and paper scroll. No reference images, external names, watermarks, brands, copied source or reused prior atlas included.
+
+Prompt: product mockup, sixteen centered real-alpha cutouts on strict four-by-four cells, original handcrafted marionette workshop, straight-on orthographic with modest depth, detailed carved wood grain and brass joints, muted sage/rust/slate painted objects. Rows bobbin/thread loop/track/stop; bowing, reaching and seated puppets/peg rack; hinged hatch/drawer/ribbon/pin; three original masks and parchment scroll. No weapons, text, numbers, logos, backgrounds or outside shadows.
+
+Selected generated PNG copied into candidate. Original crop regions, layer dimensions, unique SHA256 and source hash recorded in art/provenance-b.json. Cropping and alpha WebP format conversion only. All 16 individual alpha assets retained, corresponding exact bytes embedded in standalone modules. Source production PNG separate from runtime. Digest/alpha verified offline; actual stage alignment/browser visual check pending. Private source preview, no license or public artwork redistribution grant asserted.
