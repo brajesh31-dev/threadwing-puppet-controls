@@ -12,5 +12,5 @@ The dispenser releases the actual queue head, spool responds to runs, punch chan
 The shuttle tracks graph groups; tokens rise with change count; marker tracks recurrence; ticket seat tracks permutation; domino follows the candidate; puppet traverses state; parcel tracks bin count; gears rotate in opposing measured phases. Reduced motion preserves state while shortening transitions.
 
 
-## Folio K candidate
+## Folio K verified live
 Bracket clip tracks first error or entry end; caliper jaw tracks triangle apex; brush tracks seed; shuttle tracks maximum matches; paper slider tracks end boundary; brass pointer tracks first residue; loupe tracks insertion boundary; press tracks signed stencil sum. Reduced motion keeps exact state.
