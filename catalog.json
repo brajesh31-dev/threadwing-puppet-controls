@@ -1472,7 +1472,7 @@
       ],
       "example": "<tw-determinant-slate name=\"choice\"></tw-determinant-slate>",
       "api": "Nine row-major integers −3 through 3. Determinant via first-row cofactor expansion. Exposes signed cofactors, signed terms and exact sum; zero singular state is valid. Educational arithmetic only.",
-      "versionKey": "6dd8ae062e18"
+      "versionKey": "57dee6d7125b"
     },
     {
       "slug": "complex-plane",
