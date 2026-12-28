@@ -2,7 +2,7 @@
   "target": 219,
   "priorLive": 86,
   "expansionImplemented": 8,
-  "expansionLive": 0,
+  "expansionLive": 8,
   "components": [
     {
       "slug": "carry-rack",
