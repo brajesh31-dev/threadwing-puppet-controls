@@ -16,5 +16,5 @@ The shuttle tracks graph groups; tokens rise with change count; marker tracks re
 Bracket clip tracks first error or entry end; caliper jaw tracks triangle apex; brush tracks seed; shuttle tracks maximum matches; paper slider tracks end boundary; brass pointer tracks first residue; loupe tracks insertion boundary; press tracks signed stencil sum. Reduced motion keeps exact state.
 
 
-## Folio L candidate
+## Folio L verified live
 Carry pointer follows highest carried column; mirror lens follows mismatch; hook carriage follows resolved dependency count; bobbin follows tree leaf count; drafting shoe tip follows transformed vertex; jeweled slider follows median; stamp follows first conflict row; copper pivot winding arm follows circular write head.
