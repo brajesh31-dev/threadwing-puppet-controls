@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/threadwing-proof-checklist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "description": "A three-stage dependency checklist. Completing earlier proofs unlocks later stages; undoing a prerequisite clears downstream checks. Paper holes and press handle follow actual progress."
+}
