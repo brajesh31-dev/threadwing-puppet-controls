@@ -1,8 +1,8 @@
 # Threadwing Puppet Controls
 
-Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; twenty-two implemented objects carry twenty-two different local state contracts.
+Small actions, physical consequences. An original native control library staged in a hand-worked marionette workshop. Carved beech, pinned brass joints, woven cords, fabric and painted scenery make the **moving object itself** the interface. Not a static card library; thirty implemented objects carry thirty different local state contracts.
 
-**Roadmap target: 219. Implemented and verified live: 22. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
+**Roadmap target: 219. Implemented: 30. Verified live before Folio D gate: 22. Registry releases/packages: 0.** The target was selected once. The first six and eight additional Folio B controls are a verified foundation, not a claim that the target is already built.
 
 [Live workshop preview](https://brajesh31-dev.github.io/threadwing-puppet-controls/) · [Source gallery](index.html) · [Design](docs/DESIGN.md) · [Native API](docs/API.md) · [Motion](docs/MOTION.md) · [Test evidence](docs/TESTING.md) · [Artwork provenance](art/provenance.json)
 
@@ -47,6 +47,20 @@ The workshop objects derive from an original transparent image-generated sprite 
 | Cloth Comparator | Compare two original painted cloth samples by physically sliding a reveal boundary. The selected proportion is real and can be adjusted by native slider or direct endpoints. | [Demo](controls/cloth-comparator/demo.html) · [API](controls/cloth-comparator/README.md) |
 | Revision Tile | Record reversible changes to an ornamental surface motif. The actual undo/redo cursor traverses a bounded history; a fresh edit after undo discards the future. | [Demo](controls/revision-tile/demo.html) · [API](controls/revision-tile/README.md) |
 
+
+### Folio D: eight additional local mechanisms (hosted verification pending)
+
+| Control | Functional contract | Standalone preview |
+|---|---|---|
+| Pegboard Layout | Fill or clear real cells in a tiny 3×3 workshop board. Each carved peg seats in its actual coordinate; the grid enforces a four-peg capacity. | [Demo](controls/pegboard-layout/demo.html) · [API](controls/pegboard-layout/README.md) |
+| Shortcut Key | Capture a single local synthetic keyboard shortcut. Ivory keycaps physically settle into the typewriter display as the actual modifier and key are recorded. | [Demo](controls/shortcut-key/demo.html) · [API](controls/shortcut-key/README.md) |
+| Unit Gauge | Enter a precise local model length in two units. The same canonical millimetre value is retained when units switch; the brass needle shows that actual value. | [Demo](controls/unit-gauge/demo.html) · [API](controls/unit-gauge/README.md) |
+| Label Proof | Validate a short synthetic label code. The paper tag receives an ink mark only when the current value conforms to the exact local format; invalid values fail native form constraint validation. | [Demo](controls/label-proof/demo.html) · [API](controls/label-proof/README.md) |
+| Workshop Sort | Choose a genuine two-level catalog branch. Changing the destination compartment resets its dependent prop choice to the first valid entry; the separate carved token seats in the matching box. | [Demo](controls/workshop-sort/demo.html) · [API](controls/workshop-sort/README.md) |
+| Hanging Priority | Order four fixed rehearsal labels by actual priority. Moving an item up or down swaps it with its adjacent neighbor; every tag physically changes position in the hanging rack. | [Demo](controls/hanging-priority/demo.html) · [API](controls/hanging-priority/README.md) |
+| Branch Gate | Follow a guarded three-stage local rehearsal sequence. Choose a scenery branch, explicitly acknowledge the review, then finish; backtracking resets the review guard and never accepts a skipped phase. | [Demo](controls/branch-gate/demo.html) · [API](controls/branch-gate/README.md) |
+| Craft Rubric | Score three independent fictional design criteria from zero to three. Each earned carved star physically appears and the normalized aggregate of all criteria is shown. | [Demo](controls/craft-rubric/demo.html) · [API](controls/craft-rubric/README.md) |
+
 ## Gallery and standalone controls
 
 Editorial workbench composition, not themed dashboard tiles. Each object can run without the gallery, one standalone JavaScript ES module with inline styles/template/raster layers, no runtime dependencies, external artwork requests, shared global event handlers or audio.
@@ -55,7 +69,7 @@ Serve authorized local candidate loopback:
 
     python3 -m http.server 8080 --bind 127.0.0.1
 
-Open localhost:8080. Twenty-two independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
+Open localhost:8080. Thirty independent demo pages show companion instances and form reset. Browser with native custom elements, shadow DOM, ES modules and form-associated ElementInternals expected. The deployed workshop preview has passed the hosted browser gate.
 
 ## Integration
 
@@ -75,6 +89,8 @@ Static source checks passed: six standalone module syntax checks, exact embedded
 For Folio B, root static verification covers eight distinct additional modules, 16 new original alpha WebP layers and 24 exact embedded references. [Folio B hosted verification and deployment](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245694) succeeded at commit `71828983d4ea2370785121005155b304514ecf6b`: 36 preserved first-batch and 48 Folio B native scenarios (84 total), actual gallery filter/reset, native controls, image decode, reduced motion and narrow widths. A terminal-addition Cue Ribbon focus defect was corrected using exact dataset comparison and a focused regression assertion; the fresh browser run passed. All 15 canonical production URLs returned HTTP 200. [Exact CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52209245731) passed, with zero open findings across all four security categories. The original six control and artwork files remain byte-for-byte unchanged. See [Folio B contracts](docs/folio-b/CONTRACTS.md), [art provenance](art/provenance-b.json), [Folio B testing](docs/folio-b/TESTING.md).
 
 Folio C has eight locally verified original standalone modules, sixteen new original alpha WebP layers, eighteen matching embedded references, independent declarations and 48 successful hosted native scenarios. See [Folio C contracts](docs/folio-c/CONTRACTS.md), [art provenance](art/provenance-c.json), [Folio C testing](docs/folio-c/TESTING.md). The [Folio C Pages and hosted browser gate](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931034) passed at commit `a95e1ea9a2909aa4b07699aaf46870702c7f034e`: 36 first-batch, 48 Folio B and 48 Folio C native scenarios (132 total), gallery filtering/reset, real keyboard/pointer/touch, form, width and motion checks. All 23 canonical production pages were byte-verified, [CodeQL](https://github.com/brajesh31-dev/threadwing-puppet-controls/actions/runs/52212931110) passed with zero open alerts across all four security categories, and the new Counterweight Balance rendering was visually inspected. All 121 previous control and artwork blobs remained exact.
+
+Folio D has eight locally verified new standalone native modules, sixteen original alpha image layers, 27 matching embedded references, private component manifests and 48 prepared independent hosted cases. See [Folio D contracts](docs/folio-d/CONTRACTS.md), [art provenance](art/provenance-d.json), [Folio D tests](docs/folio-d/TESTING.md). Newly implemented counts become verified live only after the exact hosted gate.
 
 This is an original source preview only. No public registry package, license grant or downloadable release is asserted. Further controls remain a roadmap rather than a completed count.
 
