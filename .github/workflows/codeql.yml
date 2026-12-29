@@ -14,6 +14,10 @@ concurrency:
 jobs:
   analyze:
     runs-on: ubuntu-latest
+    # Authored standalone controls contain large embedded artwork literals.
+    # Opt in to extraction instead of the default minified-file heuristic.
+    env:
+      CODEQL_EXTRACTOR_JAVASCRIPT_ALLOW_MINIFIED_FILES: 'true'
     permissions:
       contents: read
       actions: read
